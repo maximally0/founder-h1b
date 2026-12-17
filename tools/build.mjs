@@ -50,6 +50,7 @@ for (const p of pages) {
 
   // Canvas asset proxy -> shipped assets
   html = html.replaceAll('/api/local/images/.kombai/canvas/assets/trusted/', 'assets/trusted/');
+  html = html.replaceAll('../../.kombai/canvas/assets/trusted/', 'assets/trusted/');
 
   // Cross-page links
   html = html.replaceAll('href="#eligibility"', 'href="eligibility.html"');
