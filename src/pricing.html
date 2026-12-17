@@ -151,6 +151,55 @@ ul{margin:0;padding:0;list-style:none}
 .foot-links{display:flex;gap:26px;font-size:12.5px;color:rgba(230,242,251,.6)}
 .foot-links a:hover{color:#fff}
 .legal{margin-top:26px;padding-top:18px;border-top:1px solid rgba(255,255,255,.08);font-size:10.5px;line-height:1.6;color:rgba(230,242,251,.34);max-width:880px}
+
+/* ---------- responsive ---------- */
+@media (max-width:60rem){
+  .wrap{padding:0 32px}
+  .phead{padding:44px 0 36px}
+  .phead-top{grid-template-columns:minmax(0,1fr);gap:32px}
+  .phead h1{font-size:clamp(34px,7.6vw,56px)}
+  .seal{right:24px;top:22px;width:76px;height:76px}
+  .rail{position:static}
+  .cols{grid-template-columns:minmax(0,1fr)}
+  .body{padding:0 0 56px}
+}
+@media (max-width:48rem){
+  .nav-links{display:none}
+  .sec{padding:40px 0}
+  .seal{display:none}
+  .inc{grid-template-columns:minmax(0,1fr)}
+  .inc-group:nth-child(2n){border-left:none}
+  .weeks{grid-template-columns:minmax(0,1fr)}
+  .wk{border-right:none;border-bottom:1px solid var(--line-soft);padding:16px 0}
+  .wk:last-child{border-bottom:none}
+  .cta{flex-direction:column;align-items:flex-start;gap:22px;padding:26px 22px}
+  .cta .right{align-items:flex-start}
+  .foot-in{flex-direction:column;gap:18px}
+  .foot-links{flex-wrap:wrap;gap:12px 20px}
+}
+@media (max-width:40rem){
+  .wrap{padding:0 20px}
+  .phead{padding:32px 0 28px}
+  .seal{width:62px;height:62px;right:14px;top:16px}
+  .phead h1{font-size:clamp(30px,9vw,44px)}
+  .phead .lead{font-size:14.5px;margin-top:14px}
+  .amount{margin-top:26px;font-size:clamp(58px,18vw,96px)}
+  .swash{height:11px;bottom:-9px}
+  .amount-note{flex-direction:column;gap:5px;margin-top:26px}
+  .rail{padding:20px;border-radius:10px}
+  .rail .rp{font-size:34px}
+  .sec h2{font-size:24px}
+  .sh{flex-direction:column;gap:6px;margin-bottom:16px}
+  .sec .hint{text-align:left;max-width:none}
+  .fee{grid-template-columns:minmax(0,1fr) auto;gap:12px;padding:14px 0}
+  .fee .fn{font-size:13.5px}
+  .fee .fd{font-size:12px}
+  .fee .fa{font-size:13.5px}
+  .fee.total .fa{font-size:20px}
+  .inc-group{padding:18px 16px}
+  .cta h3{font-size:22px}
+  .foot{padding:32px 0 26px}
+}
 </style>
 <header class="nav" data-kid="1" data-name="site sticky navigation bar">
 <div class="wrap nav-in" data-kid="1-1" data-name="nav inner flex row">

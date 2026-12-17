@@ -112,6 +112,43 @@ h2.q{margin-top:30px;font-family:var(--disp);font-weight:300;font-size:41px;line
 .btn-primary:hover{background:#EE8A73}
 .stepcount{font-size:12.5px;color:var(--m42);font-variant-numeric:tabular-nums}
 .privacy{margin-top:32px;padding-top:18px;border-top:1px solid var(--line-soft);font-size:11.5px;line-height:1.6;color:var(--m42);max-width:470px}
+
+/* ---------- responsive ---------- */
+@media (max-width:60rem){
+  .wrap{padding:0 32px}
+  .flow{grid-template-columns:minmax(0,1fr);min-height:0}
+  .side{border-right:none;border-bottom:1px solid var(--line);padding:28px 0 22px}
+  .side-in{padding:0 32px;height:auto}
+  .side h1{font-size:32px;max-width:none}
+  .side .sub{max-width:none}
+  .side-art{display:none}
+  .side-foot{margin-top:0;padding-top:20px}
+  .pane{padding:28px 0 48px}
+  .pane-in{padding:0 32px}
+}
+@media (max-width:48rem){
+  .nav-right{gap:16px;font-size:12.5px}
+  h2.q{font-size:32px}
+  .opt{padding:16px 14px}
+  .opt .lab{font-size:15px}
+  .actions{flex-wrap:wrap;gap:12px 18px}
+}
+@media (max-width:40rem){
+  .wrap{padding:0 20px}
+  .side-in{padding:0 20px}
+  .pane-in{padding:0 20px}
+  .side h1{font-size:27px}
+  .side .sub{font-size:13.5px}
+  .progress{margin-top:22px}
+  .pstep{grid-template-columns:26px minmax(0,1fr) 42px;gap:10px;padding:11px 0}
+  .pname{font-size:13px}
+  h2.q{font-size:28px;margin-top:22px}
+  .helper{font-size:13.5px}
+  .opt{grid-template-columns:20px minmax(0,1fr) 20px;gap:12px;padding:14px 13px}
+  .opt .lab{font-size:14.5px}
+  .opt .sub{font-size:12px}
+  .btn-primary{padding:13px 20px;font-size:14px}
+}
 </style>
 <header class="nav" data-kid="1" data-name="site sticky navigation header">
 <div class="wrap nav-in" data-kid="1-1" data-name="nav inner layout container">
