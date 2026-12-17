@@ -1,0 +1,11 @@
+{
+  "name": "founder-h1b",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Marketing site for Founder H-1B: a concurrent H-1B your own company files for you.",
+  "type": "module",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "dev": "node tools/build.mjs && node tools/serve.mjs"
+  }
+}
