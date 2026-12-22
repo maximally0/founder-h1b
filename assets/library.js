@@ -1,11 +1,6 @@
 const $=s=>document.querySelector(s),list=s=>Array.from(document.querySelectorAll(s))
-const toggle=$('#toggle'),menu=$('#menu')
-function show(on){menu.classList.toggle('open',on);toggle.setAttribute('aria-expanded',String(on));toggle.textContent=on?'×':'☰'}
-toggle.onclick=()=>show(!menu.classList.contains('open'))
-document.addEventListener('click',e=>{if(!e.target.closest('#toggle'))show(false)})
 const search=$('#search')
 document.addEventListener('keydown',e=>{
- if(e.key==='Escape'){if(menu.classList.contains('open')){show(false);toggle.focus()}}
  if(search&&e.key==='/'&&!e.ctrlKey&&!e.metaKey&&e.target.tagName!=='INPUT'){e.preventDefault();search.focus()}
 })
 if(search){

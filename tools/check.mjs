@@ -174,7 +174,15 @@ function checkInventory(file, urls, expected) {
   for (const u of expected.keys()) if (!seen.has(u)) fail(file, 'missing ' + u)
 }
 
-for (const [file, page] of pages) checkPage(file, page)
+// All public routes must expose the same destinations, even without client JavaScript.
+const navigation = html => [...html.matchAll(/<(header|footer) class="site(?:Head|Foot)"[^>]*>([\s\S]*?)<\/\1>/g)]
+  .map(([, tag, body]) => [tag, ...[...body.matchAll(/href="([^"]+)"/g)].map(match => match[1])])
+const expected = navigation(read('index.html'))
+if (expected.length !== 2 || !expected[1].includes('/learn/')) fail('/', 'Missing site navigation')
+for (const [file, page] of pages) {
+  checkPage(file, page)
+  if (JSON.stringify(navigation(read(file))) !== JSON.stringify(expected)) fail(file, 'Inconsistent header or footer destinations')
+}
 for (const file of files) {
   if (file.endsWith('.css')) css('/' + file, read(file))
   if (file.endsWith('.js') && !file.startsWith('assets/vendor/')) script('/' + file, 'module', read(file))

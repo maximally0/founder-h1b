@@ -24,16 +24,14 @@ Use [Learn](http://localhost:4381/learn/) or [the homepage](http://localhost:438
 | Reference | [Questions](http://localhost:4381/answers/), [glossary](http://localhost:4381/glossary/), [resources](http://localhost:4381/resources/), [editorial policy](http://localhost:4381/about/) |
 | Programs | [Webinars](http://localhost:4381/webinars/), [community](http://localhost:4381/community/), [newsletter](http://localhost:4381/newsletter/) |
 | Planning | [Private questionnaire](http://localhost:4381/eligibility.html), [payroll and runway](http://localhost:4381/tools/runway/), [preparation checklist](http://localhost:4381/tools/checklist/) |
-| Brand | [After Hours](http://localhost:4381/film/) |
 
 ## How the site works
 
-- `tools/build.mjs` reads the canvas exports, wires internal links and metadata and copies local assets. On desktop the Learn link opens the library and reveals its links on hover or keyboard focus. On mobile the menu contains the same destinations. The original headline, layout, WebGL animation, trust section, marketing copy and prices remain in the source.
+- `tools/build.mjs` reads the canvas exports, wires internal links and metadata and copies local assets. On desktop the Learn link opens the library alongside links to Tools, Webinars, Community and Pricing. On mobile the menu contains the same destinations. The original headline, layout, WebGL animation, trust section, marketing copy and prices remain in the source.
 - `tools/library.mjs` renders crawlable HTML with canonical URLs, social metadata, article references, topic indexes, breadcrumb data, the question library, glossary and reading links. It emits `sitemap.xml`, `robots.txt`, `feed.xml` and an experimental `llms.txt` article directory. Discovery depends on actual publication, crawlers and other factors.
 - Edit `content/guides.json`, `business.json`, `professions.json`, `comparisons.json` and `glossary.json` to update the collections. Situations live in `tools/situations.mjs`. Use globally unique slugs. Add a business-specific operating question and related slugs to `tools/pathways.mjs` for every new model. Reuse existing questions by linking to their articles. Give each new guide its own fact pattern, analysis and sources. The reading-list picker combines existing URLs in the browser.
 - `tools/sections.mjs` contains the static supporting pages. `assets/intake.js` and `assets/library.js` handle the private tools, article navigation and local search. The consultation button opens the external Compass page. Questionnaire answers are never appended to that URL.
 - `tools/check.mjs` checks the generated files, internal links, fragments, local resources, page metadata, JSON-LD syntax, sitemap and RSS. It does not check external source availability, legal accuracy or browser rendering.
-- The local film uses the MP4 and JPEG under `assets/`. Keep page controls, the transcript and support for byte-range requests if hosting elsewhere.
 
 ## Before any publication
 

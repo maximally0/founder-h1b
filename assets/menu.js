@@ -10,7 +10,7 @@ document.addEventListener('click',event=>{if(!trigger.contains(event.target))set
 document.addEventListener('keydown',event=>{
  if(event.key==='Escape'&&nav.classList.contains('expanded')){setOpen(false);trigger.focus()}
 })
-document.addEventListener('focusin',event=>{if(!event.target.closest('.nav-in'))setOpen(false)})
+document.addEventListener('focusin',event=>{if(!event.target.closest('.siteBar'))setOpen(false)})
 
 const banner=document.querySelector('.hero .event')
 if(banner){

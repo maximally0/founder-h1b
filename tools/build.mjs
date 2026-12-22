@@ -1,3 +1,4 @@
+import {header,footer,sharedHead,explore} from './site.mjs'
 import { readFileSync, writeFileSync, mkdirSync, cpSync } from 'node:fs';
 import { buildLibrary, metadata, config, esc } from './library.mjs';
 mkdirSync('dist',{recursive:true});
@@ -90,19 +91,9 @@ for (const p of pages) {
     .replace('href="#webinar"', 'href="/webinars/"').replace('href="#community"','href="/community/"')
     .replace('href="#fees"','href="/pricing.html#fees"')
     .replace('data-name="government fees section"', 'id="fees" data-name="government fees section"')
-    .replace('data-kid="12-1-1-3-2-3-1" href="#questions"', 'data-kid="12-1-1-3-2-3-1" href="/learn/employment-agreement/"')
-    .replace('data-kid="12-1-1-3-2-4-1" href="#questions"', 'data-kid="12-1-1-3-2-4-1" href="/learn/payroll/"')
-    .replace('data-kid="12-1-1-4-2-3-1" href="#questions"', 'data-kid="12-1-1-4-2-3-1" href="/learn/"');
+    .replace('whether or not you hire us.</p>', 'whether or not you hire us.</p><a class="sec-link" href="/answers/">Browse all questions ↗</a>');
   if(p.out==='index.html' || p.out==='pricing.html'){
-    const learnLinks=[['/learn/','Learn'],['/learn/businesses/','Business guides'],['/learn/professions/','Profession guides'],['/learn/comparisons/','Comparisons'],['/learn/situations/','Founder scenarios'],['/answers/','All questions'],['/glossary/','Glossary'],['/tools/','Free tools'],['/webinars/','Webinars'],['/community/','Community'],['/newsletter/','Newsletter'],['/resources/','Resources'],['/film/','Brand film']]
-    const [learn,...links]=learnLinks.map(([url,title])=>`<a href="${url}">${title}</a>`)
-    html=html.replace('<nav aria-label="Sections"', '<nav id="sections" aria-label="Sections"')
-      .replace('</nav>',`<div class="learn-access">${learn}<div class="learn-panel">${links.join('')}</div></div></nav>`)
-      .replace('</header>','</header><script defer src="/assets/menu.js"></script>')
-      .replace(/(<nav id="sections"[\s\S]*?<\/nav>\s*<a [^>]*>Check eligibility<\/a>)/,'$1<button type="button" aria-expanded="false" aria-controls="sections" aria-label="Site menu" id="sections-toggle">☰</button>')
-      .replace('</head>','<link rel="stylesheet" href="/assets/access.css"></head>')
-      .replace('href="/learn/">Questions</a>', 'href="/learn/">Founder H-1B Learn</a>')
-      .replace('whether or not you hire us.</p>', 'whether or not you hire us.</p><a class="sec-link" href="/answers/">Browse all questions ↗</a>')
+    html=html.replace('</head>','<link rel="stylesheet" href="/assets/access.css"></head>')
     if(!config.registration||!config.sessionDate){
       html=html.replace('Thu 15 Jan, 6pm ET · with counsel','Live sessions').replace('>Register <i','>Explore <i')
     }
@@ -114,6 +105,13 @@ for (const p of pages) {
       .replace('</head>','<link rel="stylesheet" href="/assets/access.css"></head>');
   }
   const path=p.out==='index.html'?'/':'/'+p.out;
+  if(p.out!=='og.html'){
+    html=html.replace('</head>',sharedHead+'</head>')
+      .replace(/<header\b[\s\S]*?<\/header>/,header(path))
+    if(html.includes('<footer'))html=html.replace(/<footer\b[\s\S]*?<\/footer>/,footer(path))
+    else html=html.replace('</main>','</main>'+footer(path))
+    if(path==='/')html=html.replace(/<section\b[^>]*id="questions"[^>]*>/,explore+'$&')
+  }
   html=html.replace('</head>',metadata(path,p.title,p.desc,'learn',{},true)+'</head>');
   writeFileSync('dist/'+p.out, html);
   console.log('built', p.out);

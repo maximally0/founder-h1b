@@ -1,3 +1,4 @@
+import {header,footer,sharedHead} from './site.mjs'
 import {guideLinks,readingPath,topicSummary,collectionsCopy,models} from './pathways.mjs'
 import {readFileSync,writeFileSync,mkdirSync} from 'node:fs'
 import {extras,definitions} from './editorial.mjs'
@@ -10,8 +11,12 @@ const routes=new Set(),titleSet=new Set()
 const write=(name,str)=>writeFileSync('dist/'+name,str)
 const imgURL=key=>'/assets/'+key+'.webp'
 export function metadata(path,title,desc,pic='learn',schema={},existing=false){
- const url=base+path,image=base+(existing?'/assets/og.png':path==='/film/'?'/assets/film-poster.jpg':imgURL(pic)),art=schema['@type']==='Article'
- const graph=[{'@type':'Organization','@id':base+'/#publisher',name:'FounderH1B',alternateName:'Founder H-1B',url:base+'/',parentOrganization:{'@type':'Organization',name:'Compass Visas',url:'https://compassvisas.com/'},logo:base+'/assets/favicon.svg'}, {'@type':'WebSite','@id':base+'/#site',name:'Founder H-1B',url:base+'/',publisher:{'@id':base+'/#publisher'}},{'@type':'WebPage',name:title,description:desc,url,image,isPartOf:{'@id':base+'/#site'},...schema}]
+ const url=base+path,image=base+(existing?'/assets/og.png':imgURL(pic)),art=schema['@type']==='Article'
+ const graph=[{'@type':'Organization','@id':base+'/#publisher',name:'FounderH1B',alternateName:'Founder H-1B',url:base+'/',parentOrganization:{'@type':'Organization',name:'Compass Visas',url:'https://compassvisas.com/'},logo:base+'/assets/favicon.svg'}, {'@type':'WebSite','@id':base+'/#site',name:'Founder H-1B',url:base+'/',publisher:{'@id':base+'/#publisher'}},{'@type':'WebPage',name:title,description:desc,url,image,inLanguage:'en-US',isPartOf:{'@id':base+'/#site'},...schema}]
+ if(art){
+  graph[2]['@id']=url+'#article'
+  graph.push({'@type':'WebPage','@id':url,url,name:title,isPartOf:{'@id':base+'/#site'},mainEntity:{'@id':url+'#article'}})
+ }
  const trail=[]
  if(path.startsWith('/learn/') && path!=='/learn/')trail.push(['/learn/','Learn'])
  for(const [slug,label] of [['businesses','Business guides'],['professions','Profession guides'],['comparisons','Comparisons'],['situations','Founder scenarios']]){
@@ -30,9 +35,6 @@ export function metadata(path,title,desc,pic='learn',schema={},existing=false){
  <meta property="og:url" content="${url}"><meta property="og:site_name" content="Founder H-1B"><meta property="og:image" content="${image}"><meta name="twitter:image" content="${image}"><meta name="robots" content="${path==='/og.html'?'noindex':'max-image-preview:large'}">
  <script type="application/ld+json">${JSON.stringify({'@context':'https://schema.org','@graph':graph}).replaceAll('<','\\u003c')}</script>`
 }
-const navbar=[['/learn/','Learn'],['/learn/businesses/','Business guides'],['/webinars/','Webinars'],['/community/','Community'],['/pricing.html','Pricing']]
-const footer=[['Explore',...navbar],['Library',['/answers/','All questions'],['/glossary/','Glossary'],['/learn/professions/','By profession'],['/learn/comparisons/','Compare options'],['/resources/','Resources']],['More',['/tools/','Free tools'],['/newsletter/','Newsletter'],['/film/','Brand film'],['/about/','About & editorial policy'],['https://compassvisas.com/privacy/','Compass privacy policy']]]
-const logo='<a href="/" class="brand" aria-label="Founder H-1B home"><svg viewBox="0 0 24 24" width="21" height="21" aria-hidden="true"><path d="M12 1 L14.7 8.28 L22.46 8.6 L16.37 13.42 L18.47 20.9 L12 16.6 L5.53 20.9 L7.63 13.42 L1.54 8.6 L9.3 8.28 Z" fill="#E4745C"/></svg><span>Founder<em>H-1B</em></span></a>'
 export const link=(u,t)=>`<a class="arrow" href="${esc(u)}">${esc(t)} <span aria-hidden="true">↗</span></a>`
 export const button=(u,t)=>`<a class="btn" href="${esc(u)}">${esc(t)} <span>→</span></a>`
 export const art=(name,alt='',priority=false)=>`<img class="art" width="1536" height="1024" src="${imgURL(name)}" alt="${esc(alt)}" ${priority?'fetchpriority="high"':'loading="lazy"'}>`
@@ -43,14 +45,12 @@ export const search=(label='Search the library')=>`<label class="search"><svg wi
 export function page(path,title,desc,body,pic='learn',schema={}){
  const folder='dist'+path
  mkdirSync(folder,{recursive:true})
- const navigation=navbar.map(([u,n])=>`<a href="${u}"${path===u?' aria-current="page"':''}>${n}</a>`).join('')
  write(path.slice(1)+'index.html',`<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="/assets/favicon.svg"><link rel="stylesheet" href="/assets/library.css"><link rel="preload" href="/assets/vendor/font-3.woff2" as="font" type="font/woff2" crossorigin>
-${metadata(path,title,desc,pic,schema)}<script defer src="/assets/library.js"></script></head><body>
-<a class="skip" href="#main">Skip to content</a><header><div class="wrap bar">${logo}<nav id="menu">${navigation}<a class="mobile" href="/answers/">All questions</a><a class="mobile" href="/tools/">Tools</a></nav><a class="btn" href="/eligibility.html">Check eligibility</a><button class="mobile" id="toggle" aria-controls="menu" aria-expanded="false" aria-label="Navigation menu">☰</button></div><div id="progress"></div></header>
+${metadata(path,title,desc,pic,schema)}<script defer src="/assets/library.js"></script>${sharedHead}</head><body>
+<a class="skip" href="#main">Skip to content</a>${header(path)}
 <main id="main">${body}</main>
-<footer class="wrap"><div class="foot"><div>${logo}<p>For people exploring a business alongside their H-1B job.</p>${link('/feed.xml','Follow via RSS')}</div>${footer.map(([t,...links])=>'<div><b>'+t+'</b>'+links.map(([u,n])=>'<a href="'+u+'">'+n+'</a>').join('')+'</div>').join('')}</div>
-<p class="legal">FounderH1B is an educational initiative from Compass Visas. Compass coordinates services with independent immigration attorneys. General information only. Discuss your facts with qualified counsel before acting.</p></footer></body></html>`)
+${footer(path)}</body></html>`)
 }
 const collections={guides:['Learn',''],business:['Business guides','businesses/'],profession:['Profession guides','professions/'],compare:['Comparisons','comparisons/'],scenario:['Founder scenarios','situations/']}
 const cover=a=>a.kind==='business'?({Software:'roles','Client services':'community',Media:'webinars',Education:'learn',Healthcare:'time'}[a.category]||'business'):a.kind==='profession'?'roles':a.kind==='compare'?'pathways-rails':({Employment:'roles',Money:'money',Filing:'time',Changes:'time',Ownership:'community'}[a.category]||'learn')
@@ -79,7 +79,7 @@ function article(a,all){
  const head=`<div class="wrap"><div class="articleTitle">${crumbs(['guides','business'].includes(a.kind)?a.category:label,sub)}<h1>${esc(a.title)}</h1><p class="deck">${esc(a.summary)}</p><div class="byline"><span><a href="/about/">Founder H-1B editorial team</a> &nbsp; · &nbsp; ${a.minutes} min read</span> <button id="share">Copy link ↗</button></div></div></div>`
  const body=`<div class="wrap reading"><aside><small>On this page</small>${toc.map((t,i)=>'<a href="#s'+i+'">'+esc(t)+'</a>').join('')}</aside><article>${art(a.image,'',true)}${sections}${prompt}<section id="s${toc.length-2}"><h2>Questions</h2>${faqs}</section><section id="s${toc.length-1}"><h2>Sources</h2><ul>${sourceLinks}</ul><p class="note">Examples are illustrative. Your circumstances can change the answer. Confirm individual questions with an independent attorney.</p></section>
  <div class="end">${link('/eligibility.html','Prepare for a consultation')}${link('/webinars/','Explore webinars')}</div></article></div>`
- page(a.url,a.title,a.summary,head+body+band(headline('Keep reading',link('/learn/','All guides'))+listing(related),'tint'),a.image,{'@type':'Article',headline:a.title,articleSection:a.category,inLanguage:'en-US',publisher:{'@id':base+'/#publisher'},author:{'@id':base+'/#publisher'},citation:a.sources.map(s=>s.url),mainEntityOfPage:base+a.url})
+ page(a.url,a.title,a.summary,head+body+band(headline('Keep reading',link('/learn/','All guides'))+listing(related),'tint'),a.image,{'@type':'Article',headline:a.title,articleSection:a.category,inLanguage:'en-US',publisher:{'@id':base+'/#publisher'},author:{'@id':base+'/#publisher'},citation:a.sources.map(s=>s.url),mainEntityOfPage:base+a.url,wordCount:a.sections.reduce((sum,x)=>sum+x.text.split(/\s+/).length,0)})
 }
 export function buildLibrary(){
  const all=[]
@@ -125,10 +125,10 @@ export function buildLibrary(){
  }
  const paths=Object.entries(groups).map(([k,[t,h,d,pic]])=>`<a class="feature" href="/learn/${collections[k][1]}">${art(pic)}<div><small>${all.filter(a=>a.kind===k).length} articles</small><h3>${t} ↗</h3></div></a>`).join('')
  const first=core[0]
- const lead=`<div class="wrap mast"><div class="line"><h1>Learn<span>.</span></h1>${search('Search all guides')}</div><div class="shelf">${[['/learn/#all','All articles'],['/learn/businesses/','Businesses'],['/learn/professions/','Professions'],['/learn/comparisons/','Comparisons'],['/learn/situations/','Scenarios'],['/answers/','Questions'],['/glossary/','Glossary']].map(([u,t])=>'<a href="'+u+'">'+t+'</a>').join('')}</div></div>
+ const lead=`<div class="wrap mast"><div class="line"><h1>Founder <em>H-1B</em> Learn<span>.</span></h1>${search('Search all guides')}</div><div class="shelf">${[['/learn/#all','All articles'],['/learn/businesses/','Businesses'],['/learn/professions/','Professions'],['/learn/comparisons/','Comparisons'],['/learn/situations/','Scenarios'],['/answers/','Questions'],['/glossary/','Glossary']].map(([u,t])=>'<a href="'+u+'">'+t+'</a>').join('')}</div></div>
  <div class="wrap lead" data-hide><a class="book" href="${first.url}">${art('learn','Open glass book with a silver bookmark',true)}</a><div><small>Start here &nbsp; / &nbsp; The founder guide</small><h2><a href="${first.url}">Starting a company on an H-1B</a></h2><p>There’s a difference between owning a business and working for it. Start with the decisions that matter before you set up your company.</p>${button(first.url,'Read the guide')}</div></div>`
  const topics=`<div id="topics" data-hide>${band(headline('Choose a starting point')+'<div class="four">'+paths+'</div>','tint')}${band(headline('Essential reading',link('/tools/','Free tools'))+'<div class="featured">'+[core[1],core[4],core[6]].map(feature).join('')+'</div>')}</div>`
- page('/learn/','Starting a business on an H-1B · Learn','Independent reading paths through H-1B ownership, concurrent employment, payroll and founder decisions.',lead+topics+band(readingPath(all),"finderBand")+band('<div id="all">'+headline('All articles')+filters([...cats,...Object.values(collections).slice(1).map(x=>x[0])])+resultCount+listing(all)+'</div>')+band(headline('Browse by topic')+'<div class="shelf">'+cats.map(c=>link('/learn/topics/'+slug(c)+'/',c)).join('')+'</div>','tint'),'learn',structuredList(all))
+ page('/learn/','Starting a business on an H-1B · Learn','Independent reading paths through H-1B ownership, concurrent employment, payroll and founder decisions.',lead+'<div data-hide>'+band(readingPath(all),"finderBand")+'</div>'+topics+band('<div id="all">'+headline('All articles')+filters([...cats,...Object.values(collections).slice(1).map(x=>x[0])])+resultCount+listing(all)+'</div>')+band(headline('Browse by topic')+'<div class="shelf">'+cats.map(c=>link('/learn/topics/'+slug(c)+'/',c)).join('')+'</div>','tint'),'learn',structuredList(all))
  for(const a of all)article(a,all)
  const qa=all.flatMap(a=>a.questions.map(({q,a:answer},i)=>`<details id="${a.slug}-${i+1}" data-item data-category="${collections[a.kind][0]}"><summary>${esc(q)}</summary><p>${esc(answer)}</p>${link(a.url+'#question-'+(i+1),a.title)}</details>`))
  page('/answers/','H-1B founder questions and answers','Search questions about ownership, company setup, costs and taking on a second role.',band('<div class="narrow">'+intro('Founder H-1B Answers','What’s on your mind?',qa.length+' questions, with a complete guide behind each answer.')+search('Search questions and answers')+filters(Object.values(collections).map(x=>x[0]))+resultCount+qa.join('')+'</div>'),'learn',{'@type':'FAQPage',mainEntity:all.flatMap(a=>a.questions.map(({q,a})=>({'@type':'Question',name:q,acceptedAnswer:{'@type':'Answer',text:a}})))})
@@ -137,6 +137,6 @@ export function buildLibrary(){
  write('sitemap.xml','<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+[...routes].map(p=>'<url><loc>'+base+p+'</loc></url>').join('\n')+'</urlset>')
  write('robots.txt','User-agent: *\nAllow: /\nSitemap: '+base+'/sitemap.xml\n')
  write('feed.xml','<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Founder H-1B Learn</title><link>'+base+'/learn/</link><description>Guides for founders on an H-1B</description>'+all.map(a=>'<item><title>'+esc(a.title)+'</title><link>'+base+a.url+'</link><guid>'+base+a.url+'</guid><description>'+esc(a.summary)+'</description></item>').join('')+'</channel></rss>')
- write('llms.txt','# Founder H-1B\n\n> Educational resources about starting a company while employed on an H-1B. General information only.\n\n'+Object.keys(collections).map(k=>'## '+collections[k][0]+'\n'+all.filter(a=>a.kind===k).map(a=>'- ['+a.title+']('+base+a.url+')').join('\n')).join('\n\n'))
+ write('llms.txt','# Founder H-1B\n\n> Educational resources about starting a company while employed on an H-1B. General information only.\n\n## Reference\n- [Questions and answers]('+base+'/answers/)\n- [Glossary]('+base+'/glossary/)\n- [Official resources]('+base+'/resources/)\n- [Free planning tools]('+base+'/tools/)\n- [Editorial policy]('+base+'/about/)\n\n'+Object.keys(collections).map(k=>'## '+collections[k][0]+'\n'+all.filter(a=>a.kind===k).map(a=>'- ['+a.title+']('+base+a.url+')').join('\n')).join('\n\n'))
  console.log(routes.size,'pages,',all.length,'articles,',qa.length,'questions')
 }
