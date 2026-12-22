@@ -1,0 +1,352 @@
+[
+  [
+    "Actual wage",
+    "The employer’s pay benchmark for employees with comparable qualifications and experience doing similar work. It is one half of the H-1B required wage comparison.",
+    "payroll"
+  ],
+  [
+    "Adjudication",
+    "The process an agency uses to examine the evidence and decide a filing.",
+    "timeline"
+  ],
+  [
+    "Admission",
+    "Permission to enter the United States in a particular classification following inspection. Check the admission record for the terms of the stay.",
+    "timeline"
+  ],
+  [
+    "Amended petition",
+    "A new filing by the employer to reflect a material change to a previously approved arrangement. Ask about timing before changing the work.",
+    "concurrent-h1b"
+  ],
+  [
+    "Area of intended employment",
+    "The geographic area around a proposed work location used for labor condition purposes. Its boundaries may differ from state or city lines.",
+    "payroll"
+  ],
+  [
+    "Authorized stay",
+    "The period a person may remain in the United States under the applicable rules. Permission to stay and permission to work involve separate questions.",
+    "timeline"
+  ],
+  [
+    "Beneficiary",
+    "The person for whom a petitioner requests an immigration benefit. In a founder petition, this can be the person who owns the company.",
+    "beneficiary-owner"
+  ],
+  [
+    "Beneficiary-owner",
+    "An H-1B beneficiary who owns more than half of the petitioning entity or holds a majority of its voting rights.",
+    "beneficiary-owner"
+  ],
+  [
+    "Board resolution",
+    "A formal record of a decision made by a company’s board, such as authorizing a transaction or approving an appointment.",
+    "petition-evidence"
+  ],
+  [
+    "Bona fide position",
+    "A real job that the petitioner can demonstrate will be available as of the requested start date.",
+    "specialty-occupation"
+  ],
+  [
+    "Business day",
+    "A day counted under the applicable agency’s working calendar. Check the particular filing rule before converting a stated period to calendar dates.",
+    "timeline"
+  ],
+  [
+    "Cap",
+    "The annual limit on certain new H-1B cases. A petition’s relationship to this limit depends on both employer and worker facts.",
+    "concurrent-h1b"
+  ],
+  [
+    "Cap-exempt employment",
+    "Employment that qualifies for an exemption from the annual H-1B limit. The basis of the exemption can matter if a second job is proposed.",
+    "concurrent-h1b"
+  ],
+  [
+    "Cap-subject petition",
+    "A petition subject to the annual H-1B limit. A new employer alone does not tell you whether this limit applies to the filing.",
+    "concurrent-h1b"
+  ],
+  [
+    "Capital contribution",
+    "Money or property an owner contributes to a business. Account for this separately from wages paid for employment.",
+    "costs"
+  ],
+  [
+    "Capitalization table",
+    "A record of the company’s ownership interests, often called a cap table. Read it alongside agreements that allocate voting power.",
+    "beneficiary-owner"
+  ],
+  [
+    "Cash runway",
+    "The amount of time a company expects its cash to last under stated spending and income assumptions.",
+    "costs"
+  ],
+  [
+    "Change of employer",
+    "A petition arrangement for a worker moving to another employer. Tell counsel if the prior job will also continue.",
+    "concurrent-h1b"
+  ],
+  [
+    "Change of status",
+    "A request or decision to move between immigration classifications while in the United States. It does not put a visa stamp in a passport.",
+    "timeline"
+  ],
+  [
+    "Concurrent H-1B",
+    "An arrangement involving overlapping H-1B employment with multiple employers. Each role needs its own legal basis.",
+    "concurrent-h1b"
+  ],
+  [
+    "Consular processing",
+    "Applying for a visa through a US embassy or consulate abroad. This is separate from having an employer petition approved.",
+    "timeline"
+  ],
+  [
+    "Controlling interest",
+    "For H-1B beneficiary-owner purposes, ownership above 50 percent or a majority of voting rights in the petitioner.",
+    "beneficiary-owner"
+  ],
+  [
+    "Credential evaluation",
+    "An assessment of educational credentials that can help explain how a qualification compares with US education.",
+    "specialty-occupation"
+  ],
+  [
+    "Department of Labor (DOL)",
+    "The federal department responsible for the labor condition application process and enforcement of relevant H-1B wage protections.",
+    "payroll"
+  ],
+  [
+    "Directly related degree",
+    "An academic qualification with a logical connection between the field of study and the duties of the position.",
+    "specialty-occupation"
+  ],
+  [
+    "Employer identification number (EIN)",
+    "A federal tax identifier issued by the IRS to a business or other entity. It does not grant an owner permission to work.",
+    "petition-evidence"
+  ],
+  [
+    "Employment authorization",
+    "The legal basis for working in the United States. Depending on that basis, it can be limited to a particular employer, role or period.",
+    "start-company"
+  ],
+  [
+    "Employment Authorization Document (EAD)",
+    "A card issued by USCIS showing authorization to work for a particular period under a qualifying category. Some workers are authorized through status without an EAD.",
+    "start-company"
+  ],
+  [
+    "Entity",
+    "A legally recognized organization such as a corporation or limited liability company. In a founder case, the identity of the actual employer matters.",
+    "beneficiary-owner"
+  ],
+  [
+    "Equity",
+    "An ownership interest in a business. Its value and voting power may differ, and it may be subject to conditions.",
+    "beneficiary-owner"
+  ],
+  [
+    "Extension of stay",
+    "A request to remain in the United States longer in the same immigration classification. Review the result and dates separately from visa validity.",
+    "timeline"
+  ],
+  [
+    "Filing fee",
+    "An amount charged by an agency for a particular filing. Confirm the current amount, any exception and who must pay it.",
+    "costs"
+  ],
+  [
+    "Form ETA-9035 / 9035E",
+    "The Department of Labor form used for a labor condition application, including information about the proposed work and wage.",
+    "payroll"
+  ],
+  [
+    "Form G-28",
+    "The notice an attorney or accredited representative uses to enter an appearance in an eligible immigration matter.",
+    "petition-evidence"
+  ],
+  [
+    "Form G-1055",
+    "The USCIS fee schedule. Check the relevant form, category and petitioner characteristics before preparing payment.",
+    "costs"
+  ],
+  [
+    "Form I-94",
+    "The arrival and departure record that generally shows a person’s class of admission and authorized stay after entry.",
+    "timeline"
+  ],
+  [
+    "Form I-129",
+    "The petition an employer generally uses to request H-1B classification for a worker, including for a proposed additional job.",
+    "concurrent-h1b"
+  ],
+  [
+    "Form I-797",
+    "A family of USCIS notices used for different events, including receipt and approval. Check the notice type and exact wording.",
+    "timeline"
+  ],
+  [
+    "Form I-907",
+    "The request for premium processing of an eligible immigration filing.",
+    "timeline"
+  ],
+  [
+    "Founder H-1B",
+    "A common way to describe an H-1B arrangement involving a founder and their company. The underlying classification is H-1B.",
+    "start-company"
+  ],
+  [
+    "Grace period",
+    "A discretionary period that may be available after employment ends in certain circumstances. It does not independently authorize a new job.",
+    "concurrent-h1b"
+  ],
+  [
+    "Gross wages",
+    "Employee pay before taxes and deductions. The total employer cost can be higher.",
+    "payroll"
+  ],
+  [
+    "H-1B",
+    "A temporary worker classification that can cover employment in a qualifying specialty occupation.",
+    "start-company"
+  ],
+  [
+    "Intellectual property (IP)",
+    "Rights associated with creations such as inventions, software and designs. Employment agreements can affect who owns them.",
+    "start-company"
+  ],
+  [
+    "Labor condition application (LCA)",
+    "An employer filing with the Department of Labor containing attestations about wages and working conditions for the proposed employment.",
+    "payroll"
+  ],
+  [
+    "Limited liability company (LLC)",
+    "A business structure formed under state law. The operating agreement can help explain management and ownership rights.",
+    "beneficiary-owner"
+  ],
+  [
+    "Material change",
+    "A change significant enough to affect employment terms or eligibility under the petition. It can require an amended or new filing.",
+    "concurrent-h1b"
+  ],
+  [
+    "Net pay",
+    "The amount an employee receives after payroll deductions and withholding.",
+    "payroll"
+  ],
+  [
+    "Nonproductive time",
+    "Time when an employee is not performing productive work. The reason matters when determining the employer’s wage obligation.",
+    "payroll"
+  ],
+  [
+    "Notice of intent to deny (NOID)",
+    "A USCIS notice explaining reasons the agency is considering denial and providing an opportunity to respond under the notice’s terms.",
+    "petition-evidence"
+  ],
+  [
+    "O-1A",
+    "A temporary classification for individuals who meet extraordinary ability requirements in sciences, education, business or athletics and will work in that field.",
+    "start-company"
+  ],
+  [
+    "Operating agreement",
+    "An agreement setting out how an LLC is managed and how members exercise their rights.",
+    "beneficiary-owner"
+  ],
+  [
+    "Part-time employment",
+    "A job involving fewer hours than a full-time schedule. For an H-1B role, review the specific hours and wage terms in the filing.",
+    "payroll"
+  ],
+  [
+    "Payroll",
+    "The employer’s process for calculating, documenting and paying wages, including withholding and applicable deductions.",
+    "payroll"
+  ],
+  [
+    "Petitioner",
+    "The organization or person making a petition. In an H-1B founder arrangement, the employing business typically petitions for the founder.",
+    "concurrent-h1b"
+  ],
+  [
+    "Portability",
+    "A provision that can allow qualifying H-1B workers to begin certain new or concurrent employment while a petition is pending, subject to specific conditions.",
+    "timeline"
+  ],
+  [
+    "Premium processing",
+    "A USCIS service providing a timeframe for agency action on eligible filings. A request for evidence can count as an action.",
+    "timeline"
+  ],
+  [
+    "Prevailing wage",
+    "A wage benchmark associated with the occupation and intended area of employment. It is compared with the employer’s actual wage.",
+    "payroll"
+  ],
+  [
+    "Public access file",
+    "The specified labor condition materials an employer must make available for public inspection, distinct from private personnel records.",
+    "payroll"
+  ],
+  [
+    "Receipt notice",
+    "An agency notice acknowledging a filing. Read it carefully before drawing conclusions about the case or permission to work.",
+    "timeline"
+  ],
+  [
+    "Request for evidence (RFE)",
+    "A USCIS request for additional information or documents. The notice identifies the issues and the response deadline.",
+    "petition-evidence"
+  ],
+  [
+    "Requested start date",
+    "The date the employer asks for employment to begin. The date alone cannot establish authority to start work.",
+    "timeline"
+  ],
+  [
+    "Required wage",
+    "Generally the higher of the applicable actual and prevailing wages under H-1B labor rules.",
+    "payroll"
+  ],
+  [
+    "Self-sponsorship",
+    "Informal wording founders sometimes use when a business they own petitions for them. Identify the actual petitioner and its obligations.",
+    "beneficiary-owner"
+  ],
+  [
+    "Specialty occupation",
+    "A role requiring specialized knowledge and generally at least a bachelor’s degree in a directly related specialty or its equivalent.",
+    "specialty-occupation"
+  ],
+  [
+    "USCIS",
+    "US Citizenship and Immigration Services, the federal agency that adjudicates H-1B petitions.",
+    "timeline"
+  ],
+  [
+    "Validity period",
+    "The dates for which a particular document or approval is valid. Check which document governs the question you are asking.",
+    "timeline"
+  ],
+  [
+    "Visa",
+    "A travel document that generally lets a person seek admission to the United States for a particular purpose. Its expiration can differ from the authorized stay.",
+    "timeline"
+  ],
+  [
+    "Voting rights",
+    "The power to vote on company decisions. An owner’s percentage of votes can differ from the percentage of shares held.",
+    "beneficiary-owner"
+  ],
+  [
+    "Worksite",
+    "A location where the employee performs work. A proposed new worksite can raise wage, notice and petition issues.",
+    "payroll"
+  ]
+]

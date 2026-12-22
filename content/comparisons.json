@@ -1,0 +1,430 @@
+[
+  {
+    "slug": "ownership-vs-work",
+    "title": "Owning a startup vs. working for it on an H-1B",
+    "category": "Ownership",
+    "related": "start-company",
+    "summary": "You can hold an interest in a company while on an H-1B. Whether you can perform a particular task for that company depends on your work authorization and what the task involves. The same person can be both a shareholder and a worker.",
+    "sections": [
+      {
+        "title": "What the shares tell you",
+        "text": "A stock ledger might show that you own 15 percent of a business. The shareholder agreement may give you a vote on a sale or a right to receive financial statements. Those records help establish your financial and governance rights. They say very little about who builds the product, negotiates orders or serves customers."
+      },
+      {
+        "title": "What the calendar tells you",
+        "text": "Consider two people with identical shareholdings. One receives a quarterly report. The other takes the morning support shift every weekday. If you show an attorney only the ownership agreement, these situations look the same. A calendar of tasks exposes the difference. Include recurring commitments, who directs them, where you perform them and what the business gets in return."
+      },
+      {
+        "title": "When a single meeting changes character",
+        "text": "Suppose you join a call to hear how an investment is doing. Halfway through, a cofounder asks you to walk a prospective buyer through the product, promise a delivery date and own the follow-up. Treat that as a fresh question. Describe each part of the meeting to counsel before taking on the sales responsibility."
+      },
+      {
+        "title": "How to hand off work while you check",
+        "text": "List any customer promises that would depend on you. Ask the company to identify someone already authorized to handle each responsibility. Discuss the proposed activities with immigration counsel before doing them. If a task has already happened, preserve the dates and messages so the attorney can evaluate the actual history."
+      }
+    ],
+    "questions": [
+      {
+        "q": "Does a smaller share make operational work permissible?",
+        "a": "A small stake gives no general permission to provide services. Even a founder who holds no voting rights can be performing work."
+      },
+      {
+        "q": "Can I volunteer if I skip the salary?",
+        "a": "Removing salary does not settle the immigration question. Describe the duties, business benefit and any expected compensation, including future equity, before taking on the task."
+      },
+      {
+        "q": "Does an H-1B for my day job cover a startup I own?",
+        "a": "That authorization covers employment under its own terms. A separate business seeking to employ you generally needs its own basis for doing so."
+      }
+    ],
+    "sources": [
+      {
+        "name": "8 CFR 214.1(e) · Employment restrictions",
+        "url": "https://www.law.cornell.edu/cfr/text/8/214.1"
+      },
+      {
+        "name": "8 CFR 214.2(h) · H-1B petitions and employment",
+        "url": "https://www.law.cornell.edu/cfr/text/8/214.2"
+      },
+      {
+        "name": "USCIS · Entrepreneur employment pathways",
+        "url": "https://www.uscis.gov/working-in-the-united-states/entrepreneur-employment-pathways/nonimmigrant-or-parole-pathways-for-entrepreneur-employment-in-the-united-states"
+      }
+    ]
+  },
+  {
+    "slug": "actual-vs-prevailing-wage",
+    "title": "Actual wage vs. prevailing wage for a founder on an H-1B",
+    "category": "Employment",
+    "related": "payroll",
+    "summary": "The actual wage looks inside the company. The prevailing wage looks at the occupation and area of employment. An H-1B employer must meet at least the higher of these two amounts under the Labor Condition Application wage rule.",
+    "sections": [
+      {
+        "title": "Inside the company",
+        "text": "Start with employees doing substantially the same work at the place of employment. Compare their experience, qualifications and responsibilities. A cofounder in a different function may be a poor comparison even if both people have the same executive title. The employer should be able to explain how its pay system accounts for differences."
+      },
+      {
+        "title": "Outside the company",
+        "text": "For the prevailing wage, identify the work itself, the area of intended employment and the appropriate wage source. An online salary average for all founders in the United States tells you little about a specific local specialty occupation. Keep the source, date and basis for the selection with the calculation."
+      },
+      {
+        "title": "Run both numbers on the same basis",
+        "text": "Suppose a properly established prevailing wage is $54 per hour and the company’s actual wage for comparable work is $60 per hour. The higher figure is $60. At 12 paid hours, that gives $720 in gross wages. Reverse the two hourly figures and the result stays $720. These illustrative rates exclude employer taxes, benefits and any higher contractual obligations."
+      },
+      {
+        "title": "If you are the first employee",
+        "text": "Where there are no comparable employees at the place of employment, the regulation uses the wage the company pays the H-1B worker as the actual wage. The prevailing wage still applies. Set a reminder to review the pay system when the company hires a second specialist or adjusts pay for comparable employees."
+      }
+    ],
+    "questions": [
+      {
+        "q": "Can the startup use my salary at my main employer?",
+        "a": "The startup needs its own actual wage analysis and an applicable prevailing wage. Another employer’s salary alone establishes neither."
+      },
+      {
+        "q": "Can a part-time schedule lower the hourly rate?",
+        "a": "Fewer hours can change total payroll. Use consistent wage units when checking the rate and review any minimum pay obligations for the proposed schedule."
+      },
+      {
+        "q": "What if the offer promises more than the higher benchmark?",
+        "a": "Keep the promised amount in the budget. The regulatory wage comparison sets a floor, and the agreement or other applicable rules can impose additional obligations."
+      }
+    ],
+    "sources": [
+      {
+        "name": "20 CFR 655.731 · H-1B wages and hours",
+        "url": "https://www.law.cornell.edu/cfr/text/20/655.731"
+      },
+      {
+        "name": "Department of Labor · Labor condition application",
+        "url": "https://flag.dol.gov/programs/lca"
+      },
+      {
+        "name": "Department of Labor · H-1B employer records",
+        "url": "https://www.dol.gov/agencies/whd/fact-sheets/62d-h1b-recordkeeping"
+      }
+    ]
+  },
+  {
+    "slug": "lca-vs-i-129",
+    "title": "LCA vs. Form I-129 in an H-1B startup filing",
+    "category": "Filing",
+    "related": "petition-evidence",
+    "summary": "An employer files a Labor Condition Application with the Department of Labor to make commitments about the job. After certification, it submits the H-1B petition on Form I-129 to USCIS. Each agency answers a different question.",
+    "sections": [
+      {
+        "title": "The labor filing establishes the job terms",
+        "text": "The employer identifies the occupation, work locations, employment period, pay and full-time or part-time arrangement. The employer also makes commitments about working conditions and notice. Department of Labor review checks the application for completeness and obvious errors. Certification alone gives the founder no authority to start work."
+      },
+      {
+        "title": "The petition connects the job to the person",
+        "text": "The petitioning company explains the specific role, the qualifications it requires and why the proposed employee meets those requirements. USCIS evaluates the specialty occupation and whether the certified LCA corresponds to the petition. A founder’s resume can help demonstrate individual qualifications. The company still has to establish the job."
+      },
+      {
+        "title": "Compare the drafts before signing",
+        "text": "Imagine the certified LCA describes a part-time position in one city. The latest hiring plan calls for a full-time role at a home office in a different state. Ask counsel whether the company needs a new LCA or other changes before filing. A signed offer that contradicts the filing can reveal an operational issue worth resolving early."
+      },
+      {
+        "title": "Keep the two records separate",
+        "text": "Save the certified application with the company’s labor compliance records. Keep the petition, personal supporting documents and USCIS notices in a restricted case file. Ask who is responsible for the public access file and which materials belong there. A payroll administrator needs the approved job terms without necessarily needing the founder’s full immigration history."
+      }
+    ],
+    "questions": [
+      {
+        "q": "Is LCA certification an H-1B approval?",
+        "a": "No. USCIS separately reviews the H-1B petition, including whether the offered role qualifies as a specialty occupation."
+      },
+      {
+        "q": "Can the new company reuse the day job’s LCA?",
+        "a": "A different employer offering a different position needs to account for its own labor obligations. The day job’s LCA describes commitments by that employer."
+      },
+      {
+        "q": "Does LCA processing time include the petition?",
+        "a": "The agencies run separate processes. Build a calendar that includes preparation, LCA review, petition filing and the separate determination of when employment may begin."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Department of Labor · Labor condition application",
+        "url": "https://flag.dol.gov/programs/lca"
+      },
+      {
+        "name": "8 CFR 214.2(h) · H-1B petitions and employment",
+        "url": "https://www.law.cornell.edu/cfr/text/8/214.2"
+      },
+      {
+        "name": "USCIS · Instructions for Form I-129",
+        "url": "https://www.uscis.gov/sites/default/files/document/forms/i-129instr.pdf"
+      },
+      {
+        "name": "Department of Labor · H-1B employer records",
+        "url": "https://www.dol.gov/agencies/whd/fact-sheets/62d-h1b-recordkeeping"
+      }
+    ]
+  },
+  {
+    "slug": "concurrent-vs-change-of-employer",
+    "title": "Concurrent H-1B vs. change of employer",
+    "category": "Employment",
+    "related": "concurrent-h1b",
+    "summary": "A concurrent H-1B filing describes a new job you plan to hold alongside your current H-1B job. A change of employer describes moving to a new employer. The distinction comes down to the employment you actually plan to continue.",
+    "sections": [
+      {
+        "title": "Make a calendar for the first month",
+        "text": "In one plan, you keep your weekday position and add a second role for eight hours each week. In another, you leave the first employer on Friday and propose to join the startup the following month. The startup may offer identical duties in both plans. What changes is the relationship between the two periods of employment."
+      },
+      {
+        "title": "Show the plan behind the dates",
+        "text": "For overlapping roles, record each schedule, worksite and the business responsibilities you expect to cover. If you plan to leave, provide the intended resignation date, last working day and proposed first day at the startup. Explain any planned handover or leave. Overlapping validity dates on two notices reveal little about which jobs you intend to perform."
+      },
+      {
+        "title": "Check what the current job contributes",
+        "text": "A person relying on qualifying cap-exempt employment for a concurrent startup position may lose that basis when the first job ends. Someone previously counted against the cap may have a different analysis. Ask counsel to evaluate that dependency while you still have a choice about your last day."
+      },
+      {
+        "title": "Recheck the plan after funding",
+        "text": "Say the startup originally needed you for eight hours each week. A financing round now makes a full-time offer possible. Share the new offer, duties and proposed hours before changing your schedule. Counsel can assess the existing petition, any required filings and whether the startup employment could stand on its own."
+      }
+    ],
+    "questions": [
+      {
+        "q": "Is an H-1B transfer the same as adding a job?",
+        "a": "People often use transfer for a change of employer. Tell the attorney explicitly whether the original position will continue so the company can describe the correct arrangement."
+      },
+      {
+        "q": "Does concurrent employment require different job titles?",
+        "a": "The central distinction is whether both jobs continue. Each company must support the actual position it offers, even if the titles happen to match."
+      },
+      {
+        "q": "Can I start either arrangement as soon as I sign?",
+        "a": "An offer alone gives no work authorization. Counsel should check the filing, requested start date, any portability eligibility and your status history before employment begins."
+      }
+    ],
+    "sources": [
+      {
+        "name": "USCIS · Instructions for Form I-129",
+        "url": "https://www.uscis.gov/sites/default/files/document/forms/i-129instr.pdf"
+      },
+      {
+        "name": "8 CFR 214.2(h) · H-1B petitions and employment",
+        "url": "https://www.law.cornell.edu/cfr/text/8/214.2"
+      },
+      {
+        "name": "8 USC 1184(g) · H-1B numerical limits and exceptions",
+        "url": "https://www.law.cornell.edu/uscode/text/8/1184"
+      }
+    ]
+  },
+  {
+    "slug": "receipt-vs-approval",
+    "title": "H-1B receipt vs. approval notice: when can work begin?",
+    "category": "Filing",
+    "related": "timeline",
+    "summary": "A receipt notice documents that USCIS received a filing. An approval notice records a favorable decision on the request it describes. For a founder deciding when to work, the answer also depends on the requested dates, status and any applicable portability rule.",
+    "sections": [
+      {
+        "title": "Read the notice type first",
+        "text": "USCIS uses several versions of Form I-797. For example, Form I-797C can communicate a receipt, a rejection or another action. Check the notice type, employer, beneficiary, filing and receipt number. A screenshot of a case number can easily omit the very line that explains what happened."
+      },
+      {
+        "title": "Put four dates on paper",
+        "text": "Write down the filing date, requested start date, decision date if available and expiration of your current authorized stay. Use the actual filing and notices to verify the dates. The day a letter arrives can be much later than the event it reports."
+      },
+      {
+        "title": "When portability changes the answer",
+        "text": "For eligible workers, H-1B portability can allow new or concurrent employment from a qualifying filing or the requested start date, whichever comes later. Suppose counsel confirms that the worker and filing qualify, the petition was properly filed March 2 and it requests April 1. Receiving a receipt on March 9 would still leave April 1 as the later date. A rejected filing would change that analysis."
+      },
+      {
+        "title": "Read the entire approval",
+        "text": "Confirm the employer, dates and whether USCIS also granted the requested stay in the United States. Look for an attached Form I-94 and any instructions about consular processing. If the decision is a denial, work authorization based on portability for that filing ends at adjudication. Have a plan for who will check the decision and alert the worker immediately."
+      }
+    ],
+    "questions": [
+      {
+        "q": "Does a receipt number prove portability eligibility?",
+        "a": "No. Counsel needs to check factors such as the worker’s admission or status, filing timing, prior employment authorization and the contents of the new petition."
+      },
+      {
+        "q": "Does an approved petition always include an extension of stay?",
+        "a": "USCIS can approve a worker petition without granting an extension of stay. Review the full decision and admission record before assuming you can work in the United States."
+      },
+      {
+        "q": "What if the notice names my other employer?",
+        "a": "Match the receipt number and employer to the filed petition. A decision about one position cannot by itself resolve the start date for a different one."
+      }
+    ],
+    "sources": [
+      {
+        "name": "USCIS · Types and functions of Form I-797",
+        "url": "https://www.uscis.gov/forms/forms-information/form-i-797-types-and-functions"
+      },
+      {
+        "name": "8 CFR 214.2(h) · H-1B petitions and employment",
+        "url": "https://www.law.cornell.edu/cfr/text/8/214.2"
+      },
+      {
+        "name": "USCIS · Instructions for Form I-129",
+        "url": "https://www.uscis.gov/sites/default/files/document/forms/i-129instr.pdf"
+      }
+    ]
+  },
+  {
+    "slug": "cap-counted-vs-cap-exempt",
+    "title": "Cap-counted vs. cap-exempt H-1B employment",
+    "category": "Filing",
+    "related": "cap-exempt",
+    "summary": "Previously counted describes your history under the annual H-1B limit. Cap-exempt describes a legal basis for employment outside that limit. Both can be true for one person, and the distinction matters if your startup may become your only employer.",
+    "sections": [
+      {
+        "title": "Follow the person across jobs",
+        "text": "Imagine you started at a private company under a cap-subject petition, then moved to a university under an exemption. A current appointment letter may document the university job without showing your earlier cap history. Locate the earlier filings, approvals, admission records and dates of actual employment."
+      },
+      {
+        "title": "Follow the exemption to its source",
+        "text": "Another founder may have worked only in a qualifying cap-exempt research position. A separate startup may be able to petition for concurrent employment relying on that qualifying job. Under this rule, the startup must show that the exempt employment is expected to continue and that the founder can reasonably perform both roles."
+      },
+      {
+        "title": "Compare the end dates",
+        "text": "Suppose a qualifying research appointment has eight months left and a startup wants to offer an 18-month role. When the new petition relies on the concurrent cap exemption, its validity cannot extend past the validity of the exempt employment. If that appointment ends prematurely, the basis for the startup role may also change."
+      },
+      {
+        "title": "Check the limits of a prior count",
+        "text": "Federal law generally protects someone counted within the six years before petition approval from being counted again, with an exception involving eligibility for a fresh six-year period at filing. Ask an attorney to reconstruct the admission history and confirm which rule applies. The separate question of remaining H-1B time also deserves an answer."
+      }
+    ],
+    "questions": [
+      {
+        "q": "Does a selection notice prove I was counted?",
+        "a": "A registration selection documents a step in the process. Give counsel the petition outcome and status or admission history to determine whether a prior count applies."
+      },
+      {
+        "q": "Can a startup borrow a university’s exemption because it licenses university research?",
+        "a": "A license by itself does not establish a qualifying exemption. Counsel should identify the exact basis claimed and what employment or institutional evidence supports it."
+      },
+      {
+        "q": "Can I leave the exempt job once the second petition is approved?",
+        "a": "If approval relies on the continuing exempt job, departure may undermine that basis. Have counsel evaluate an independent basis for startup employment before making the change."
+      }
+    ],
+    "sources": [
+      {
+        "name": "8 USC 1184(g) · H-1B numerical limits and exceptions",
+        "url": "https://www.law.cornell.edu/uscode/text/8/1184"
+      },
+      {
+        "name": "8 CFR 214.2(h) · H-1B petitions and employment",
+        "url": "https://www.law.cornell.edu/cfr/text/8/214.2"
+      },
+      {
+        "name": "DHS · Modernizing H-1B requirements",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2024-12-18/html/2024-29354.htm"
+      }
+    ]
+  },
+  {
+    "slug": "self-sponsorship-vs-beneficiary-owner",
+    "title": "H-1B self-sponsorship vs. a beneficiary-owner petition",
+    "category": "Ownership",
+    "related": "beneficiary-owner",
+    "summary": "People use “self-sponsorship” to describe a startup filing for its founder. The company is the H-1B petitioner. The founder is the beneficiary. Special beneficiary-owner provisions can apply when the founder has a controlling interest in the company.",
+    "sections": [
+      {
+        "title": "Name both parties",
+        "text": "Try completing this sentence with two legal names. “The company offering the position is ___, and the person it proposes to employ is ___.” The first name belongs on the employer side of the case. The second person must qualify for the actual position. Owning the company does not turn the request into a personal H-1B self-petition."
+      },
+      {
+        "title": "Check the voting documents as well as the shares",
+        "text": "For this rule, a controlling interest means owning more than 50 percent of the petitioner or holding majority voting rights. Consider a founder with 45 percent of the equity and 60 percent of the votes. The voting provision alone could bring that founder within the definition. An equity spreadsheet without the voting terms would miss it."
+      },
+      {
+        "title": "Account for two kinds of duties",
+        "text": "A controlling beneficiary-owner may perform duties directly related to owning and directing the business, while spending a majority of the time on specialty occupation duties consistent with the petition. Show what a representative week involves. Identify which decisions require the specialist’s expertise and which activities come from running the company."
+      },
+      {
+        "title": "Price the earlier extension",
+        "text": "The initial approval and first extension for a qualifying controlling owner each have an upper limit of 18 months. Compare that timetable with the business plan. A funding round scheduled for month 17 could coincide with an extension process already underway. Budget for that work and arrange a review if new shares or voting agreements could change control."
+      }
+    ],
+    "questions": [
+      {
+        "q": "Does exactly 50 percent equity count as more than half?",
+        "a": "No. Check majority voting rights separately. They can establish control even when the ownership percentage does not."
+      },
+      {
+        "q": "Do I need to give away control solely to pursue an H-1B?",
+        "a": "The rule expressly contemplates a controlling owner. Ask counsel to evaluate the actual structure and job before making equity decisions with permanent consequences."
+      },
+      {
+        "q": "Is every employee with startup stock subject to the 18-month limit?",
+        "a": "That particular limit turns on the specified controlling interest. Holding ordinary employee shares alone does not establish control."
+      }
+    ],
+    "sources": [
+      {
+        "name": "DHS · Modernizing H-1B requirements",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2024-12-18/html/2024-29354.htm"
+      },
+      {
+        "name": "8 CFR 214.2(h) · H-1B petitions and employment",
+        "url": "https://www.law.cornell.edu/cfr/text/8/214.2"
+      },
+      {
+        "name": "USCIS · Instructions for Form I-129",
+        "url": "https://www.uscis.gov/sites/default/files/document/forms/i-129instr.pdf"
+      }
+    ]
+  },
+  {
+    "slug": "fixed-vs-variable-hours",
+    "title": "Fixed hours vs. a part-time range on an H-1B",
+    "category": "Employment",
+    "related": "changing-hours",
+    "summary": "When a startup has no work to assign, the hours stated in the part-time H-1B petition can affect what it owes. A fixed schedule points to the stated hours. A range can require pay based on the hours the founder normally works.",
+    "sections": [
+      {
+        "title": "Start with a week that goes wrong",
+        "text": "A customer postpones a pilot for a week. The founder is available, but the company decides there is nothing to assign. This is a useful payroll test because the employer caused the downtime. Under the H-1B wage rule, an empty calendar in that situation can still mean a full wage obligation."
+      },
+      {
+        "title": "A fixed commitment",
+        "text": "Suppose the petition specifies 12 hours per week and the applicable rate is $50 per hour. In the example above, the employer generally owes at least 12 hours of pay for that nonproductive week, or $600. The example assumes employment has begun and ignores any higher obligations from other sources."
+      },
+      {
+        "title": "A range of hours",
+        "text": "Now suppose the petition indicates 8 to 16 hours per week and the normal average is 13 hours. In the same employer-caused downtime, the rule uses at least that average when it falls within the stated range. At the illustrative rate, the amount is $650. Simply budgeting eight hours, or $400, would leave a $250 gap."
+      },
+      {
+        "title": "Document who requested the break",
+        "text": "A founder who requests time away for a personal reason presents different facts from a company that has run out of assignments. Keep records of time worked, the reason for absences and any applicable paid leave policy. Ask counsel and payroll to review unusual weeks, especially when there is little work history or hours repeatedly fall outside the filed range."
+      }
+    ],
+    "questions": [
+      {
+        "q": "Does the top of the range cap the pay for hours actually worked?",
+        "a": "The downtime rule is a minimum pay calculation. Report every hour worked and flag schedules outside the filed terms for prompt payroll and immigration review."
+      },
+      {
+        "q": "How should a new company estimate a normal average?",
+        "a": "Build a realistic staffing forecast and keep actual time records from the start. If downtime arrives before there is a meaningful history, obtain case-specific guidance on the calculation."
+      },
+      {
+        "q": "Can the founder call a canceled pilot a vacation?",
+        "a": "The reason matters. Preserve what actually happened and who made the decision. Voluntary personal leave and a business decision to suspend assignments can carry different wage obligations."
+      }
+    ],
+    "sources": [
+      {
+        "name": "20 CFR 655.731 · H-1B wages and hours",
+        "url": "https://www.law.cornell.edu/cfr/text/20/655.731"
+      },
+      {
+        "name": "Department of Labor · H-1B employer records",
+        "url": "https://www.dol.gov/agencies/whd/fact-sheets/62d-h1b-recordkeeping"
+      },
+      {
+        "name": "8 CFR 214.2(h) · H-1B petitions and employment",
+        "url": "https://www.law.cornell.edu/cfr/text/8/214.2"
+      }
+    ]
+  }
+]

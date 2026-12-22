@@ -1,0 +1,717 @@
+[
+  {
+    "slug": "software-engineer",
+    "title": "From H-1B software engineer to startup founder",
+    "category": "Technology",
+    "summary": "Your day job might be writing software. A startup may need you to design its architecture, recruit its first customers and answer every support ticket. Examine the second role from scratch.",
+    "sections": [
+      {
+        "title": "What would you build in the first ninety days?",
+        "text": "Consider an engineer planning a tool to reconcile purchases across multiple merchants. An early technical decision is how to recognize two records as the same purchase when identifiers differ. Describe why that problem exists, the failure cases and the knowledge required to evaluate an approach. Explain which milestones are grounded in a current need and which depend on future funding."
+      },
+      {
+        "title": "Check what belongs to the first employer",
+        "text": "A tempting shortcut is to reuse an internal library or a dataset from the day job. Keep employer material out of prototypes and public examples. Gather the current invention assignment, confidentiality and outside work provisions for employment counsel. A personal laptop alone cannot determine who owns a particular implementation."
+      },
+      {
+        "title": "A useful artifact for counsel",
+        "text": "Prepare a nonconfidential account of an ordinary week, including design decisions, maintenance, customer conversations and administration. A repository shows only some of this work. Under the applicable beneficiary-owner provisions, specialty occupation duties need to take the majority of the proposed time. An engineer’s current title cannot establish that the second position meets the requirements."
+      }
+    ],
+    "questions": [
+      {
+        "q": "Can my startup use the same job title as my current employer?",
+        "a": "A shared title can obscure different work. Compare the duties, knowledge requirements, location, hours and business need for each employer with counsel."
+      },
+      {
+        "q": "What if a contractor writes the first version?",
+        "a": "Clarify which engineering decisions remain with you. Product direction, reviewing code and managing delivery are separate duties to describe even if you never commit a line of code."
+      }
+    ],
+    "sources": [
+      {
+        "name": "USCIS · Employment pathways for entrepreneurs",
+        "url": "https://www.uscis.gov/working-in-the-united-states/entrepreneur-employment-pathways/nonimmigrant-or-parole-pathways-for-entrepreneur-employment-in-the-united-states"
+      },
+      {
+        "name": "DHS · H-1B modernization and specialty occupation rules",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2024-12-18/html/2024-29354.htm"
+      },
+      {
+        "name": "Bureau of Labor Statistics · software developers",
+        "url": "https://www.bls.gov/ooh/computer-and-information-technology/software-developers.htm"
+      }
+    ],
+    "related": "employment-agreement"
+  },
+  {
+    "slug": "product-manager",
+    "title": "Starting a company as a product manager on an H-1B",
+    "category": "Technology",
+    "summary": "Product manager can mean anything from setting prices to defining how a clinical tool handles missing information. A founder should be able to explain the decisions behind the title.",
+    "sections": [
+      {
+        "title": "A roadmap needs a reason",
+        "text": "Imagine two founders with identical plans to “launch the dashboard.” One is deciding how to display a small merchant’s weekly totals. The other is designing rules for international settlement discrepancies across currencies. Write down the choices the job demands and which kinds of specialized knowledge those choices require. Avoid assuming every product role has the same educational requirements."
+      },
+      {
+        "title": "Account for general management",
+        "text": "Many early product founders also lead sales, customer success, recruiting and operations. Estimate how much time those activities consume in a realistic week. If a proposed position depends on future hires taking over those duties, distinguish work that exists now from the job you expect to have later."
+      },
+      {
+        "title": "Translate one proposed decision",
+        "text": "Take a feature request and explain who supplied it, what evidence would inform the decision, what alternatives the role must evaluate and how the result would be measured. Use a hypothetical example if previous work is confidential. Discuss whether the full position and its educational requirements can be supported. An owner’s specialized background alone does not establish a specialty occupation."
+      }
+    ],
+    "questions": [
+      {
+        "q": "Is a product management certification enough?",
+        "a": "Ask counsel to evaluate the proposed job requirements and your qualifications separately. A certificate is only one piece of information about your preparation."
+      },
+      {
+        "q": "How do I explain a role that is changing every month?",
+        "a": "Describe an ordinary week at the current stage. Then identify which funding, hiring or customer milestone could change your duties enough to warrant another review."
+      }
+    ],
+    "sources": [
+      {
+        "name": "USCIS · Employment pathways for entrepreneurs",
+        "url": "https://www.uscis.gov/working-in-the-united-states/entrepreneur-employment-pathways/nonimmigrant-or-parole-pathways-for-entrepreneur-employment-in-the-united-states"
+      },
+      {
+        "name": "DHS · H-1B modernization and specialty occupation rules",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2024-12-18/html/2024-29354.htm"
+      }
+    ],
+    "related": "specialty-occupation"
+  },
+  {
+    "slug": "data-scientist",
+    "title": "Founding a startup as an H-1B data scientist",
+    "category": "Technology",
+    "summary": "The clearest way to describe a proposed data science position is to follow one business decision from the raw data to the consequence of getting it wrong.",
+    "sections": [
+      {
+        "title": "Start with the cost of an error",
+        "text": "Suppose a forecasting product helps a supermarket order fresh produce. Overestimating demand can create waste. Underestimating it can leave shelves empty. Explain how the proposed role would choose a baseline, check seasonality and evaluate those competing costs. An intended model name tells an adviser much less than the decisions the company actually needs someone to make."
+      },
+      {
+        "title": "Check access to the data",
+        "text": "A founder may have deep technical skills but no right to use employer data or customer examples. Document the intended source, the right to use it and whether that access already exists. Distinguish genuine analytical work available today from a project dependent on a future commercial partnership."
+      },
+      {
+        "title": "The work after the model ships",
+        "text": "Identify who checks unexpected results, investigates data changes and answers client questions. Count data cleaning, presenting reports, sales and account management alongside experiments. If the startup plans to petition for you, have counsel examine the mix of duties and the connection between the position and relevant specialized training."
+      }
+    ],
+    "questions": [
+      {
+        "q": "Would a model trained at my day job help demonstrate the idea?",
+        "a": "Ask employment and intellectual property counsel about restrictions first. Avoid copying weights, queries, training data or confidential results. A fictional example may be enough to explain the proposed work."
+      },
+      {
+        "q": "What if most of the first year is spent collecting data?",
+        "a": "Explain precisely how collection would work, what technical judgments it requires and who performs routine tasks. Avoid describing future modeling as though it were already the current job."
+      }
+    ],
+    "sources": [
+      {
+        "name": "USCIS · Employment pathways for entrepreneurs",
+        "url": "https://www.uscis.gov/working-in-the-united-states/entrepreneur-employment-pathways/nonimmigrant-or-parole-pathways-for-entrepreneur-employment-in-the-united-states"
+      },
+      {
+        "name": "DHS · H-1B modernization and specialty occupation rules",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2024-12-18/html/2024-29354.htm"
+      },
+      {
+        "name": "Bureau of Labor Statistics · data scientists",
+        "url": "https://www.bls.gov/ooh/math/data-scientists.htm"
+      }
+    ],
+    "related": "petition-evidence"
+  },
+  {
+    "slug": "hardware-engineer",
+    "title": "Launching a startup as an H-1B hardware engineer",
+    "category": "Technology",
+    "summary": "A founder designing hardware needs to explain what happens away from the desk. Test benches, contract manufacturers and supplier visits can matter as much as the circuit design itself.",
+    "sections": [
+      {
+        "title": "Trace a fault through the prototype",
+        "text": "Consider a wireless sensor that works reliably until its battery falls below a threshold. The proposed engineering role may include measuring transients, diagnosing the power path and verifying a revised board. Distinguish those decisions from buying parts, assembling demonstration kits and managing the shipment schedule. Record who will perform each activity."
+      },
+      {
+        "title": "Name the actual work locations",
+        "text": "A design might begin in a home office, continue in a university lab and require repeated visits to a manufacturer. Identify expected visits, their duration and what happens at each location. Ask immigration counsel to evaluate worksite requirements before accepting access to a facility. A laboratory’s permission to use equipment is a separate matter."
+      },
+      {
+        "title": "Keep a clean design history",
+        "text": "Identify the source of schematic libraries, component samples, simulation tools and fabrication accounts. Ask employment counsel about overlap with current products or existing invention obligations. For the proposed company, describe the specialized work available now, what happens between prototype runs and any duties that remain after manufacturing transfers."
+      }
+    ],
+    "questions": [
+      {
+        "q": "Can I use a maker space if I pay personally?",
+        "a": "Payment for access does not settle which business benefits from the activity or whether that work is authorized. Explain the purpose and expected location to counsel."
+      },
+      {
+        "q": "What if a manufacturer does all testing?",
+        "a": "Describe who defines acceptance criteria, investigates deviations and signs off on revisions. Identify any trips the manufacturer expects the founder to make personally."
+      }
+    ],
+    "sources": [
+      {
+        "name": "USCIS · Employment pathways for entrepreneurs",
+        "url": "https://www.uscis.gov/working-in-the-united-states/entrepreneur-employment-pathways/nonimmigrant-or-parole-pathways-for-entrepreneur-employment-in-the-united-states"
+      },
+      {
+        "name": "U.S. Department of Labor · Worksites",
+        "url": "https://www.dol.gov/sites/dolgov/files/WHD/legacy/files/whdfs62J.pdf"
+      },
+      {
+        "name": "DHS · H-1B modernization and specialty occupation rules",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2024-12-18/html/2024-29354.htm"
+      },
+      {
+        "name": "Bureau of Labor Statistics · computer hardware engineers",
+        "url": "https://www.bls.gov/ooh/architecture-and-engineering/computer-hardware-engineers.htm"
+      }
+    ],
+    "related": "remote-work"
+  },
+  {
+    "slug": "ux-designer",
+    "title": "Starting a business as a UX designer on an H-1B",
+    "category": "Technology",
+    "summary": "A portfolio can establish the quality of your past design work. A proposed startup role also needs a clear account of the specific problems, methods and responsibilities the new company requires.",
+    "sections": [
+      {
+        "title": "Explain one difficult design decision",
+        "text": "Imagine a product that helps dispatchers reassign deliveries after a route is canceled. The founder might need to observe workflows, study how users recover from errors and evaluate whether a redesigned interface reduces mistakes. Explain which methods would answer those questions and what evidence is available. Distinguish this work from making a general promotional website."
+      },
+      {
+        "title": "Separate client promises from design work",
+        "text": "A solo design founder may also pitch, schedule interviews, source participants, manage incentives and invoice clients. Write down who would perform each task and the share of the week it requires. For a beneficiary-owner filing, ask counsel whether the complete job meets the specialty occupation rules and how the relevant qualifications would be evaluated."
+      },
+      {
+        "title": "Build a nonconfidential example",
+        "text": "Describe a proposed usability study using an invented workflow. Include the decision under investigation, the comparison you would make and what result would change the design. Keep customer recordings and your employer’s internal design system out of the example. Review ownership and confidentiality separately."
+      }
+    ],
+    "questions": [
+      {
+        "q": "Can I use a previous client’s case study?",
+        "a": "Confirm the applicable permissions and confidentiality restrictions with the appropriate adviser. A public-facing screen does not necessarily make the research behind it public."
+      },
+      {
+        "q": "What if I also want to run a branding service?",
+        "a": "Describe the actual time and responsibilities associated with both services. Have counsel assess the combined position before assuming that every client request fits the same role."
+      }
+    ],
+    "sources": [
+      {
+        "name": "USCIS · Employment pathways for entrepreneurs",
+        "url": "https://www.uscis.gov/working-in-the-united-states/entrepreneur-employment-pathways/nonimmigrant-or-parole-pathways-for-entrepreneur-employment-in-the-united-states"
+      },
+      {
+        "name": "DHS · H-1B modernization and specialty occupation rules",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2024-12-18/html/2024-29354.htm"
+      },
+      {
+        "name": "Bureau of Labor Statistics · web developers",
+        "url": "https://www.bls.gov/ooh/computer-and-information-technology/web-developers.htm"
+      }
+    ],
+    "related": "specialty-occupation"
+  },
+  {
+    "slug": "architect",
+    "title": "Starting an architecture practice on an H-1B",
+    "category": "Engineering and science",
+    "summary": "Before agreeing to take on a project, describe which services the practice will offer, which professional must approve them and which responsibilities would fall personally to you.",
+    "sections": [
+      {
+        "title": "A commission with three different roles",
+        "text": "A property owner wants a preliminary concept, construction documents and site observation. A founder could be involved in developing the concept, coordinating consultants and answering contractor questions. Assign a named professional to each responsibility and clarify who signs documents. Ask the licensing authority where the project is located about applicable practice, title and firm requirements."
+      },
+      {
+        "title": "The geography of a project",
+        "text": "An architecture practice can have a registered office in one place, staff working remotely and construction in another jurisdiction. Prepare a schedule of expected design work, client meetings and regular site attendance. Ask immigration counsel about the worksite implications and any changes required before taking on additional locations."
+      },
+      {
+        "title": "The role behind the drawings",
+        "text": "A startup practice may have long periods of business development between commissions. Record the design and technical work genuinely available, the anticipated client acquisition effort and the commitments that depend on future proposals. If the company intends to petition for you, review whether the job is supportable at the current stage and whether your proposed responsibilities match the necessary professional credentials."
+      }
+    ],
+    "questions": [
+      {
+        "q": "Can I rely on a licensed partner to oversee projects?",
+        "a": "Ask the appropriate board about permissible roles and supervision. An immigration attorney must separately assess what work you may perform and under what arrangement."
+      },
+      {
+        "q": "What if I only offer visualizations?",
+        "a": "Describe the actual deliverables, the representations made to clients and any decisions about building design. The service label alone cannot determine professional requirements or work authorization."
+      }
+    ],
+    "sources": [
+      {
+        "name": "USCIS · Employment pathways for entrepreneurs",
+        "url": "https://www.uscis.gov/working-in-the-united-states/entrepreneur-employment-pathways/nonimmigrant-or-parole-pathways-for-entrepreneur-employment-in-the-united-states"
+      },
+      {
+        "name": "U.S. Department of Labor · Worksites",
+        "url": "https://www.dol.gov/sites/dolgov/files/WHD/legacy/files/whdfs62J.pdf"
+      },
+      {
+        "name": "DHS · H-1B modernization and specialty occupation rules",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2024-12-18/html/2024-29354.htm"
+      },
+      {
+        "name": "Bureau of Labor Statistics · architects",
+        "url": "https://www.bls.gov/ooh/architecture-and-engineering/architects.htm"
+      }
+    ],
+    "related": "entity-choice"
+  },
+  {
+    "slug": "civil-engineer",
+    "title": "Starting a civil engineering firm on an H-1B",
+    "category": "Engineering and science",
+    "summary": "A project plan for a civil engineering firm should identify technical responsibility, field attendance and authority to approve changes. A home office address can obscure where most of the work will happen.",
+    "sections": [
+      {
+        "title": "Follow a drainage study",
+        "text": "A developer wants an assessment of runoff at a proposed site. The work might involve reviewing survey information, modeling flow, visiting the site and preparing a submission for a public agency. Describe the methods and decisions you would personally handle. Confirm which steps require credentials, oversight or signatures in the relevant jurisdiction."
+      },
+      {
+        "title": "Draw the field schedule",
+        "text": "List recurring inspections separately from occasional client meetings. Record where reports are prepared and what changes when a site requires additional visits. Worksite questions can turn on the purpose and pattern of activity. Ask counsel to assess each proposed location before accepting the field schedule."
+      },
+      {
+        "title": "Identify who directs the job",
+        "text": "A firm delivering a defined study may have different working arrangements from a consultant joining a developer’s engineering department. Document who assigns work, sets quality standards and evaluates performance. If you would fill a position inside a client’s organization, ask counsel to review how the third-party requirements apply. Include proposal work, travel coordination and business management when describing the overall role."
+      }
+    ],
+    "questions": [
+      {
+        "q": "What if the company uses a subcontractor for site visits?",
+        "a": "Explain which decisions remain with you before, during and after the site visit. Include your own review of the field information and any responsibility for corrective action."
+      },
+      {
+        "q": "Does a professional engineer license cover work for another company?",
+        "a": "Professional licensure and employment authorization answer separate questions. Review both before promising technical services."
+      }
+    ],
+    "sources": [
+      {
+        "name": "DHS · H-1B modernization and specialty occupation rules",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2024-12-18/html/2024-29354.htm"
+      },
+      {
+        "name": "USCIS · Employment pathways for entrepreneurs",
+        "url": "https://www.uscis.gov/working-in-the-united-states/entrepreneur-employment-pathways/nonimmigrant-or-parole-pathways-for-entrepreneur-employment-in-the-united-states"
+      },
+      {
+        "name": "U.S. Department of Labor · Worksites",
+        "url": "https://www.dol.gov/sites/dolgov/files/WHD/legacy/files/whdfs62J.pdf"
+      },
+      {
+        "name": "Bureau of Labor Statistics · civil engineers",
+        "url": "https://www.bls.gov/ooh/architecture-and-engineering/civil-engineers.htm"
+      }
+    ],
+    "related": "remote-work"
+  },
+  {
+    "slug": "mechanical-engineer",
+    "title": "Launching a product company as an H-1B mechanical engineer",
+    "category": "Engineering and science",
+    "summary": "A mechanical engineer’s startup may move from intensive design to long supplier lead times. Describe what the company would actually need from you during each phase.",
+    "sections": [
+      {
+        "title": "A failed life-cycle test",
+        "text": "Imagine a hinge that performs well during demonstration but fractures after repeated use. A founder might investigate fatigue, evaluate material choices, revise tolerances and design a verification test. Compare those responsibilities with tasks such as requesting quotes, tracking deliveries and packing replacement units. Use the intended engineering judgment to explain the role’s knowledge requirements."
+      },
+      {
+        "title": "What happens during a tooling delay?",
+        "text": "If a supplier needs eight weeks to revise a mold, the company may have less hands-on testing available than forecast. Identify any ongoing work and who performs it. Ask counsel and a payroll adviser about wage obligations through delays. Avoid basing the employment plan entirely on the busiest prototype week."
+      },
+      {
+        "title": "Separate existing inventions",
+        "text": "Record where the underlying design originated and who owns any CAD files, test fixtures and simulation licenses. If current employment is in a related field, review invention assignment and confidentiality with an appropriate professional. For a startup petition, distinguish work the new company actually controls from work that could happen only if a prospective partner provides access."
+      }
+    ],
+    "questions": [
+      {
+        "q": "What if the design is complete before the company starts?",
+        "a": "Describe the work expected after formation, including testing, supplier review, production changes and support. Ask whether those responsibilities can support the proposed ongoing role."
+      },
+      {
+        "q": "Can a contract manufacturer employ the engineering team?",
+        "a": "Establish which entity would employ each person, who directs the work and how duties are divided. Ask counsel about your own role before assuming another company’s arrangements cover it."
+      }
+    ],
+    "sources": [
+      {
+        "name": "USCIS · Employment pathways for entrepreneurs",
+        "url": "https://www.uscis.gov/working-in-the-united-states/entrepreneur-employment-pathways/nonimmigrant-or-parole-pathways-for-entrepreneur-employment-in-the-united-states"
+      },
+      {
+        "name": "DHS · H-1B modernization and specialty occupation rules",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2024-12-18/html/2024-29354.htm"
+      },
+      {
+        "name": "U.S. Department of Labor · Required wages",
+        "url": "https://www.dol.gov/agencies/whd/fact-sheets/62g-h1b-required-wage"
+      },
+      {
+        "name": "Bureau of Labor Statistics · mechanical engineers",
+        "url": "https://www.bls.gov/ooh/architecture-and-engineering/mechanical-engineers.htm"
+      }
+    ],
+    "related": "petition-evidence"
+  },
+  {
+    "slug": "medical-scientist",
+    "title": "Starting a research company as an H-1B medical scientist",
+    "category": "Engineering and science",
+    "summary": "A research startup raises at least three distinct questions. Who controls the underlying work, what resources the new company can use, and how the researcher’s employment would be authorized.",
+    "sections": [
+      {
+        "title": "Separate the institution from the startup",
+        "text": "Suppose a researcher sees a potential business in software that organizes literature reviews. The concept grew out of a university project. Identify the original authors, funding arrangements and rights in any code, publications or data. Ask the appropriate institutional office what must be disclosed and which permissions would be needed before commercial use."
+      },
+      {
+        "title": "Look at the employment history",
+        "text": "A grant appointment may end well before the startup receives funding. Have immigration counsel review prior approvals, the basis of any cap exemption and whether a proposed concurrent role would depend on continued institutional employment. Record appointment dates, changes in effort and planned transitions. A verbal expectation of renewal may leave a gap in the planning calendar."
+      },
+      {
+        "title": "Describe a real research role",
+        "text": "Identify the analytical decisions that would belong to the new company, the resources it can actually access and the work available without further approvals. Separate scientific review from grant administration and customer development. Use fictional examples when explaining the concept publicly and leave restricted research information within the appropriate institutional systems."
+      }
+    ],
+    "questions": [
+      {
+        "q": "Can I reuse slides from an academic presentation?",
+        "a": "Check ownership, publication permissions, funding conditions and any obligations related to underlying data. A public presentation does not necessarily grant unrestricted commercial reuse."
+      },
+      {
+        "q": "Does forming a spinout resolve my university obligations?",
+        "a": "The entity and the institution have separate responsibilities. Discuss conflicts, use of facilities, licenses and employment arrangements with the appropriate offices and advisers."
+      }
+    ],
+    "sources": [
+      {
+        "name": "USCIS · Employment pathways for entrepreneurs",
+        "url": "https://www.uscis.gov/working-in-the-united-states/entrepreneur-employment-pathways/nonimmigrant-or-parole-pathways-for-entrepreneur-employment-in-the-united-states"
+      },
+      {
+        "name": "DHS · H-1B modernization and specialty occupation rules",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2024-12-18/html/2024-29354.htm"
+      },
+      {
+        "name": "USCIS · Categories of employment authorization",
+        "url": "https://www.uscis.gov/policy-manual/volume-10-part-a-chapter-2"
+      },
+      {
+        "name": "Bureau of Labor Statistics · medical scientists",
+        "url": "https://www.bls.gov/ooh/life-physical-and-social-science/medical-scientists.htm"
+      }
+    ],
+    "related": "cap-exempt"
+  },
+  {
+    "slug": "physician",
+    "title": "Starting a business as a physician on an H-1B",
+    "category": "Healthcare",
+    "summary": "A physician founding a company may be asked to design a service, give professional opinions, supervise staff or see patients. Treat each commitment as its own question before agreeing to a role.",
+    "sections": [
+      {
+        "title": "The clinical boundary",
+        "text": "Imagine a scheduling startup that wants a physician founder to advise on appointment workflows. A customer then requests an individual review of patient messages. That new request may change the responsibilities, professional obligations and supervision needs of the proposed role. Describe the actual decisions involved and avoid sharing identifiable patient details in public examples."
+      },
+      {
+        "title": "Questions for the appropriate advisers",
+        "text": "Ask healthcare counsel and the relevant licensing authorities about the proposed services, professional oversight, locations and ownership structure. Ask immigration counsel separately to examine the specific employer, duties and authorization. Include any training, waiver, service or site commitments that could limit a second position. A license to practice does not itself resolve immigration restrictions."
+      },
+      {
+        "title": "Read the existing agreement",
+        "text": "Look for outside practice policies, conflicts, hospital privileges, insurance limitations and restrictions on the use of institutional resources. Confirm who would handle urgent communications during scheduled clinical shifts. If your role is intended to remain nonclinical, ask how requests requiring a clinical decision would be routed to someone authorized to handle them."
+      }
+    ],
+    "questions": [
+      {
+        "q": "Can I be called a medical adviser if I never see patients?",
+        "a": "Explain what the agreement expects you to review, approve or represent. Review the actual services and any required professional credentials with the appropriate advisers."
+      },
+      {
+        "q": "Would an online practice simplify the analysis?",
+        "a": "Record where you and prospective patients would be located, who provides the service and who is responsible for oversight. Seek a separate assessment of licensure and employment authorization."
+      }
+    ],
+    "sources": [
+      {
+        "name": "USCIS · Employment pathways for entrepreneurs",
+        "url": "https://www.uscis.gov/working-in-the-united-states/entrepreneur-employment-pathways/nonimmigrant-or-parole-pathways-for-entrepreneur-employment-in-the-united-states"
+      },
+      {
+        "name": "USCIS · Categories of employment authorization",
+        "url": "https://www.uscis.gov/policy-manual/volume-10-part-a-chapter-2"
+      },
+      {
+        "name": "DHS · H-1B modernization and specialty occupation rules",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2024-12-18/html/2024-29354.htm"
+      },
+      {
+        "name": "Bureau of Labor Statistics · physicians and surgeons",
+        "url": "https://www.bls.gov/ooh/healthcare/physicians-and-surgeons.htm"
+      }
+    ],
+    "related": "immigration-consultation"
+  },
+  {
+    "slug": "registered-nurse",
+    "title": "Opening a business as a registered nurse on an H-1B",
+    "category": "Healthcare",
+    "summary": "For a nurse considering a business, the most useful first distinction is between clinical services, staff education and operating a company. The proposed work can differ substantially from a hospital position.",
+    "sections": [
+      {
+        "title": "Define the service to the customer",
+        "text": "Suppose a nurse wants to offer educational workshops for family caregivers. A family also asks for one-on-one guidance about a relative’s care plan. Before agreeing, ask a qualified professional where the service crosses into regulated practice. Record who would provide advice, maintain records or respond to urgent calls."
+      },
+      {
+        "title": "Evaluate the proposed occupation",
+        "text": "An existing H-1B nursing position does not establish the requirements of a different job. If a founder-owned company may employ you, identify what specialized knowledge the new duties require and how the role differs from general operations. Have counsel assess the specific position and qualifications. Avoid relying on a professional title or one prior approval to predict the outcome."
+      },
+      {
+        "title": "Account for shifts and supervision",
+        "text": "List the hours of your regular job and the availability promised by the business. Identify who would supervise any staff, field calls between scheduled visits and take responsibility for clinical issues. Ask the relevant licensing authority and healthcare counsel about applicable requirements before making those commitments."
+      }
+    ],
+    "questions": [
+      {
+        "q": "What if I only develop training materials?",
+        "a": "Explain who hires you to create the material, where you would work, how often updates are required and whether the service includes individual consultations. Discuss those duties with an immigration attorney."
+      },
+      {
+        "q": "Can a licensed colleague provide the clinical services?",
+        "a": "Obtain advice on the actual business structure, supervision and responsibilities. Identify which tasks still belong to you and whether you would be expected to cover an absence."
+      }
+    ],
+    "sources": [
+      {
+        "name": "USCIS · Employment pathways for entrepreneurs",
+        "url": "https://www.uscis.gov/working-in-the-united-states/entrepreneur-employment-pathways/nonimmigrant-or-parole-pathways-for-entrepreneur-employment-in-the-united-states"
+      },
+      {
+        "name": "DHS · H-1B modernization and specialty occupation rules",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2024-12-18/html/2024-29354.htm"
+      },
+      {
+        "name": "USCIS · Categories of employment authorization",
+        "url": "https://www.uscis.gov/policy-manual/volume-10-part-a-chapter-2"
+      },
+      {
+        "name": "Bureau of Labor Statistics · registered nurses",
+        "url": "https://www.bls.gov/ooh/healthcare/registered-nurses.htm"
+      }
+    ],
+    "related": "specialty-occupation"
+  },
+  {
+    "slug": "pharmacist",
+    "title": "Building a startup as a pharmacist on an H-1B",
+    "category": "Healthcare",
+    "summary": "A pharmacy background can lead to ideas in software, education or patient services. The employer, professional duties and oversight can change substantially from one idea to another.",
+    "sections": [
+      {
+        "title": "The customer adds a request",
+        "text": "Imagine a business that organizes inventory reports for independent pharmacies. A customer asks the founder to review an individual prescription question as part of the service. A technical support workflow and a professional consultation raise different issues. Ask the appropriate advisers what activities the business can offer and who may deliver them."
+      },
+      {
+        "title": "Review access to information",
+        "text": "List the information a prototype would require and where it would come from. Avoid using patient information, employer reports or internal software credentials in examples. A fictional inventory record can help explain the proposed service without exposing sensitive information. Review confidentiality, ownership and outside employment terms separately."
+      },
+      {
+        "title": "Document the founder’s real contribution",
+        "text": "If the proposed company would petition for you, identify the tasks requiring specialized preparation, the qualifications the job actually demands and what work exists today. Account for routine vendor communication, onboarding and sales. Discuss professional licensure and the scope of practice with the relevant authority. Have immigration counsel assess the role and any restrictions on second employment."
+      }
+    ],
+    "questions": [
+      {
+        "q": "Can I help my partner operate a pharmacy if they hold the license?",
+        "a": "Ask healthcare counsel about ownership, supervision and operational duties. An immigration attorney still needs to review your own responsibilities and authority to perform them."
+      },
+      {
+        "q": "What changes if the company sells a software subscription?",
+        "a": "Describe who builds, maintains and supports the product, and who answers customer requests involving professional judgment. The subscription format alone does not define your job."
+      }
+    ],
+    "sources": [
+      {
+        "name": "USCIS · Employment pathways for entrepreneurs",
+        "url": "https://www.uscis.gov/working-in-the-united-states/entrepreneur-employment-pathways/nonimmigrant-or-parole-pathways-for-entrepreneur-employment-in-the-united-states"
+      },
+      {
+        "name": "DHS · H-1B modernization and specialty occupation rules",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2024-12-18/html/2024-29354.htm"
+      },
+      {
+        "name": "USCIS · Categories of employment authorization",
+        "url": "https://www.uscis.gov/policy-manual/volume-10-part-a-chapter-2"
+      },
+      {
+        "name": "Bureau of Labor Statistics · pharmacists",
+        "url": "https://www.bls.gov/ooh/healthcare/pharmacists.htm"
+      }
+    ],
+    "related": "employment-agreement"
+  },
+  {
+    "slug": "cpa",
+    "title": "Opening a practice as a CPA on an H-1B",
+    "category": "Business and finance",
+    "summary": "A CPA license and an existing H-1B approval each address part of your current professional situation. A new practice needs its own review of services, clients, firm structure and employment.",
+    "sections": [
+      {
+        "title": "Start with the engagement letter",
+        "text": "Suppose an owner asks you to prepare management reports and occasionally respond to questions from a lender. The lender later requests a formal assurance service. Compare the requested deliverables, who can perform them, who signs and what professional standards apply. Consult the appropriate state board and professional advisers about the proposed scope and firm obligations."
+      },
+      {
+        "title": "Check client conflicts early",
+        "text": "Map possible overlap with your employer’s client base, independence policies and outside practice restrictions. Use fictional examples in public discussions and keep engagement files within their approved systems. Ask employment counsel what must be disclosed and whether any firm tools or templates may be reused."
+      },
+      {
+        "title": "Describe your complete week",
+        "text": "If the practice would petition for you, distinguish professional judgment from administrative operations, lead generation and supervising contractors. Compare a routine month with a filing deadline or audit season. Ask immigration counsel how the proposed duties, required expertise and hours would be assessed. Identify how your current employer’s peak schedule overlaps with client deadlines."
+      }
+    ],
+    "questions": [
+      {
+        "q": "What if the new firm only provides internal reports?",
+        "a": "Describe the deliverable and how customers will use it. Ask the relevant professional adviser which obligations apply and discuss the proposed role with immigration counsel separately."
+      },
+      {
+        "q": "Could a partner sign the engagement letter?",
+        "a": "A partner’s signature alone does not explain who would perform or supervise each service. Identify the work behind the document and who would be responsible for it."
+      }
+    ],
+    "sources": [
+      {
+        "name": "USCIS · Employment pathways for entrepreneurs",
+        "url": "https://www.uscis.gov/working-in-the-united-states/entrepreneur-employment-pathways/nonimmigrant-or-parole-pathways-for-entrepreneur-employment-in-the-united-states"
+      },
+      {
+        "name": "DHS · H-1B modernization and specialty occupation rules",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2024-12-18/html/2024-29354.htm"
+      },
+      {
+        "name": "USCIS · Categories of employment authorization",
+        "url": "https://www.uscis.gov/policy-manual/volume-10-part-a-chapter-2"
+      },
+      {
+        "name": "Bureau of Labor Statistics · accountants and auditors",
+        "url": "https://www.bls.gov/ooh/business-and-financial/accountants-and-auditors.htm"
+      }
+    ],
+    "related": "entity-choice"
+  },
+  {
+    "slug": "financial-analyst",
+    "title": "Launching a startup as an H-1B financial analyst",
+    "category": "Business and finance",
+    "summary": "A financial model can become a software product, a research subscription or the basis for individual client recommendations. The founder’s responsibilities can change dramatically between those versions.",
+    "sections": [
+      {
+        "title": "Follow a customer decision",
+        "text": "Imagine a product that compares operating costs across small retailers. One client asks for a custom report, another requests recommendations about a specific investment. Identify who interprets results, who communicates with the client and whether the service would involve regulated advice. Obtain an appropriate regulatory review before offering any such service."
+      },
+      {
+        "title": "Check the origin of the model",
+        "text": "Identify the datasets, assumptions, formulas and research material behind the proposed product. Ask employment counsel about company models, restricted information, data licenses, outside business activity and any compliance approvals. Keep client figures and employer material out of public demonstrations. Use fictional figures when describing the workflow."
+      },
+      {
+        "title": "Explain the analytical role",
+        "text": "An immigration attorney assessing a possible company petition will need more than a description of your current job. Outline what decisions the new position requires, which knowledge supports those decisions and what the company can realistically assign. Include sales calls, report delivery and administrative work alongside quantitative analysis. Record how reporting deadlines overlap with the first employer’s schedule."
+      }
+    ],
+    "questions": [
+      {
+        "q": "What if the report is distributed to every subscriber?",
+        "a": "Describe how it is produced, whether customers receive personal follow-up and who makes interpretive decisions. Ask a qualified adviser whether the publication raises professional obligations."
+      },
+      {
+        "q": "Could an outside firm own the customer relationships?",
+        "a": "Identify any work you would still perform, including model maintenance, report preparation and technical calls. Take the proposed agreement to counsel for an assessment of the actual role."
+      }
+    ],
+    "sources": [
+      {
+        "name": "USCIS · Employment pathways for entrepreneurs",
+        "url": "https://www.uscis.gov/working-in-the-united-states/entrepreneur-employment-pathways/nonimmigrant-or-parole-pathways-for-entrepreneur-employment-in-the-united-states"
+      },
+      {
+        "name": "USCIS · Categories of employment authorization",
+        "url": "https://www.uscis.gov/policy-manual/volume-10-part-a-chapter-2"
+      },
+      {
+        "name": "DHS · H-1B modernization and specialty occupation rules",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2024-12-18/html/2024-29354.htm"
+      },
+      {
+        "name": "Bureau of Labor Statistics · financial analysts",
+        "url": "https://www.bls.gov/ooh/business-and-financial/financial-analysts.htm"
+      }
+    ],
+    "related": "petition-evidence"
+  },
+  {
+    "slug": "market-researcher",
+    "title": "Becoming a founder as an H-1B market research analyst",
+    "category": "Business and finance",
+    "summary": "A proposed research company needs a clear account of who designs studies, recruits participants, interprets responses and presents the findings. A single client project may involve several occupations.",
+    "sections": [
+      {
+        "title": "A buyer asks for a survey",
+        "text": "A retailer wants to understand why shoppers abandon an online order. Someone must distinguish a payment issue from a delivery concern, select an appropriate sample and design questions that avoid leading respondents. The project also requires outreach, scheduling and incentive administration. Specify which activities the founder would perform personally."
+      },
+      {
+        "title": "Separate method from logistics",
+        "text": "Describe the analytical judgments required to interpret incomplete responses and how the findings would inform a business decision. Identify any work assigned to a fieldwork provider and what the founder would still supervise. If the research firm expects to petition for you, ask counsel how the responsibilities and required qualifications fit together. A company selling analysis can still assign a founder mostly operational work."
+      },
+      {
+        "title": "Check the source of participants",
+        "text": "Avoid using an employer’s contact lists, customer data or restricted research platforms without appropriate rights. Discuss any conflict with your existing employment and the obligations attached to collecting personal information. If interviews would take place in several locations, include the schedule in a worksite review before agreeing to attend."
+      }
+    ],
+    "questions": [
+      {
+        "q": "What if a client asks me to work inside its research team?",
+        "a": "Describe who controls the assignment, what the position requires and where it would be performed. Ask counsel whether the arrangement raises third-party staffing issues."
+      },
+      {
+        "q": "Can I use a previous report as a sample?",
+        "a": "Review the applicable rights and confidentiality terms first. A synthetic example can demonstrate the proposed research method without disclosing another organization’s data."
+      }
+    ],
+    "sources": [
+      {
+        "name": "USCIS · Employment pathways for entrepreneurs",
+        "url": "https://www.uscis.gov/working-in-the-united-states/entrepreneur-employment-pathways/nonimmigrant-or-parole-pathways-for-entrepreneur-employment-in-the-united-states"
+      },
+      {
+        "name": "DHS · H-1B modernization and specialty occupation rules",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2024-12-18/html/2024-29354.htm"
+      },
+      {
+        "name": "U.S. Department of Labor · Worksites",
+        "url": "https://www.dol.gov/sites/dolgov/files/WHD/legacy/files/whdfs62J.pdf"
+      },
+      {
+        "name": "Bureau of Labor Statistics · market research analysts",
+        "url": "https://www.bls.gov/ooh/business-and-financial/market-research-analysts.htm"
+      }
+    ],
+    "related": "first-customer"
+  }
+]

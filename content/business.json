@@ -1,0 +1,2186 @@
+[
+  {
+    "slug": "saas",
+    "title": "Starting a SaaS company on an H-1B",
+    "category": "Software",
+    "summary": "An H-1B holder may own a SaaS company. Building features, onboarding customers and supporting subscriptions raise separate work authorization questions.",
+    "sections": [
+      {
+        "title": "The first renewal is a useful test",
+        "text": "Picture a tool that reconciles invoices for small accounting firms. A trial customer wants to pay $99 a month if the founder will connect a second bank feed, fix failed imports and join monthly close calls. The customer sees a software subscription. The founder may be committing to integration work, troubleshooting and scheduled client service. Put the proposed tasks in the order they would occur, starting with the sales call."
+      },
+      {
+        "title": "Read the service terms against your calendar",
+        "text": "Circle promises such as “same-day support,” “custom onboarding” and “we monitor every sync.” If the product breaks at 10 a.m. on a weekday, who receives the alert? Who investigates? Who speaks with the customer? If the answer is always you, check that assumption against your current employment agreement and the specific work you are authorized to perform."
+      },
+      {
+        "title": "What your startup would need to explain",
+        "text": "An entity you control may be able to petition for you. Under the H-1B beneficiary-owner provisions, specialty occupation duties must occupy a majority of your time in that role. Describe what an ordinary week would actually contain. Designing a reconciliation algorithm, resetting passwords and calling leads raise different questions. Have counsel assess the job, the company’s obligations and when any work could begin."
+      },
+      {
+        "title": "A quick estimate for the first ten customers",
+        "text": "Suppose each new customer needs a 45-minute setup call and two 15-minute follow-ups. Ten signups create 12.5 hours of customer work. Decide whose calendar that time would occupy and include it in the proposed schedule. Review the assumptions again if the product moves upmarket."
+      }
+    ],
+    "questions": [
+      {
+        "q": "Does a free trial change the work question?",
+        "a": "A zero-dollar invoice tells you the price of access. Show counsel who would provision accounts, run demos, correct errors and add features during the trial."
+      },
+      {
+        "q": "What if a cofounder runs customer support?",
+        "a": "Give each person a named set of responsibilities and identify the fallback for outages. Include any engineering escalation that still reaches you, even if another person handles all the tickets."
+      }
+    ],
+    "sources": [
+      {
+        "name": "USCIS · Employment pathways for entrepreneurs",
+        "url": "https://www.uscis.gov/working-in-the-united-states/entrepreneur-employment-pathways/nonimmigrant-or-parole-pathways-for-entrepreneur-employment-in-the-united-states"
+      },
+      {
+        "name": "USCIS · Categories of employment authorization",
+        "url": "https://www.uscis.gov/policy-manual/volume-10-part-a-chapter-2"
+      },
+      {
+        "name": "DHS · H-1B modernization and specialty occupation rules",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2024-12-18/html/2024-29354.htm"
+      }
+    ]
+  },
+  {
+    "slug": "ai-startup",
+    "title": "Building an AI startup on an H-1B",
+    "category": "Software",
+    "summary": "An H-1B for your current employer does not automatically cover a new AI business. Describe who will train the model, prepare demos and customize it for customers.",
+    "sections": [
+      {
+        "title": "A pilot with a hidden review queue",
+        "text": "Imagine a company testing a tool that extracts dates from lease agreements. The buyer offers a paid pilot on one condition. Someone must read every low-confidence result and return corrected dates within a day. At 500 documents a week, even a 10 percent escalation rate creates 50 human reviews. At six minutes each, that is five hours of work before any evaluation, development or calls."
+      },
+      {
+        "title": "Follow the exceptions",
+        "text": "For a proposed pilot, make three columns for automated steps, human checks and genuinely unresolved work. Identify who labels examples, reviews sensitive documents, handles bugs, updates the evaluation set and meets the buyer. A vendor selling model access may handle none of these responsibilities. Review any restrictions on using employer code, training examples or internal tools with employment counsel."
+      },
+      {
+        "title": "Describe the technical problem precisely",
+        "text": "A possible startup petition needs a real, supportable role. If the proposed work is model evaluation, describe the error types, statistical methods and decisions the role requires. Include repetitive checks in the weekly picture too. Ask immigration counsel how the mix fits specialty occupation requirements and ask a payroll professional to model the full proposed schedule."
+      },
+      {
+        "title": "A clause to examine",
+        "text": "Look for a sentence such as “the vendor will verify all outputs before delivery.” In the example above, reviewing all 500 documents instead of 50 would take 50 hours at the same pace. That single clause could change the staffing plan more than a change in pricing."
+      }
+    ],
+    "questions": [
+      {
+        "q": "Can I use a personal API key for the pilot?",
+        "a": "A personal key identifies an account. It leaves work authorization, ownership of the prototype, and the customer’s permission to process documents unresolved. Address all three before moving customer data."
+      },
+      {
+        "q": "What should I take to an attorney if the model is still experimental?",
+        "a": "A description of the experiment, who benefits from it, any promised deadlines, and the expected human involvement will help. Use fictional examples in a public discussion and reserve customer records for approved private channels."
+      }
+    ],
+    "sources": [
+      {
+        "name": "USCIS · Employment pathways for entrepreneurs",
+        "url": "https://www.uscis.gov/working-in-the-united-states/entrepreneur-employment-pathways/nonimmigrant-or-parole-pathways-for-entrepreneur-employment-in-the-united-states"
+      },
+      {
+        "name": "DHS · H-1B modernization and specialty occupation rules",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2024-12-18/html/2024-29354.htm"
+      },
+      {
+        "name": "U.S. Department of Labor · Required wages",
+        "url": "https://www.dol.gov/agencies/whd/fact-sheets/62g-h1b-required-wage"
+      }
+    ]
+  },
+  {
+    "slug": "mobile-app",
+    "title": "Launching a mobile app while on an H-1B",
+    "category": "Software",
+    "summary": "Owning an app and working on its release are different activities. Review who writes the code, answers users and ships fixes before making a launch commitment.",
+    "sections": [
+      {
+        "title": "The button that changes the plan",
+        "text": "A designer has a personal habit tracker and a few friends who would like a copy. A proposed release includes a subscription, cloud sync and a seven-day email support promise. Looking only at the release date misses the earlier work of preparing a store listing, running a beta, fixing crashes and responding to testers. A timeline helps an attorney examine when the activity changed and who it served."
+      },
+      {
+        "title": "A launch calendar with names",
+        "text": "Write out one imagined release cycle. On Monday a customer reports a sync issue. Tuesday someone reproduces it. On Wednesday a new build goes for review. Friday a reviewer requests an explanation of data access. Who owns each task? Identify which responsibilities would fall to you from inside the United States, even if a collaborator or publisher is abroad."
+      },
+      {
+        "title": "Before enabling subscriptions",
+        "text": "Ask who will handle cancellations, review billing complaints and maintain the product when a phone operating system changes. Have employment counsel review any overlap with work created for your day job. Separately, ask immigration counsel about your specific involvement in distribution, maintenance and promotion. Existing employment authorization may be tied to a particular employer."
+      },
+      {
+        "title": "When a launch slips",
+        "text": "Compare an ordinary update with a rejected submission. Who can respond to a reviewer, remove a feature and resubmit the binary? Mark the decisions only the founder can currently make. If the product must launch before a conference, bring that deadline into the discussion as well."
+      }
+    ],
+    "questions": [
+      {
+        "q": "Does publishing under a studio name answer the immigration question?",
+        "a": "A studio name changes what users see. The underlying questions concern the people who create, release and maintain the app and the authority they have for those roles."
+      },
+      {
+        "q": "What if I wrote the first version years ago?",
+        "a": "Keep a dated account of where and when the original work occurred. Identify proposed updates, fixes and support separately so an adviser can consider each period on its facts."
+      }
+    ],
+    "sources": [
+      {
+        "name": "DHS · H-1B modernization and specialty occupation rules",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2024-12-18/html/2024-29354.htm"
+      },
+      {
+        "name": "USCIS · Categories of employment authorization",
+        "url": "https://www.uscis.gov/policy-manual/volume-10-part-a-chapter-2"
+      },
+      {
+        "name": "USCIS · Employment pathways for entrepreneurs",
+        "url": "https://www.uscis.gov/working-in-the-united-states/entrepreneur-employment-pathways/nonimmigrant-or-parole-pathways-for-entrepreneur-employment-in-the-united-states"
+      }
+    ]
+  },
+  {
+    "slug": "marketplace",
+    "title": "Running an online marketplace on an H-1B",
+    "category": "Software",
+    "summary": "An H-1B holder can have a stake in a marketplace. Operating it may involve recruiting sellers, resolving payment disputes and managing both sides of each transaction.",
+    "sections": [
+      {
+        "title": "Walk a disputed order through the business",
+        "text": "Suppose a platform matches local photographers with families. A family books a shoot, the photographer cancels and a refund request arrives on a Saturday. The site can collect the payment automatically. Someone still needs to determine what happened, contact a replacement, decide whether to refund and explain the outcome. Build the case around that Saturday as well as the original engineering work."
+      },
+      {
+        "title": "Identify who makes judgment calls",
+        "text": "Write down who approves provider profiles, resolves complaints, sets fees, vets replacements and answers urgent messages. Include the parts assigned to a vendor and the circumstances that bring a decision back to the founder. An automated matching system can generate more manual exceptions as volume grows. Model one week at ten bookings and another at a hundred."
+      },
+      {
+        "title": "When the founder is also an engineer",
+        "text": "The company may need specialized engineering for ranking, reliability or fraud detection. It may also need someone to call providers and settle disputes. Review the real work mix with immigration counsel. Where the H-1B beneficiary-owner rule applies, specialty occupation work must account for a majority of the time in the proposed role. Revisit the mix if the business shifts toward concierge service."
+      },
+      {
+        "title": "How quickly exceptions add up",
+        "text": "At an illustrative five disputes per hundred bookings and 35 minutes per dispute, 400 monthly bookings generate almost 12 hours of dispute handling. That calculation excludes provider screening and sales. Use separate lines for those commitments to avoid treating all of them as incidental support."
+      }
+    ],
+    "questions": [
+      {
+        "q": "Could I be a provider on my own marketplace?",
+        "a": "Treat fulfilling customer orders as a separate proposed activity. Ask who contracts for the work, where you would perform it and what authorization would cover those services."
+      },
+      {
+        "q": "What if the platform uses an outside payments company?",
+        "a": "Read which disputes the vendor owns. A processor may handle a charge reversal while someone at the marketplace still decides whether to reschedule the booking or issue a credit."
+      }
+    ],
+    "sources": [
+      {
+        "name": "USCIS · Employment pathways for entrepreneurs",
+        "url": "https://www.uscis.gov/working-in-the-united-states/entrepreneur-employment-pathways/nonimmigrant-or-parole-pathways-for-entrepreneur-employment-in-the-united-states"
+      },
+      {
+        "name": "USCIS · Categories of employment authorization",
+        "url": "https://www.uscis.gov/policy-manual/volume-10-part-a-chapter-2"
+      },
+      {
+        "name": "DHS · H-1B modernization and specialty occupation rules",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2024-12-18/html/2024-29354.htm"
+      }
+    ]
+  },
+  {
+    "slug": "developer-tools",
+    "title": "Turning an open-source project into a developer tools company on an H-1B",
+    "category": "Software",
+    "summary": "An open-source maintainer considering a business should review any support or custom work promised to paying customers before taking it on.",
+    "sections": [
+      {
+        "title": "When an issue becomes a deadline",
+        "text": "A build tool has a small group of contributors. A company offers to pay for a private release branch, priority issue triage and guaranteed compatibility with its internal deployment process. That arrangement introduces a specific customer, deliverables and an expectation of availability. Look back at prior activity as well. The first paid contract may arrive well after a project acquired commercial responsibilities."
+      },
+      {
+        "title": "Three histories worth reconstructing",
+        "text": "Create a personal chronology of contributions, including where and when they happened. Separately note the project’s governance, who controls release credentials and how new maintainers are appointed. Finally, list any proposed commercial agreements and who would fulfill them. A commit history can support a timeline but rarely captures calls, private debugging or commitments made over chat."
+      },
+      {
+        "title": "A release is a team activity",
+        "text": "Map who would sign a release, investigate regressions, publish migration instructions and communicate with enterprise users. A maintainer can have considerable influence without owning a business. Have immigration counsel examine the activities. Ask employment or IP counsel separately about software developed near your employer’s field, license terms and contributor agreements."
+      },
+      {
+        "title": "The question for a prospective sponsor",
+        "text": "Ask the sponsor what happens if a feature never ships. Would it continue funding the project, request repayment or require a named person to resolve the delay? The answer can expose deliverables that a friendly sponsorship announcement does not mention. Record the distinction in the proposed agreement."
+      }
+    ],
+    "questions": [
+      {
+        "q": "Do unpaid pull requests all count the same way?",
+        "a": "The circumstances can vary substantially. Explain the project’s purpose, who directs a contribution and whether customers or an employer depend on a specific deliverable. Avoid relying solely on the repository’s public visibility."
+      },
+      {
+        "q": "What if a sponsor pays a foundation instead of me?",
+        "a": "Show counsel the arrangement behind the payment. Distinguish general support from funding tied to a release, a response time or a named contributor’s work."
+      }
+    ],
+    "sources": [
+      {
+        "name": "USCIS · Categories of employment authorization",
+        "url": "https://www.uscis.gov/policy-manual/volume-10-part-a-chapter-2"
+      },
+      {
+        "name": "DHS · H-1B modernization and specialty occupation rules",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2024-12-18/html/2024-29354.htm"
+      },
+      {
+        "name": "USCIS · Employment pathways for entrepreneurs",
+        "url": "https://www.uscis.gov/working-in-the-united-states/entrepreneur-employment-pathways/nonimmigrant-or-parole-pathways-for-entrepreneur-employment-in-the-united-states"
+      }
+    ]
+  },
+  {
+    "slug": "hardware",
+    "title": "Starting a hardware company on an H-1B",
+    "category": "Software",
+    "summary": "An H-1B hardware founder should identify which duties would take place at a desk, a test lab and a factory. Each location can matter to a proposed role.",
+    "sections": [
+      {
+        "title": "Start at the failed prototype",
+        "text": "Imagine a desktop sensor that passes a bench test but overheats in its enclosure. A second production run is on hold. Someone has to examine test data, redesign a component, authorize changes to tooling and speak with the factory. Even a small batch can put an engineer under pressure to do several jobs in a short period. Document who would handle each one."
+      },
+      {
+        "title": "Mark the work on a map",
+        "text": "List the company address, home office, shared lab, supplier sites and expected travel. Distinguish a one-off visit from a regular pattern of hands-on work. For H-1B planning, a worksite assessment depends on the actual circumstances. Ask counsel whether the proposed locations require distinct wage, notice or filing steps before committing to visits."
+      },
+      {
+        "title": "Separate the product from the occupation",
+        "text": "An advanced device may involve both specialized design and routine fulfillment. Explain the engineering decisions, required knowledge and current design milestones. Include packing prototypes, handling returns and placing supplier orders if those duties would also fall to the founder. Review whether the complete job could support a petition and how delays would affect the operating plan."
+      },
+      {
+        "title": "An expense people often miss",
+        "text": "Consider what an extra trip to the factory would cost if only one person can perform acceptance testing. Include travel, time away from the day job and retesting fees in the estimate. Ask what changes if the delivery inspection moves from a shared lab to a supplier site."
+      }
+    ],
+    "questions": [
+      {
+        "q": "What if a factory manufactures every unit?",
+        "a": "Manufacturing is one part of the cycle. Check who specifies the design, approves substitutions, performs acceptance tests, handles defects and communicates with distributors."
+      },
+      {
+        "q": "How should a founder describe a crowdfunding reward?",
+        "a": "Record what supporters are promised, who must deliver it and when. A campaign can involve promotion, engineering, production management and customer service long before units ship. Have the proposed commitments reviewed first."
+      }
+    ],
+    "sources": [
+      {
+        "name": "USCIS · Employment pathways for entrepreneurs",
+        "url": "https://www.uscis.gov/working-in-the-united-states/entrepreneur-employment-pathways/nonimmigrant-or-parole-pathways-for-entrepreneur-employment-in-the-united-states"
+      },
+      {
+        "name": "DHS · H-1B modernization and specialty occupation rules",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2024-12-18/html/2024-29354.htm"
+      },
+      {
+        "name": "U.S. Department of Labor · Worksites",
+        "url": "https://www.dol.gov/sites/dolgov/files/WHD/legacy/files/whdfs62J.pdf"
+      }
+    ]
+  },
+  {
+    "slug": "data-products",
+    "title": "Selling a data product on an H-1B",
+    "category": "Software",
+    "summary": "A data subscription may depend on daily engineering work. Check your authority to maintain the pipeline and your rights to the underlying data separately.",
+    "sections": [
+      {
+        "title": "A report due at nine",
+        "text": "Consider a weekly benchmark for independent retailers. A supplier changes its export format overnight. Half the records now have blank product categories. Someone has to detect the change, decide whether the benchmark remains reliable, repair the import and tell subscribers what changed. That is a more accurate description of the business than “I own a spreadsheet.”"
+      },
+      {
+        "title": "Define the service level",
+        "text": "For every input, note how often it refreshes and who handles late, incomplete or inconsistent data. Add customer-specific cuts, methodology questions and corrections to the schedule. One bespoke report requested by a large subscriber can turn a standardized product into recurring client work. Describe the difference when discussing any proposed role with counsel."
+      },
+      {
+        "title": "Check the rights behind the rows",
+        "text": "Ask the relevant rights holders or counsel about the source terms, redistribution and customer confidentiality. Keep employer datasets, internal queries and private examples out of the prototype. For an immigration discussion, bring a diagram of the process with sample fields and fictional values. Explain which analytical decisions would call for specialized knowledge and which tasks are routine maintenance."
+      },
+      {
+        "title": "A practical quality-control exercise",
+        "text": "Take a sample chart and imagine the source retracts one month of data. List the customers who would need notice, the reports that would need revision and the person responsible for deciding how far back corrections go. Add the estimated effort to the work required for routine updates."
+      }
+    ],
+    "questions": [
+      {
+        "q": "Does an annual subscription mean I only work once a year?",
+        "a": "Billing frequency is a poor guide to activity. Count refreshes, customer calls, revisions and exception handling over a representative month."
+      },
+      {
+        "q": "What if I license an existing dataset to another business?",
+        "a": "Review whether the agreement requires updates, corrections, consulting hours or ongoing support. Distinguish the rights being licensed from any work you would personally perform after signing."
+      }
+    ],
+    "sources": [
+      {
+        "name": "USCIS · Employment pathways for entrepreneurs",
+        "url": "https://www.uscis.gov/working-in-the-united-states/entrepreneur-employment-pathways/nonimmigrant-or-parole-pathways-for-entrepreneur-employment-in-the-united-states"
+      },
+      {
+        "name": "USCIS · Categories of employment authorization",
+        "url": "https://www.uscis.gov/policy-manual/volume-10-part-a-chapter-2"
+      },
+      {
+        "name": "DHS · H-1B modernization and specialty occupation rules",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2024-12-18/html/2024-29354.htm"
+      }
+    ]
+  },
+  {
+    "slug": "game-studio",
+    "title": "Starting an independent game studio on an H-1B",
+    "category": "Software",
+    "summary": "A game studio can owe players support long after launch. Review your role in publishing, updates and live operations alongside your existing H-1B job.",
+    "sections": [
+      {
+        "title": "The weekend after launch",
+        "text": "Imagine a puzzle game released on Friday. On Saturday a player reports a crash that loses progress. A partner wants a patch, a distributor requests a statement and a streamer asks for footage. Running the studio means someone has to decide which of these commitments take priority. Use that scenario to identify the work you expect to perform personally."
+      },
+      {
+        "title": "Read the milestone agreement closely",
+        "text": "Separate past creative contributions from future obligations. A publisher’s advance may depend on regular builds, localization, quality checks or a named developer attending events. A royalty agreement may include ongoing maintenance. Bring the relevant dates, places and deliverables to immigration counsel before accepting a deadline. Ask a separate adviser about rights in artwork, music and software."
+      },
+      {
+        "title": "Review the real production calendar",
+        "text": "Compare a quiet month, a release month and a post-launch month. Note whether the proposed founder role changes from programming to customer service or promotion. If a company petition is being considered, ask how to evaluate the ongoing job and the work available after the release. A launch spike alone may give a distorted picture of the ordinary schedule."
+      },
+      {
+        "title": "The smallest useful production plan",
+        "text": "Pick one milestone, such as releasing a playable demo. Assign one person each to the build, asset clearances, release checklist, community announcement and crash reports. Add dates and backups. If your name appears repeatedly, bring that full range of obligations to the discussion rather than just the programming estimate."
+      }
+    ],
+    "questions": [
+      {
+        "q": "Do royalties settle whether I am working for the studio?",
+        "a": "Royalties describe a payment arrangement. An adviser still needs to understand any updates, appearances or other work you agreed to provide and where those activities occur."
+      },
+      {
+        "q": "What if another developer publishes the game?",
+        "a": "Identify which duties the publisher has accepted and which remain with you. Check patch support, promotional appearances and platform review responses in particular."
+      }
+    ],
+    "sources": [
+      {
+        "name": "DHS · H-1B modernization and specialty occupation rules",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2024-12-18/html/2024-29354.htm"
+      },
+      {
+        "name": "USCIS · Categories of employment authorization",
+        "url": "https://www.uscis.gov/policy-manual/volume-10-part-a-chapter-2"
+      },
+      {
+        "name": "USCIS · Employment pathways for entrepreneurs",
+        "url": "https://www.uscis.gov/working-in-the-united-states/entrepreneur-employment-pathways/nonimmigrant-or-parole-pathways-for-entrepreneur-employment-in-the-united-states"
+      }
+    ]
+  },
+  {
+    "slug": "consulting",
+    "title": "Starting a consulting business on an H-1B",
+    "category": "Client services",
+    "summary": "A client contract alone cannot authorize consulting on an H-1B. The real questions include which company would employ you and who directs each assignment.",
+    "sections": [
+      {
+        "title": "Two offers with the same day rate",
+        "text": "One buyer wants a written analysis of warehouse bottlenecks by the end of the quarter. Another wants a consultant to sit in its operations department three days a week, report to a line manager and take assignments from the internal queue. The fee is identical. The deliverables, reporting relationships and potentially relevant job requirements differ."
+      },
+      {
+        "title": "Read past the heading on the contract",
+        "text": "Under the DHS rule, when a beneficiary is staffed into a position in a third party’s organization, that third party’s requirements matter especially in evaluating the specialty occupation. Merely providing a service to a customer is a different arrangement. Ask immigration counsel to assess the actual structure. Include the statement of work, who sets priorities and whether anyone at the client can redirect the proposed role."
+      },
+      {
+        "title": "Put travel and downtime in the estimate",
+        "text": "Sketch one month that includes both an on-site visit and a gap between projects. Identify the locations where work would occur, the expected length of each visit and what the company expects the consultant to do between contracts. Have counsel review the worksites and ask how the employer would meet wage obligations during quiet periods."
+      },
+      {
+        "title": "One request to put in writing",
+        "text": "Ask the buyer who can assign new work after the contract is signed. A client asking for a corrected deliverable is different from a manager assigning an unrelated internal project every Monday. Preserve the answer alongside the proposal so your adviser can see how the arrangement would function."
+      }
+    ],
+    "questions": [
+      {
+        "q": "Does billing through my own LLC resolve the issue?",
+        "a": "An invoice shows which entity charges the client. It leaves open who is performing the services and whether the specific role and work locations are authorized."
+      },
+      {
+        "q": "What if the client refuses to describe the assignment?",
+        "a": "Ask which project details and supporting documents it can provide. Discuss any gaps with your attorney before relying on a generic contract or committing to a start date."
+      }
+    ],
+    "sources": [
+      {
+        "name": "DHS · H-1B modernization and specialty occupation rules",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2024-12-18/html/2024-29354.htm"
+      },
+      {
+        "name": "U.S. Department of Labor · Worksites",
+        "url": "https://www.dol.gov/sites/dolgov/files/WHD/legacy/files/whdfs62J.pdf"
+      },
+      {
+        "name": "USCIS · Employment pathways for entrepreneurs",
+        "url": "https://www.uscis.gov/working-in-the-united-states/entrepreneur-employment-pathways/nonimmigrant-or-parole-pathways-for-entrepreneur-employment-in-the-united-states"
+      }
+    ]
+  },
+  {
+    "slug": "design-studio",
+    "title": "Opening a design studio on an H-1B",
+    "category": "Client services",
+    "summary": "Owning a design studio on an H-1B does not by itself cover preparing concepts or delivering client revisions. Start with the work behind one project.",
+    "sections": [
+      {
+        "title": "The promise inside “unlimited revisions”",
+        "text": "A client asks for a new brand identity and a mobile interface. A fixed monthly price includes unlimited edits and a standing Wednesday review. Even if a freelance designer executes the work, someone must interpret feedback, agree on new directions, prioritize the queue and approve delivery. Estimate who would own each decision during a busy week."
+      },
+      {
+        "title": "Describe the design discipline",
+        "text": "Compare a proposal to research how clinicians use a complex interface with one to refresh a set of promotional banners. Both might be called design work. The methods, knowledge requirements and evidence available can be very different. Explain the actual work your company needs and why the role requires particular expertise. Let an immigration attorney assess whether the position is supportable."
+      },
+      {
+        "title": "Where projects can overlap",
+        "text": "List any shared client industries or reusable design systems from your regular job. Check who owns portfolio samples and what the current employment agreement says about inventions or outside work. If you use a sample to explain your idea, select one you have permission to share. Avoid putting confidential client material into an intake form."
+      },
+      {
+        "title": "Estimate a revision cycle",
+        "text": "Four clients requesting three rounds of edits each month would produce twelve reviews. At 30 minutes for feedback and 20 minutes for a client response, that is ten hours before any design work. Include reviews of outsourced work if those would also fall to the founder."
+      }
+    ],
+    "questions": [
+      {
+        "q": "Could I direct a freelancer without doing the design myself?",
+        "a": "Writing the brief, running critiques and approving work are activities in their own right. Include the proposed direction and supervision in your immigration review."
+      },
+      {
+        "q": "Does the studio need a separate person for sales?",
+        "a": "Start by describing who would pitch, negotiate, handle proposals and issue invoices. Ask counsel how those responsibilities fit the proposed founder role and its actual time allocation."
+      }
+    ],
+    "sources": [
+      {
+        "name": "USCIS · Employment pathways for entrepreneurs",
+        "url": "https://www.uscis.gov/working-in-the-united-states/entrepreneur-employment-pathways/nonimmigrant-or-parole-pathways-for-entrepreneur-employment-in-the-united-states"
+      },
+      {
+        "name": "USCIS · Categories of employment authorization",
+        "url": "https://www.uscis.gov/policy-manual/volume-10-part-a-chapter-2"
+      },
+      {
+        "name": "DHS · H-1B modernization and specialty occupation rules",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2024-12-18/html/2024-29354.htm"
+      }
+    ]
+  },
+  {
+    "slug": "marketing-agency",
+    "title": "Starting a marketing agency while on an H-1B",
+    "category": "Client services",
+    "summary": "A marketing retainer may commit you to regular work for another business. Identify who manages ads, meets clients and responds to changes in campaign performance.",
+    "sections": [
+      {
+        "title": "Read the response-time clause",
+        "text": "Imagine a small business paying for search advertising and weekly reporting. It expects its agency to stop an overspending campaign within an hour. An automated rule can flag unusual spending, but someone may still need to contact the client, change a budget or explain what happened. Identify the person who would have authority and availability to handle each step."
+      },
+      {
+        "title": "Compare two kinds of agency work",
+        "text": "Setting up a measurement study and interpreting conflicting results might involve specialized analysis. Preparing a routine report, organizing a shoot and answering a client chat are different parts of the business. If your agency is considering an H-1B petition, lay out the full mix and the knowledge required for each proposed responsibility. A broad strategist title tells an adviser very little."
+      },
+      {
+        "title": "Budget for losing an account",
+        "text": "Model the month after a major customer pauses spending. Separate the client’s advertising budget from revenue the agency earns. What remains for wages, contractors and account administration? Discuss pay obligations with the appropriate professionals, especially if the company has little other work to assign. Losing a client can affect cash flow faster than the company can change its commitments."
+      },
+      {
+        "title": "Separate the fees from the money passing through",
+        "text": "On an illustrative $12,000 monthly invoice, $10,000 might go directly to media purchases. That leaves $2,000 before editing, production, software or wages. Ask the accountant to show how client funds and operating cash are tracked and what happens if reimbursement arrives late."
+      }
+    ],
+    "questions": [
+      {
+        "q": "What if a contractor has the only login to the advertising account?",
+        "a": "Ask who approves spend, chooses audiences and communicates with the client. Review any duties that would remain with you even without direct account access."
+      },
+      {
+        "q": "Can I work on a speculative pitch before a contract exists?",
+        "a": "Describe the proposed pitch work, intended client, materials and who benefits to counsel first. A future contract date alone cannot settle the status of earlier activity."
+      }
+    ],
+    "sources": [
+      {
+        "name": "DHS · H-1B modernization and specialty occupation rules",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2024-12-18/html/2024-29354.htm"
+      },
+      {
+        "name": "USCIS · Categories of employment authorization",
+        "url": "https://www.uscis.gov/policy-manual/volume-10-part-a-chapter-2"
+      },
+      {
+        "name": "U.S. Department of Labor · Nonproductive time",
+        "url": "https://www.dol.gov/sites/dolgov/files/WHD/legacy/files/whdfs62I.pdf"
+      }
+    ]
+  },
+  {
+    "slug": "software-agency",
+    "title": "Starting a software development agency on an H-1B",
+    "category": "Client services",
+    "summary": "An agency may sell a finished product or supply a developer’s time. That difference can affect the evidence a second H-1B employer would need.",
+    "sections": [
+      {
+        "title": "The client changes the scope",
+        "text": "A founder expects to deliver a booking system through an overseas team. During negotiations the client asks the founder to join daily standups, review every pull request and cover incidents during U.S. working hours. The proposed job now includes responsibilities that were absent from the original estimate. Identify the new commitments before accepting the revised terms."
+      },
+      {
+        "title": "Identify the actual manager",
+        "text": "Write out who assigns tickets, decides which features ship, approves absences and evaluates the founder’s work. If the arrangement fills a role within the customer’s organization, the rules for third-party staffing may be relevant. Ask counsel to compare the written scope with the working relationship and determine which party’s requirements and documentation matter."
+      },
+      {
+        "title": "Make the handoff visible",
+        "text": "Pick a feature and trace it from the customer request through estimation, testing, deployment and bug reports. Mark each decision the U.S. founder would make and the time zone in which someone expects a response. Include planned client visits, remote work and the day job schedule. The resulting handoff map can reveal whether the proposed hours are realistic."
+      },
+      {
+        "title": "What to ask about support",
+        "text": "Ask the customer to choose between a target response time and a target resolution time. Acknowledging a bug within an hour might take minutes. Fixing it within an hour may require an engineer to remain available throughout the day. Add that expectation to the role description before review."
+      }
+    ],
+    "questions": [
+      {
+        "q": "What if all the coding happens outside the United States?",
+        "a": "Account management, architecture decisions and technical review may still happen in the United States. Identify the people performing each task and discuss your own activities separately."
+      },
+      {
+        "q": "What does an attorney need besides the master services agreement?",
+        "a": "Ask whether the statement of work, reporting structure, sample deliverables and projected schedule would help. Explain any expected practices that differ from what the contract currently says."
+      }
+    ],
+    "sources": [
+      {
+        "name": "DHS · H-1B modernization and specialty occupation rules",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2024-12-18/html/2024-29354.htm"
+      },
+      {
+        "name": "U.S. Department of Labor · Worksites",
+        "url": "https://www.dol.gov/sites/dolgov/files/WHD/legacy/files/whdfs62J.pdf"
+      },
+      {
+        "name": "USCIS · Employment pathways for entrepreneurs",
+        "url": "https://www.uscis.gov/working-in-the-united-states/entrepreneur-employment-pathways/nonimmigrant-or-parole-pathways-for-entrepreneur-employment-in-the-united-states"
+      }
+    ]
+  },
+  {
+    "slug": "staffing",
+    "title": "Starting a recruiting or staffing firm on an H-1B",
+    "category": "Client services",
+    "summary": "Owning a recruiting firm is separate from personally sourcing candidates or managing contract staff. Look at the service you plan to provide and who performs it.",
+    "sections": [
+      {
+        "title": "Follow one placement from start to finish",
+        "text": "A startup wants to hire a permanent engineer. It might pay a recruiter once the candidate joins. It might instead ask a staffing firm to employ the engineer and assign them to the startup. In the second arrangement, payroll, assignment changes and time between projects become important questions for whoever operates the firm."
+      },
+      {
+        "title": "Focus on the founder’s own position",
+        "text": "Distinguish the roles being filled for customers from the job the founder expects to hold. A customer’s need for specialist engineers does not establish the requirements of a founder’s recruiting role. Document sourcing, screening, sales, technical assessment and business management honestly. Have counsel evaluate the occupation and the real allocation of responsibilities if the firm hopes to petition for the founder."
+      },
+      {
+        "title": "Test a failed placement",
+        "text": "What happens when an end client cancels after a worker has joined? Identify who is the employer, what wages may remain payable, who finds another assignment and who handles communication. For any H-1B staffing arrangement, involve appropriate counsel on third-party requirements and periods without assignments. A contingency reserve in a budget cannot answer those legal questions."
+      },
+      {
+        "title": "A simple funding exercise",
+        "text": "Imagine a buyer paying invoices after 45 days while the firm pays workers every two weeks. More than one payday can pass before the first client payment arrives. Ask an accountant to model the cash gap, including a delayed invoice and the loss of an assignment."
+      }
+    ],
+    "questions": [
+      {
+        "q": "Does a referral-only model remove the need to review my activity?",
+        "a": "Explain who identifies candidates, arranges interviews and earns the fee. A short introduction and recurring paid sourcing can involve very different facts."
+      },
+      {
+        "q": "What if I build an automated matching engine?",
+        "a": "Describe the actual technical development, who performs it and whether the work continues after launch. Separately list manual screening and customer services promised to employers."
+      }
+    ],
+    "sources": [
+      {
+        "name": "DHS · H-1B modernization and specialty occupation rules",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2024-12-18/html/2024-29354.htm"
+      },
+      {
+        "name": "USCIS · Employment pathways for entrepreneurs",
+        "url": "https://www.uscis.gov/working-in-the-united-states/entrepreneur-employment-pathways/nonimmigrant-or-parole-pathways-for-entrepreneur-employment-in-the-united-states"
+      },
+      {
+        "name": "U.S. Department of Labor · Nonproductive time",
+        "url": "https://www.dol.gov/sites/dolgov/files/WHD/legacy/files/whdfs62I.pdf"
+      }
+    ]
+  },
+  {
+    "slug": "accounting",
+    "title": "Starting a bookkeeping or accounting firm on an H-1B",
+    "category": "Client services",
+    "summary": "An H-1B at an accounting firm does not automatically cover your own practice. Separate bookkeeping, professional judgments and client management when describing the role.",
+    "sections": [
+      {
+        "title": "What happens at month-end?",
+        "text": "Imagine three clients who each expect their books closed by the fifth business day. A missing receipt requires a phone call. A transaction needs classification. A lender requests a signed statement. Each task may land with a different person, and each has a different deadline. Put the work on one calendar alongside obligations at your current job."
+      },
+      {
+        "title": "Describe exactly what you intend to offer",
+        "text": "List reconciliations, payroll coordination, tax preparation, financial statement work and client advisory services separately. Ask the relevant licensing authority or professional adviser which services, titles and signatures are regulated where you intend to practice. Keep the authorization to perform work in the United States as a separate question for an immigration attorney."
+      },
+      {
+        "title": "A client-facing role needs real boundaries",
+        "text": "A founder who hires others for the accounting work might still handle client intake, review reports and supervise staff. If the business intends to petition for the founder, describe the decisions the founder would personally make. Ask how the occupational requirements, credentials and mix of administrative work would be evaluated. Use synthetic accounting examples to discuss the workflow without exposing client information."
+      },
+      {
+        "title": "Plan around a difficult close",
+        "text": "One client might submit every document on time while another sends a month of receipts the evening before the deadline. Ask which decisions can wait, who can contact the client and who must approve a final adjustment. Put those responsibilities in the estimate for a busy week."
+      }
+    ],
+    "questions": [
+      {
+        "q": "Can a licensed partner sign everything for the firm?",
+        "a": "Ask the relevant licensing authority how supervision, ownership and signing rules apply. Separately establish what work each person would perform leading up to the signature."
+      },
+      {
+        "q": "What changes during tax season?",
+        "a": "Estimate the busiest week as well as a normal month. Bring the expected changes in responsibilities, location and working hours to counsel before adding seasonal commitments."
+      }
+    ],
+    "sources": [
+      {
+        "name": "USCIS · Employment pathways for entrepreneurs",
+        "url": "https://www.uscis.gov/working-in-the-united-states/entrepreneur-employment-pathways/nonimmigrant-or-parole-pathways-for-entrepreneur-employment-in-the-united-states"
+      },
+      {
+        "name": "DHS · H-1B modernization and specialty occupation rules",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2024-12-18/html/2024-29354.htm"
+      },
+      {
+        "name": "U.S. Small Business Administration · Launch your business",
+        "url": "https://www.sba.gov/counseling/launch-your-business/"
+      }
+    ]
+  },
+  {
+    "slug": "engineering-firm",
+    "title": "Starting an engineering consultancy on an H-1B",
+    "category": "Client services",
+    "summary": "Engineering consulting can involve analysis at home and inspections on a client site. Both the proposed duties and work locations deserve review before the first engagement.",
+    "sections": [
+      {
+        "title": "Trace a design revision",
+        "text": "Suppose a manufacturer needs a new enclosure for a device. The project calls for thermal modeling, a visit to the production line, review of supplier drawings and a final recommendation. Identify who is responsible for the calculations, who can request changes and who accepts the result. A job description saying “engineering services” misses most of those facts."
+      },
+      {
+        "title": "Separate qualifications from work locations",
+        "text": "Ask the appropriate professional board or adviser which services and signatures require specific credentials. Then give immigration counsel a schedule of where the proposed work would happen. Recurring days at a plant can call for a different worksite assessment from an isolated meeting. Explain where real work takes place even if the company has one mailing address."
+      },
+      {
+        "title": "Who controls the assignment?",
+        "text": "A consultancy may deliver an independent report or supply an engineer who fills a place on the client’s team. Ask how the actual reporting structure affects any petition. Include the technical methods and knowledge required along with the time reserved for proposals, travel coordination and vendor calls. If your day job involves similar technology, request a separate review of confidentiality and invention ownership."
+      },
+      {
+        "title": "Test the proposal against a surprise visit",
+        "text": "A client might request a next-day inspection at a supplier in a different state. Ask whether the contract requires the named founder to attend or permits another qualified engineer. Check who can authorize travel and seek worksite advice before the company accepts a recurring on-site commitment."
+      }
+    ],
+    "questions": [
+      {
+        "q": "Can an existing engineering credential resolve the immigration issue?",
+        "a": "A credential may be relevant to professional practice or qualifications. An attorney still needs to examine the employer, role and employment authorization separately."
+      },
+      {
+        "q": "What if a customer adds a second facility?",
+        "a": "Document the proposed work, frequency and location. Ask about any worksite or petition implications before accepting the revised assignment or scheduling the trip."
+      }
+    ],
+    "sources": [
+      {
+        "name": "DHS · H-1B modernization and specialty occupation rules",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2024-12-18/html/2024-29354.htm"
+      },
+      {
+        "name": "USCIS · Employment pathways for entrepreneurs",
+        "url": "https://www.uscis.gov/working-in-the-united-states/entrepreneur-employment-pathways/nonimmigrant-or-parole-pathways-for-entrepreneur-employment-in-the-united-states"
+      },
+      {
+        "name": "U.S. Department of Labor · Worksites",
+        "url": "https://www.dol.gov/sites/dolgov/files/WHD/legacy/files/whdfs62J.pdf"
+      }
+    ]
+  },
+  {
+    "slug": "fractional-cto",
+    "title": "Offering fractional CTO services on an H-1B",
+    "category": "Client services",
+    "summary": "A fractional CTO contract can create obligations to multiple companies. Map the technical duties, management authority and hours for each proposed engagement.",
+    "sections": [
+      {
+        "title": "Compare two calendars",
+        "text": "A seed-stage startup wants a monthly architecture review and a written risk assessment. Another wants someone to manage engineers, join board meetings and represent the company in customer diligence calls. The same title could describe both jobs. The second arrangement may require daily availability even if the agreement promises only a few hours a week."
+      },
+      {
+        "title": "Clarify the chain of responsibility",
+        "text": "Who could change the priorities for the week? Who has authority to hire, sign contracts or approve releases? If a founder’s consulting company would petition for the role, have counsel assess whether the engagements involve independent project delivery or staffing a position inside a third party’s hierarchy. Ask how each arrangement should be documented."
+      },
+      {
+        "title": "Estimate the hours a title hides",
+        "text": "Include reading incident reports, handling messages between meetings, reviewing recruiting decisions and traveling to off-sites. Map those hours against your primary employment and each proposed work location. A client who expects priority response during business hours may be asking for more than the available schedule can support. Check any conflicts and fiduciary responsibilities with the appropriate advisers."
+      },
+      {
+        "title": "Look for a collision",
+        "text": "If two clients schedule leadership calls at the same time, is either one entitled to your attendance? Review notice requirements, minimum availability and the ability to send a substitute. Include informal expectations about urgent messages because a monthly meeting limit may leave those completely unaddressed."
+      }
+    ],
+    "questions": [
+      {
+        "q": "Can I invoice three startups through one company?",
+        "a": "The billing route alone cannot establish whether all of the arrangements are covered. Show counsel each agreement, actual client relationship and location where services would be performed."
+      },
+      {
+        "q": "What if a startup offers options for an advisory role?",
+        "a": "Read the vesting conditions and list the activities expected in return. Bring specific commitments and timing to an immigration attorney before accepting duties."
+      }
+    ],
+    "sources": [
+      {
+        "name": "DHS · H-1B modernization and specialty occupation rules",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2024-12-18/html/2024-29354.htm"
+      },
+      {
+        "name": "U.S. Department of Labor · Worksites",
+        "url": "https://www.dol.gov/sites/dolgov/files/WHD/legacy/files/whdfs62J.pdf"
+      },
+      {
+        "name": "USCIS · Employment pathways for entrepreneurs",
+        "url": "https://www.uscis.gov/working-in-the-united-states/entrepreneur-employment-pathways/nonimmigrant-or-parole-pathways-for-entrepreneur-employment-in-the-united-states"
+      }
+    ]
+  },
+  {
+    "slug": "ecommerce",
+    "title": "Starting an e-commerce store on an H-1B",
+    "category": "Commerce",
+    "summary": "An H-1B holder may own an online store. Review who selects products, updates listings and handles returns before assuming that an automated checkout makes it passive.",
+    "sections": [
+      {
+        "title": "The return that tests your plan",
+        "text": "Imagine a customer receives the wrong size and needs an exchange before a trip. The warehouse can dispatch a replacement. Someone still has to decide whether to waive shipping, confirm stock, contact the buyer and correct the listing. Follow the problem all the way back to the product description. Which of those steps would you personally own?"
+      },
+      {
+        "title": "Read the fulfillment agreement",
+        "text": "Highlight what the vendor will do, what it may do for an extra fee and what it sends back to the merchant. Add purchase orders, product photography, discounts, chargebacks and inbox coverage. For each item, record the proposed operator, location and regularity. A store with an external warehouse may still have an owner handling sales and customer operations every evening."
+      },
+      {
+        "title": "If the store wants to employ you",
+        "text": "An online business model does not establish a specialty occupation. Describe the real position the store needs, how much work exists and which duties require specific expertise. Have counsel assess whether any proposed founder job is supportable. Separately ask a business adviser which registrations or permits apply to your products and locations."
+      },
+      {
+        "title": "Work backward from a return",
+        "text": "Suppose a vendor handles 90 out of 100 returns without help. The other ten require a 20-minute decision from the merchant. That adds more than three hours of exception handling. Ask how that would change in a holiday month when volume and exchange requests both rise."
+      }
+    ],
+    "questions": [
+      {
+        "q": "Does it matter if I sell through an established marketplace?",
+        "a": "The platform may handle checkout, shipment tracking or customer messages. Identify the tasks it leaves to the seller and who would perform them before drawing conclusions."
+      },
+      {
+        "q": "What if I only sell a few products a month?",
+        "a": "Low volume can change how much time a role requires. Explain both the transaction count and the work between orders, such as marketing, supplier negotiation and customer correspondence."
+      }
+    ],
+    "sources": [
+      {
+        "name": "DHS · H-1B modernization and specialty occupation rules",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2024-12-18/html/2024-29354.htm"
+      },
+      {
+        "name": "USCIS · Categories of employment authorization",
+        "url": "https://www.uscis.gov/policy-manual/volume-10-part-a-chapter-2"
+      },
+      {
+        "name": "U.S. Small Business Administration · Launch your business",
+        "url": "https://www.sba.gov/counseling/launch-your-business/"
+      }
+    ]
+  },
+  {
+    "slug": "amazon-fba",
+    "title": "Starting an Amazon FBA business on an H-1B",
+    "category": "Commerce",
+    "summary": "Fulfillment by Amazon can take shipping off a founder’s calendar. Buying inventory, managing listings and responding to account issues may still be work for the store.",
+    "sections": [
+      {
+        "title": "A listing goes offline",
+        "text": "Suppose an inventory shipment is already in transit when a listing is suspended. Someone needs to locate supplier documents, check product images, decide whether to place another order and handle the marketplace correspondence. A founder who thought the business would need one monthly review might suddenly become its daily operator."
+      },
+      {
+        "title": "Audit a proposed seller account",
+        "text": "List who would select products, negotiate with manufacturers, prepare listings, set prices and control advertising. Add the person responsible for replenishment decisions and account health. Where an agency is involved, check whether it can make decisions itself or must wait for the founder to approve each action. Estimate both scheduled work and emergencies."
+      },
+      {
+        "title": "Review the proposed job honestly",
+        "text": "A storefront owner may also want to develop proprietary replenishment software. Describe how much of the proposed role would involve building and maintaining the system, what specialized knowledge it requires and how much time would go to operating the store. Ask counsel to evaluate the complete position before relying on an owner-sponsored arrangement."
+      },
+      {
+        "title": "The second purchase order",
+        "text": "Run through a proposed reorder from the first low-stock alert to final approval of supplier payment. Record who chooses the order size, checks the product, commits cash and handles any missing stock. Then consider who would take each step if the primary operator were unavailable for a week."
+      }
+    ],
+    "questions": [
+      {
+        "q": "What if a family member manages the account?",
+        "a": "Record who has access, makes purchasing decisions, answers the marketplace and resolves exceptions. The account name and the people doing the work can differ."
+      },
+      {
+        "q": "Could the business pay me only through distributions?",
+        "a": "Ask a tax adviser to explain the proposed payments and an immigration attorney to assess the activities. A distribution label does not resolve what work was performed or what employment obligations may apply."
+      }
+    ],
+    "sources": [
+      {
+        "name": "DHS · H-1B modernization and specialty occupation rules",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2024-12-18/html/2024-29354.htm"
+      },
+      {
+        "name": "USCIS · Categories of employment authorization",
+        "url": "https://www.uscis.gov/policy-manual/volume-10-part-a-chapter-2"
+      },
+      {
+        "name": "USCIS · Employment pathways for entrepreneurs",
+        "url": "https://www.uscis.gov/working-in-the-united-states/entrepreneur-employment-pathways/nonimmigrant-or-parole-pathways-for-entrepreneur-employment-in-the-united-states"
+      }
+    ]
+  },
+  {
+    "slug": "dropshipping",
+    "title": "Starting a dropshipping business on an H-1B",
+    "category": "Commerce",
+    "summary": "Dropshipping can outsource delivery while leaving pricing, marketing and refunds with the merchant. Identify what you personally would do from the United States.",
+    "sections": [
+      {
+        "title": "A parcel takes three extra weeks",
+        "text": "Imagine the store advertises a seven-day delivery window. A supplier runs out of inventory and offers a substitute. The merchant must decide what to tell buyers, whether to issue refunds and whether to pause the ads. Ask who would make those decisions and who would be expected to answer customers if the problem occurs during the founder’s regular working hours."
+      },
+      {
+        "title": "Check what the automation really covers",
+        "text": "Trace a failed transaction through the store’s tools. A script might route an order and email a receipt. It may leave someone to approve an address change, investigate a chargeback or decide whether a substitute product is acceptable. Write down every time the proposed workflow waits for your decision. Include any setup or maintenance you would perform."
+      },
+      {
+        "title": "A cross-border supplier adds another question",
+        "text": "The location of the manufacturer is only one point on the map. Identify where the customer service, product selection, advertising and management would occur. Have immigration counsel review your own activities in the United States. Ask a business adviser separately about obligations arising from the products and sales markets."
+      },
+      {
+        "title": "Price an ordinary refund problem",
+        "text": "A delayed shipment can force a store to refund customers while the supplier investigates a claim. Ten refunds of $70 each require $700 in customer payments, before any replacement orders. Include the person who handles the investigation and the source of the cash in your plan."
+      }
+    ],
+    "questions": [
+      {
+        "q": "Does a fully automated store count as passive ownership?",
+        "a": "Ask for an assessment of the actual tasks and responsibilities, including who built the system and who acts when it fails. “Automated” alone provides too little information."
+      },
+      {
+        "q": "What if I buy an existing store?",
+        "a": "Review the seller’s operating procedures, vendor agreements and recent support issues. Find out which tasks transfer to the buyer on closing day before agreeing to take control."
+      }
+    ],
+    "sources": [
+      {
+        "name": "DHS · H-1B modernization and specialty occupation rules",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2024-12-18/html/2024-29354.htm"
+      },
+      {
+        "name": "USCIS · Categories of employment authorization",
+        "url": "https://www.uscis.gov/policy-manual/volume-10-part-a-chapter-2"
+      },
+      {
+        "name": "U.S. Small Business Administration · Launch your business",
+        "url": "https://www.sba.gov/counseling/launch-your-business/"
+      }
+    ]
+  },
+  {
+    "slug": "subscription-box",
+    "title": "Starting a subscription box business on an H-1B",
+    "category": "Commerce",
+    "summary": "Owning a subscription box business and running its monthly fulfillment cycle are separate matters. Check who selects products, arranges packing and handles late deliveries.",
+    "sections": [
+      {
+        "title": "The week the supplier cancels",
+        "text": "A proposed stationery box promises five products to 300 subscribers. A supplier falls short by 100 units. Someone must find a replacement, approve the budget, send revised packing instructions and decide what affected customers will receive. A logistics company may handle assembly and still wait for the founder to make every commercial decision."
+      },
+      {
+        "title": "Lay out a complete cycle",
+        "text": "Start at the product selection meeting and end when refunds and replacements are settled. Include sourcing samples, negotiating quantities, arranging photography, preparing inserts and handling failed renewals. Mark which activities repeat every month and which happen only when a problem occurs. Take both the peak week and the quiet week into an employment review."
+      },
+      {
+        "title": "Look at the cash before the boxes ship",
+        "text": "A company may need to pay suppliers before subscription revenue is available. If it proposes to employ the founder, add the proposed wage schedule and employer costs to the cash calendar. Ask how wage obligations would work through a seasonal pause or a weak renewal month. Keep refund reserves separate from amounts available for normal expenses."
+      },
+      {
+        "title": "An overlooked customer promise",
+        "text": "A box that lets buyers change one item until midnight adds a separate cutoff to the packing process. Determine who reconciles the changes, what happens if inventory runs out and who can authorize a substitute. Those answers explain the work created by a seemingly minor feature."
+      }
+    ],
+    "questions": [
+      {
+        "q": "Can I treat curation as just choosing things I like?",
+        "a": "Explain whether the selections are personal or are promised to paying subscribers. Describe sample reviews, purchasing decisions and deadlines so an adviser can assess the activity."
+      },
+      {
+        "q": "What if a partner runs the packing operation?",
+        "a": "Check who sets quantities, chooses replacements and approves changes. Having someone else assemble each package leaves the rest of the business to be accounted for."
+      }
+    ],
+    "sources": [
+      {
+        "name": "DHS · H-1B modernization and specialty occupation rules",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2024-12-18/html/2024-29354.htm"
+      },
+      {
+        "name": "USCIS · Categories of employment authorization",
+        "url": "https://www.uscis.gov/policy-manual/volume-10-part-a-chapter-2"
+      },
+      {
+        "name": "U.S. Department of Labor · Required wages",
+        "url": "https://www.dol.gov/agencies/whd/fact-sheets/62g-h1b-required-wage"
+      }
+    ]
+  },
+  {
+    "slug": "digital-products",
+    "title": "Selling templates and digital downloads on an H-1B",
+    "category": "Commerce",
+    "summary": "An existing download can sell without a new commission. An H-1B holder should separately review the work of creating, promoting and customizing products for buyers.",
+    "sections": [
+      {
+        "title": "A $20 file becomes a service",
+        "text": "A founder designs a financial planning spreadsheet. Buyers can download it automatically. Then someone requests a new currency, another asks for a private walkthrough and a company wants its own branded edition. A checkout page can hide a growing queue of customization and support. Mark when each expectation arose and who would handle it."
+      },
+      {
+        "title": "Look backward as well as forward",
+        "text": "Record when and where the original file was created, what resources were used and whether it overlaps with the founder’s work for an employer. Keep any relevant license and ownership terms handy. A product created before a move to the United States can still raise separate questions about current promotion, maintenance or customer service."
+      },
+      {
+        "title": "Read the small promises",
+        "text": "“Lifetime updates,” “email me anytime” and “monthly office hours” describe different levels of involvement. Estimate the effort to honor each promise if sales increase tenfold. Bring the proposed product description and a realistic support plan to immigration counsel. Ask employment counsel separately about rights in material developed while employed."
+      },
+      {
+        "title": "Estimate a custom edition",
+        "text": "A bulk buyer might request its logo, a private orientation and quarterly changes to ten templates. Treat that proposal as a separate project in your planning notes. Calculate the time for onboarding, changes, approval calls and troubleshooting before assuming one more sale creates little ongoing work."
+      }
+    ],
+    "questions": [
+      {
+        "q": "Does the platform’s automatic delivery settle whether the income is passive?",
+        "a": "Automatic delivery handles one transaction step. The creation, marketing, revision and support behind the file still need to be understood. Discuss the payment treatment with a tax professional separately."
+      },
+      {
+        "q": "Would a one-time license be different from a subscription?",
+        "a": "Compare the obligations under both agreements. A single fee can include years of updates, while a limited license may impose a different set of duties. The actual commitments are more informative than the billing label."
+      }
+    ],
+    "sources": [
+      {
+        "name": "DHS · H-1B modernization and specialty occupation rules",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2024-12-18/html/2024-29354.htm"
+      },
+      {
+        "name": "USCIS · Categories of employment authorization",
+        "url": "https://www.uscis.gov/policy-manual/volume-10-part-a-chapter-2"
+      },
+      {
+        "name": "USCIS · Employment pathways for entrepreneurs",
+        "url": "https://www.uscis.gov/working-in-the-united-states/entrepreneur-employment-pathways/nonimmigrant-or-parole-pathways-for-entrepreneur-employment-in-the-united-states"
+      }
+    ]
+  },
+  {
+    "slug": "youtube",
+    "title": "Starting a YouTube channel while on an H-1B",
+    "category": "Media",
+    "summary": "Turning on YouTube ads is only one event to review. Sponsorship promises and a regular production schedule can matter even before the first payout.",
+    "sections": [
+      {
+        "title": "From a camera test to a publishing calendar",
+        "text": "Suppose someone posts an occasional travel diary. Later a brand offers free equipment in exchange for a review, a link and a scheduled release. A business may be forming around activities that once had no external deadline. Document what changed, who requested it and whether any commitment was made before money arrived."
+      },
+      {
+        "title": "Look at the work behind one video",
+        "text": "For a proposed episode, list research, scripting, filming, editing, thumbnail production, sponsor approval, uploading and audience moderation. Add negotiations and follow-up reporting. Include where each person performs the work. If a contractor edits the footage, you may still be expected to appear on camera, direct revisions and approve sponsor language."
+      },
+      {
+        "title": "Ask about commitments before accepting them",
+        "text": "An offer may specify a delivery date, talking points and a second version if the sponsor dislikes the first cut. Take the actual terms to counsel, including noncash benefits and any affiliate arrangement. Ask separately about your current employer’s media policies, confidential information and ownership of material filmed with company resources."
+      },
+      {
+        "title": "Look beyond subscriber counts",
+        "text": "A small channel with a contracted production schedule can carry heavier obligations than a large archive of old videos. Show counsel a representative brief, publication calendar and example of what you would owe the sponsor after release. Include any required appearances on the brand’s other channels."
+      }
+    ],
+    "questions": [
+      {
+        "q": "Can I leave an old channel online while I consider my options?",
+        "a": "Describe past uploads, any ongoing payments and your proposed involvement in maintaining, promoting or updating the channel. Request individual advice about those facts."
+      },
+      {
+        "q": "What if a sponsor sends equipment instead of a check?",
+        "a": "Record whether anything is expected in return, including a review, specific coverage or a public link. A payment method alone cannot answer whether the proposed activity is authorized."
+      }
+    ],
+    "sources": [
+      {
+        "name": "USCIS · Categories of employment authorization",
+        "url": "https://www.uscis.gov/policy-manual/volume-10-part-a-chapter-2"
+      },
+      {
+        "name": "DHS · H-1B modernization and specialty occupation rules",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2024-12-18/html/2024-29354.htm"
+      },
+      {
+        "name": "USCIS · Employment pathways for entrepreneurs",
+        "url": "https://www.uscis.gov/working-in-the-united-states/entrepreneur-employment-pathways/nonimmigrant-or-parole-pathways-for-entrepreneur-employment-in-the-united-states"
+      }
+    ]
+  },
+  {
+    "slug": "newsletter",
+    "title": "Running a paid newsletter on an H-1B",
+    "category": "Media",
+    "summary": "A paid newsletter can create recurring writing and customer obligations. Review your publishing schedule, sponsorship agreements and role in the business before accepting subscriptions.",
+    "sections": [
+      {
+        "title": "A Friday deadline changes the week",
+        "text": "A writer shares interesting engineering articles with friends. Later, readers ask for a paid weekly brief with company analysis and a private Q&A. The paid edition would require research, editorial choices, customer replies and a delivery promise. Map the proposed work before announcing a launch date, including the hours spent on free issues used to attract subscribers."
+      },
+      {
+        "title": "Follow the sponsorship agreement",
+        "text": "A sponsor may request copy edits, a specific audience segment, placement in three editions or a replacement send if a link fails. Who would negotiate that commitment and sign off on the final issue? Include the time spent on reporting and renewals. An outside writer might produce the article while the founder handles the entire commercial relationship."
+      },
+      {
+        "title": "Review the employer overlap",
+        "text": "If the newsletter covers the same industry as your current job, identify which examples, contacts and materials you propose to use. Ask employment counsel about confidentiality and outside publishing. Ask immigration counsel to assess editorial and commercial tasks separately. Keep private subscriber information and confidential drafts out of public discussions."
+      },
+      {
+        "title": "A useful test for recurring commitments",
+        "text": "Imagine pausing publication for a month. Which subscribers would expect refunds, which sponsors would demand another placement and which members would lose access to a promised live session? Those answers help identify future services the founder may be expected to deliver and the work required to resume."
+      }
+    ],
+    "questions": [
+      {
+        "q": "Does keeping the newsletter free settle the question?",
+        "a": "A free newsletter can have many purposes. Explain the audience, frequency, any sponsor obligations and how it relates to a business so counsel can review the actual situation."
+      },
+      {
+        "q": "What if the revenue comes from an archive?",
+        "a": "Separate access to older material from current promotion, editing, member support and scheduled releases. Bring the original publication dates and any ongoing commitments to the discussion."
+      }
+    ],
+    "sources": [
+      {
+        "name": "USCIS · Categories of employment authorization",
+        "url": "https://www.uscis.gov/policy-manual/volume-10-part-a-chapter-2"
+      },
+      {
+        "name": "DHS · H-1B modernization and specialty occupation rules",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2024-12-18/html/2024-29354.htm"
+      },
+      {
+        "name": "USCIS · Employment pathways for entrepreneurs",
+        "url": "https://www.uscis.gov/working-in-the-united-states/entrepreneur-employment-pathways/nonimmigrant-or-parole-pathways-for-entrepreneur-employment-in-the-united-states"
+      }
+    ]
+  },
+  {
+    "slug": "podcast",
+    "title": "Turning a podcast into a business on an H-1B",
+    "category": "Media",
+    "summary": "A podcast host may also be a producer, editor and advertising salesperson. Consider each role when asking whether your current authorization covers the activity.",
+    "sections": [
+      {
+        "title": "Trace a single sponsored episode",
+        "text": "A production firm offers to edit and distribute an interview. The host still books a guest, prepares questions, records a sponsor read and supplies a revised version if the advertiser changes the offer. The public sees a 40-minute episode. An adviser needs the full list of activities, including those before and after recording."
+      },
+      {
+        "title": "Who controls the calendar?",
+        "text": "Compare an occasional guest appearance with a proposed season of twelve interviews under a distribution agreement. Record where sessions would take place, who sets release dates and who handles a missed deadline. Ask whether live recordings, audience events or travel would change the analysis. A remote recording studio can span several countries while the founder performs their part from the United States."
+      },
+      {
+        "title": "What happens after the first season?",
+        "text": "Check whether the show owes advertisers additional mentions, archive updates or performance reports. If the business would license episodes to another publisher, identify which responsibilities transfer and which remain with the host. Discuss media rights, guest permissions and the terms of your current employment with the appropriate advisers before making commercial commitments."
+      },
+      {
+        "title": "Count the revisions",
+        "text": "For a proposed twelve-episode season, two extra sponsor recordings per episode would mean 24 additional sessions. At 15 minutes for each recording and upload, those revisions take six hours before scheduling. Check who must make those recordings and whether the publisher can require the original host."
+      }
+    ],
+    "questions": [
+      {
+        "q": "Can a production agency take care of everything?",
+        "a": "Ask for a written breakdown of who owns research, guest communication, recording, edits, advertising and distribution. Review any work the agency expects you to do, including approvals and sponsor calls."
+      },
+      {
+        "q": "Is a guest appearance the same as hosting my own series?",
+        "a": "The roles can involve very different facts. Describe the invitation, compensation, business purpose and required preparation. Ask counsel about your specific proposed appearance rather than relying on how another guest participated."
+      }
+    ],
+    "sources": [
+      {
+        "name": "DHS · H-1B modernization and specialty occupation rules",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2024-12-18/html/2024-29354.htm"
+      },
+      {
+        "name": "USCIS · Categories of employment authorization",
+        "url": "https://www.uscis.gov/policy-manual/volume-10-part-a-chapter-2"
+      },
+      {
+        "name": "USCIS · Employment pathways for entrepreneurs",
+        "url": "https://www.uscis.gov/working-in-the-united-states/entrepreneur-employment-pathways/nonimmigrant-or-parole-pathways-for-entrepreneur-employment-in-the-united-states"
+      }
+    ]
+  },
+  {
+    "slug": "photography",
+    "title": "Starting a photography business on an H-1B",
+    "category": "Media",
+    "summary": "Licensing an existing photograph and accepting a new paid shoot involve different duties. Discuss the actual work, location and contract before agreeing to a booking.",
+    "sections": [
+      {
+        "title": "A license with extra deliverables",
+        "text": "A magazine asks to license a photograph taken several years ago. Its editor also wants a different crop, new color treatment and a short assignment to capture a related location. Those requests draw on the same portfolio but involve different present-day activities. Write down when each image was created and what the buyer expects now."
+      },
+      {
+        "title": "Reconstruct the entire assignment",
+        "text": "For a proposed event booking, list advance meetings, scouting, travel, lighting setup, shooting, image selection, editing and gallery support. Note who performs each task and at which locations. A two-hour shoot may require several days of preparation and delivery. Ask counsel about the scope of any proposed employment and how locations should be evaluated."
+      },
+      {
+        "title": "Account for ownership and staff",
+        "text": "A studio can own equipment and a catalog while engaging another photographer. Check who would answer new inquiries, quote prices, direct the shoot and handle client revisions. Discuss image rights and client agreements with the appropriate professional. If an H-1B petition is contemplated, ask counsel whether the actual position has the required characteristics before accepting an assignment."
+      },
+      {
+        "title": "What to ask a potential studio partner",
+        "text": "Find out who is contractually obligated to appear at the shoot. If a client booked a specific photographer, substituting a colleague may need agreement. Ask what happens if the named person cannot attend and whether a replacement would take responsibility for post-production and delivery too."
+      }
+    ],
+    "questions": [
+      {
+        "q": "Are stock photo payments the same as new client work?",
+        "a": "An existing catalog and a commissioned shoot can have different obligations. Explain when the material was produced, whether new uploads are expected and who handles the account."
+      },
+      {
+        "q": "What if a friend books the clients?",
+        "a": "Look at the activities that remain with you. Include production, editing, delivery and revenue arrangements in your review even when another person handles sales."
+      }
+    ],
+    "sources": [
+      {
+        "name": "DHS · H-1B modernization and specialty occupation rules",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2024-12-18/html/2024-29354.htm"
+      },
+      {
+        "name": "USCIS · Categories of employment authorization",
+        "url": "https://www.uscis.gov/policy-manual/volume-10-part-a-chapter-2"
+      },
+      {
+        "name": "U.S. Department of Labor · Worksites",
+        "url": "https://www.dol.gov/sites/dolgov/files/WHD/legacy/files/whdfs62J.pdf"
+      }
+    ]
+  },
+  {
+    "slug": "online-course",
+    "title": "Selling an online course on an H-1B",
+    "category": "Education",
+    "summary": "A prerecorded course and a class with weekly office hours create different obligations. An H-1B holder should review both production work and ongoing instructor support.",
+    "sections": [
+      {
+        "title": "What a student buys",
+        "text": "Imagine a six-week course on building a mobile app. The sales page offers recorded lessons, weekly code reviews and a response to every student question within 48 hours. Twenty students submitting one short assignment each can create a substantial teaching commitment. At 15 minutes per review, the assignments alone require five hours a week."
+      },
+      {
+        "title": "Break down production and delivery",
+        "text": "List when the lessons were created, where the recording took place and who owns the material. Separately describe future updates, student support, grading and promotion. A course originally made for an employer may raise additional questions about reuse. Have the appropriate adviser review those rights before distributing the lessons."
+      },
+      {
+        "title": "Prepare for the busiest week",
+        "text": "Students often ask for help near a project deadline. Identify who would review late work, conduct live sessions and honor refund promises. If a teaching assistant is involved, ask who trains them and who takes over when the answer requires subject expertise. Bring a sample course schedule to immigration counsel and explain your proposed duties at each stage."
+      },
+      {
+        "title": "A small change in format",
+        "text": "Compare recorded lessons with a group program that promises a weekly call. A second time zone could require a second live session, another round of preparation and a different instructor. Record which time slots you would personally cover and how the schedule overlaps with any existing employment."
+      }
+    ],
+    "questions": [
+      {
+        "q": "Does a prerecorded course count as passive income?",
+        "a": "The answer depends on the surrounding facts. Separate the earlier creation of the course from ongoing work such as promotion, updates and personal feedback. Ask a tax professional separately about income classification."
+      },
+      {
+        "q": "Can I teach through a platform outside the United States?",
+        "a": "Include the platform’s location, the students’ locations and your own location while teaching. The platform address alone cannot establish authorization for the activities you would perform."
+      }
+    ],
+    "sources": [
+      {
+        "name": "DHS · H-1B modernization and specialty occupation rules",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2024-12-18/html/2024-29354.htm"
+      },
+      {
+        "name": "USCIS · Categories of employment authorization",
+        "url": "https://www.uscis.gov/policy-manual/volume-10-part-a-chapter-2"
+      },
+      {
+        "name": "USCIS · Employment pathways for entrepreneurs",
+        "url": "https://www.uscis.gov/working-in-the-united-states/entrepreneur-employment-pathways/nonimmigrant-or-parole-pathways-for-entrepreneur-employment-in-the-united-states"
+      }
+    ]
+  },
+  {
+    "slug": "tutoring",
+    "title": "Starting a tutoring business while on an H-1B",
+    "category": "Education",
+    "summary": "Teaching a class, recruiting tutors and holding an investment in a tutoring company raise separate questions. Identify which duties you would take on personally.",
+    "sections": [
+      {
+        "title": "The hours behind a lesson",
+        "text": "A parent books two one-hour math lessons each week. The tutor prepares materials, reviews work, messages the parent and reschedules missed sessions. For a small business, these tasks can take as much time as the calls. Sketch a representative week including both paid teaching time and unpaid preparation. Include any existing informal arrangements in a private consultation."
+      },
+      {
+        "title": "Which position would the business need?",
+        "text": "A company that sells advanced mathematics lessons may need someone to design a curriculum, someone to teach and someone to handle scheduling. Explain the knowledge each position requires, who would perform it and how much work exists today. If the business hopes to sponsor the founder, have counsel assess the actual occupation and qualifications. A degree in the subject alone cannot establish that the offered position qualifies."
+      },
+      {
+        "title": "Plan for cancellations",
+        "text": "What happens when a tutor is unavailable? If the founder is expected to step in, that changes the proposed activity. Record substitute teaching, classroom supervision and family communication. Ask about the implications of teaching from home, at a student’s house or at a shared learning center before offering a schedule."
+      },
+      {
+        "title": "What to include in a sample timetable",
+        "text": "Six students with two 45-minute lessons each require nine contact hours per week. An extra 20 minutes of preparation per lesson adds four more hours. Add any travel between appointments and identify which meetings would fall within your existing employer’s normal working hours."
+      }
+    ],
+    "questions": [
+      {
+        "q": "What if clients pay me through a tutoring app?",
+        "a": "Bring the platform terms, relationship with students and details of who sets rates and schedules to counsel. Payment through an app does not establish authority to teach."
+      },
+      {
+        "q": "Is volunteer tutoring different?",
+        "a": "Describe the organization, the nature of the program, who benefits and whether compensation or future commercial work is expected. Seek guidance on the specific arrangement before participating."
+      }
+    ],
+    "sources": [
+      {
+        "name": "USCIS · Employment pathways for entrepreneurs",
+        "url": "https://www.uscis.gov/working-in-the-united-states/entrepreneur-employment-pathways/nonimmigrant-or-parole-pathways-for-entrepreneur-employment-in-the-united-states"
+      },
+      {
+        "name": "USCIS · Categories of employment authorization",
+        "url": "https://www.uscis.gov/policy-manual/volume-10-part-a-chapter-2"
+      },
+      {
+        "name": "DHS · H-1B modernization and specialty occupation rules",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2024-12-18/html/2024-29354.htm"
+      }
+    ]
+  },
+  {
+    "slug": "coaching",
+    "title": "Starting a career coaching practice on an H-1B",
+    "category": "Education",
+    "summary": "A coaching business can involve work before the first paid call. Review discovery calls, application reviews and ongoing support alongside the scheduled sessions.",
+    "sections": [
+      {
+        "title": "Read the booking page like a client",
+        "text": "A package offers two mock interviews, a résumé review, unlimited messaging and introductions to hiring managers. Even before the first session, someone has to read client material and tailor questions. A customer may expect an urgent revision the night before an interview. Identify who would deliver each service and who could cover a missed appointment."
+      },
+      {
+        "title": "Separate personal favors from a business plan",
+        "text": "A conversation with a former classmate and a recurring offer to paying clients can involve very different facts. Note when any public offer, recurring schedule or compensation arrangement began. If early sessions were free, include their purpose and any connection with testimonials, referrals or sales. Have immigration counsel review the complete history."
+      },
+      {
+        "title": "Protect the people involved",
+        "text": "Employment agreements may address outside activity and use of employer materials. Check any restrictions before proposing to use interview questions, evaluation rubrics, professional contacts or company examples. Ask how to describe your experience without implying that your employer endorses the service. Use invented examples when discussing the proposed process publicly."
+      },
+      {
+        "title": "Put an actual number on asynchronous support",
+        "text": "If eight participants each send three questions a week and a thoughtful answer takes ten minutes, that adds four hours to the booked sessions. Keep that assumption visible when comparing service packages. A promise of same-day feedback can also create an availability issue even when few people use it."
+      }
+    ],
+    "questions": [
+      {
+        "q": "Does calling the service mentorship change the analysis?",
+        "a": "The name leaves the actual duties open. Describe the audience, regularity, preparation, payment terms and what each participant is promised."
+      },
+      {
+        "q": "Could a separate company handle the bookings?",
+        "a": "Administrative help can change who does scheduling. It leaves the coaching, reviewing and follow-up work to someone. Identify those people and ask counsel about your proposed part before opening appointments."
+      }
+    ],
+    "sources": [
+      {
+        "name": "DHS · H-1B modernization and specialty occupation rules",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2024-12-18/html/2024-29354.htm"
+      },
+      {
+        "name": "USCIS · Categories of employment authorization",
+        "url": "https://www.uscis.gov/policy-manual/volume-10-part-a-chapter-2"
+      },
+      {
+        "name": "USCIS · Employment pathways for entrepreneurs",
+        "url": "https://www.uscis.gov/working-in-the-united-states/entrepreneur-employment-pathways/nonimmigrant-or-parole-pathways-for-entrepreneur-employment-in-the-united-states"
+      }
+    ]
+  },
+  {
+    "slug": "restaurant",
+    "title": "Buying a restaurant while on an H-1B",
+    "category": "Local businesses",
+    "summary": "An H-1B holder considering a restaurant purchase should separate ownership from operating shifts. Find out who handles hiring, purchasing and emergencies when a manager is away.",
+    "sections": [
+      {
+        "title": "The Saturday call",
+        "text": "The kitchen is short a cook and the refrigerator needs service. A vendor will only accept an order from an authorized buyer. The regular manager is out sick. Who can approve the repair, change the menu, cover the shift and contact customers? These questions help distinguish an ownership decision from the daily tasks needed to keep a restaurant open."
+      },
+      {
+        "title": "Look at the seller’s actual role",
+        "text": "Ask about recent staff schedules, vendor relationships, payroll approvals and how often the owner visits the premises. Identify which responsibilities would pass to you and which would transfer to employees at closing. Estimate the cost of having someone else cover work the seller previously performed. That expense matters to both the budget and the credibility of the operating plan."
+      },
+      {
+        "title": "Review the role before signing",
+        "text": "Company ownership does not automatically authorize a founder to work in the restaurant. A conventional operating role can raise significant questions under the H-1B specialty occupation rules. Ask an immigration attorney to review the actual duties. Have business counsel and local authorities separately address permits, lease obligations and any personal operating requirements."
+      },
+      {
+        "title": "Run a replacement-cost scenario",
+        "text": "If the seller currently covers 15 unpaid operating hours each week, estimate the cost of staffing those shifts for a full year. At an illustrative $24 per hour, that adds $18,720 before taxes and other employer expenses. Check the revised figures with an accountant before valuing the business."
+      }
+    ],
+    "questions": [
+      {
+        "q": "What if a family member is the manager?",
+        "a": "Document who actually sets shifts, places orders, resolves disputes and makes emergency decisions. Explain when the family member is available and what the business expects you to do in their absence."
+      },
+      {
+        "q": "Can the restaurant sponsor me because I have a technical degree?",
+        "a": "The business must have a real position with appropriate requirements. Ask what work exists and why the degree is relevant. A founder’s qualifications alone cannot establish the job."
+      }
+    ],
+    "sources": [
+      {
+        "name": "USCIS · Employment pathways for entrepreneurs",
+        "url": "https://www.uscis.gov/working-in-the-united-states/entrepreneur-employment-pathways/nonimmigrant-or-parole-pathways-for-entrepreneur-employment-in-the-united-states"
+      },
+      {
+        "name": "USCIS · Categories of employment authorization",
+        "url": "https://www.uscis.gov/policy-manual/volume-10-part-a-chapter-2"
+      },
+      {
+        "name": "U.S. Small Business Administration · Launch your business",
+        "url": "https://www.sba.gov/counseling/launch-your-business/"
+      },
+      {
+        "name": "DHS · H-1B modernization and specialty occupation rules",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2024-12-18/html/2024-29354.htm"
+      }
+    ]
+  },
+  {
+    "slug": "rental-property",
+    "title": "Owning a rental property on an H-1B",
+    "category": "Local businesses",
+    "summary": "Owning a rental property and personally operating a rental service raise different questions. Review tenant support, repairs and leasing work before relying on an investment label.",
+    "sections": [
+      {
+        "title": "Trace a maintenance request",
+        "text": "A tenant reports a leak at 11 p.m. A management company can take the call, arrange repairs and document the expense. In another arrangement, the owner handles messages, hires tradespeople, coordinates access and checks the finished work. Both owners receive rent. The actual work involved may differ considerably."
+      },
+      {
+        "title": "Ask what the manager excludes",
+        "text": "Read the management agreement for limits on repairs, leasing, inspections, guest communication and payment collection. Note which exceptions require a financial decision from the owner and which require the owner to perform a service. For a short-term rental, add cleaning schedules, pricing adjustments, listing updates, key handoffs and disputes about refunds. Estimate the frequency of those decisions over a full season."
+      },
+      {
+        "title": "Review the structure with the right advisers",
+        "text": "Take the proposed task list to an immigration attorney before taking on duties. Ask a tax professional separately about the treatment of rental income. Check local authorities for any registration, licensing or operating conditions. A tax classification or an ownership vehicle does not determine the immigration treatment of every activity."
+      },
+      {
+        "title": "Questions for a prospective property manager",
+        "text": "Ask who handles a repair above the standard approval limit, whether the manager arranges tradespeople and who is responsible for scheduling inspections. Ask for a sample month of owner communications with personal details removed. Use it to identify responsibilities a fee schedule might omit."
+      }
+    ],
+    "questions": [
+      {
+        "q": "Can I handle occasional repairs myself?",
+        "a": "Describe the nature of the repair, who uses the property, how often you would do it and whether this is part of an ongoing rental service. Request advice specific to the facts."
+      },
+      {
+        "q": "What if a platform handles the booking and payment?",
+        "a": "List the services the platform actually provides. Explain who would communicate with guests, arrange access, solve problems during a stay and prepare the property for the next booking."
+      }
+    ],
+    "sources": [
+      {
+        "name": "DHS · H-1B modernization and specialty occupation rules",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2024-12-18/html/2024-29354.htm"
+      },
+      {
+        "name": "USCIS · Categories of employment authorization",
+        "url": "https://www.uscis.gov/policy-manual/volume-10-part-a-chapter-2"
+      },
+      {
+        "name": "USCIS · Employment pathways for entrepreneurs",
+        "url": "https://www.uscis.gov/working-in-the-united-states/entrepreneur-employment-pathways/nonimmigrant-or-parole-pathways-for-entrepreneur-employment-in-the-united-states"
+      },
+      {
+        "name": "U.S. Small Business Administration · Launch your business",
+        "url": "https://www.sba.gov/counseling/launch-your-business/"
+      }
+    ]
+  },
+  {
+    "slug": "franchise",
+    "title": "Buying a franchise on an H-1B",
+    "category": "Local businesses",
+    "summary": "A franchise may require the owner to work on site. Check the operating agreement and staffing plan before assuming the purchase fits alongside an H-1B job.",
+    "sections": [
+      {
+        "title": "Find the named operator",
+        "text": "Ask who must complete initial training, attend inspections, manage staff and be physically present at the location. Some arrangements may permit an appointed manager. Others may expect a particular owner to perform specific duties. Request the relevant provisions in writing and ask franchise counsel to explain what happens if the proposed operator becomes unavailable."
+      },
+      {
+        "title": "Rebuild the unit economics",
+        "text": "Suppose the seller’s projected cash flow assumes the owner covers 25 hours of management each week. Replacing those hours at an illustrative $28 per hour would add $700 a week, or $36,400 over 52 weeks, before employer costs. Add realistic coverage for holidays, hiring gaps and turnover. Compare that revised budget with the cash the business actually has available."
+      },
+      {
+        "title": "Resolve conflicting commitments",
+        "text": "If the franchise requires active participation and your immigration options remain uncertain, take the agreement and operating calendar to immigration counsel before committing. Owning the franchise cannot itself establish work authorization. If a founder petition is being considered, ask what specific position would exist and whether its actual duties meet the applicable requirements."
+      },
+      {
+        "title": "Interview an existing operator",
+        "text": "Ask about the last time a location lost a manager. How long did it take to hire a replacement? Who covered training and supplier orders? Was an owner expected on-site? A specific example can reveal a staffing gap you would otherwise discover only after purchasing the franchise."
+      }
+    ],
+    "questions": [
+      {
+        "q": "Can I rely on a statement that absentee ownership is fine?",
+        "a": "Ask for the contract language, training schedule and written expectations for emergency coverage. Have advisers compare those requirements with your proposed role before relying on the description."
+      },
+      {
+        "q": "Would hiring a general manager settle the question?",
+        "a": "Ask what the manager can decide independently and which duties the owner must still perform. Review any personal obligations imposed by the franchisor as well as actual practices at comparable locations."
+      }
+    ],
+    "sources": [
+      {
+        "name": "USCIS · Employment pathways for entrepreneurs",
+        "url": "https://www.uscis.gov/working-in-the-united-states/entrepreneur-employment-pathways/nonimmigrant-or-parole-pathways-for-entrepreneur-employment-in-the-united-states"
+      },
+      {
+        "name": "USCIS · Categories of employment authorization",
+        "url": "https://www.uscis.gov/policy-manual/volume-10-part-a-chapter-2"
+      },
+      {
+        "name": "U.S. Small Business Administration · Launch your business",
+        "url": "https://www.sba.gov/counseling/launch-your-business/"
+      },
+      {
+        "name": "DHS · H-1B modernization and specialty occupation rules",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2024-12-18/html/2024-29354.htm"
+      }
+    ]
+  },
+  {
+    "slug": "real-estate-development",
+    "title": "Starting a real estate development company on an H-1B",
+    "category": "Local businesses",
+    "summary": "An investment in a development company can become a hands-on construction role. Review who directs contractors, visits sites and approves changes as the project progresses.",
+    "sections": [
+      {
+        "title": "A delay exposes the operating role",
+        "text": "A contractor discovers that a planned storefront will need a different utility connection. The lender wants a revised budget, the architect needs a decision and a tenant wants a new move-in date. Identify who would gather bids, negotiate the change, attend site meetings and communicate with the tenant. These responsibilities can extend well beyond contributing capital."
+      },
+      {
+        "title": "Compare four phases",
+        "text": "Write a brief schedule for acquisition, permitting, construction and leasing. In each phase, separate the responsibilities of the investor, project manager, architect and contractor. Include who supervises the manager or handles a missed milestone. A quiet acquisition phase can understate the time and availability required once work on the site begins."
+      },
+      {
+        "title": "Ask about location and qualifications",
+        "text": "A company may need a specific technical professional for a particular project. If it proposes to employ the founder, document what work exists, the required qualifications and where services would occur. Have counsel examine the specialty occupation and worksite implications. Check applicable professional licensing and project approvals separately with the appropriate authorities."
+      },
+      {
+        "title": "Review a sample draw request",
+        "text": "When a lender releases construction funds in stages, someone may need to verify invoices, collect certifications and attend an inspection. Ask who performs those steps and what happens if the lender requests more information. The work needed to release funds may be separate from approving the investment itself."
+      }
+    ],
+    "questions": [
+      {
+        "q": "What if a general contractor handles the entire build?",
+        "a": "Review what remains outside the contractor’s agreement. Financing, tenant negotiations, design approvals and project coordination may still fall to the owner or another operator."
+      },
+      {
+        "q": "How should I explain an investment partnership?",
+        "a": "Describe voting rights, capital contributions, required services and any compensation for management. Include decisions that require a personal appearance or recurring work so advisers can evaluate the complete arrangement."
+      }
+    ],
+    "sources": [
+      {
+        "name": "USCIS · Employment pathways for entrepreneurs",
+        "url": "https://www.uscis.gov/working-in-the-united-states/entrepreneur-employment-pathways/nonimmigrant-or-parole-pathways-for-entrepreneur-employment-in-the-united-states"
+      },
+      {
+        "name": "USCIS · Categories of employment authorization",
+        "url": "https://www.uscis.gov/policy-manual/volume-10-part-a-chapter-2"
+      },
+      {
+        "name": "U.S. Department of Labor · Worksites",
+        "url": "https://www.dol.gov/sites/dolgov/files/WHD/legacy/files/whdfs62J.pdf"
+      },
+      {
+        "name": "DHS · H-1B modernization and specialty occupation rules",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2024-12-18/html/2024-29354.htm"
+      }
+    ]
+  },
+  {
+    "slug": "laundromat",
+    "title": "Buying a laundromat on an H-1B",
+    "category": "Local businesses",
+    "summary": "A laundromat can run for hours without an attendant and still depend on the owner every day. An H-1B with another employer does not by itself authorize you to run the store.",
+    "sections": [
+      {
+        "title": "What did the seller do last Tuesday?",
+        "text": "A seller describes a shop as unattended. On Tuesday she opened the store remotely, authorized a refund, reset a card reader, ordered supplies and called a plumber. On Wednesday she collected cash. Ask for a representative month of service logs and a description of the seller’s routine, including tasks handled from a phone."
+      },
+      {
+        "title": "Put a price on the missing shift",
+        "text": "Suppose the sale listing shows $4,000 a month left after expenses. The owner personally covers ten hours a week. At an illustrative replacement cost of $25 an hour, those hours would cost about $1,083 a month across a year. That leaves roughly $2,917 before any other adjustments. Verify which staffing costs the seller already included before subtracting anything."
+      },
+      {
+        "title": "Read the service agreement closely",
+        "text": "An equipment warranty might pay for repairs while leaving someone else to close the affected machine, post a sign, handle refunds and meet the technician. Identify who actually covers those tasks, who approves larger expenses and how often the operator expects to contact you."
+      },
+      {
+        "title": "Where immigration review fits",
+        "text": "Bring the operating agreement, manager’s proposed duties and a realistic account of your own involvement to immigration counsel before committing to work. If the plan depends on a second H-1B, ask what specialized position the business actually needs and how it would support that position."
+      }
+    ],
+    "questions": [
+      {
+        "q": "Is checking the store cameras a form of work?",
+        "a": "The purpose and follow-up matter. Describe whether you receive occasional reports or routinely watch customers, direct attendants and resolve problems. Counsel can assess your actual involvement."
+      },
+      {
+        "q": "What changes if I add wash-and-fold service?",
+        "a": "Add order intake, garment tracking, staffing, pickups, customer complaints and reimbursements to the operating budget. Identify who will own those responsibilities before expanding the service."
+      }
+    ],
+    "sources": [
+      {
+        "name": "USCIS · Categories of employment authorization",
+        "url": "https://www.uscis.gov/policy-manual/volume-10-part-a-chapter-2"
+      },
+      {
+        "name": "USCIS · Employment pathways for entrepreneurs",
+        "url": "https://www.uscis.gov/working-in-the-united-states/entrepreneur-employment-pathways/nonimmigrant-or-parole-pathways-for-entrepreneur-employment-in-the-united-states"
+      },
+      {
+        "name": "DHS · H-1B modernization and specialty occupation rules",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2024-12-18/html/2024-29354.htm"
+      },
+      {
+        "name": "U.S. Small Business Administration · Planning and buying a business",
+        "url": "https://www.sba.gov/counseling/plan-your-business/"
+      }
+    ]
+  },
+  {
+    "slug": "car-wash",
+    "title": "Owning an automatic car wash on an H-1B",
+    "category": "Local businesses",
+    "summary": "Automatic equipment handles the wash cycle. If you hold an H-1B, the question to settle before buying is who will run the membership business, staff the site and handle breakdowns.",
+    "sections": [
+      {
+        "title": "Follow a customer through a failed wash",
+        "text": "A member’s license plate fails to scan. An attendant lets the driver through, but the system charges the customer twice. Someone must investigate the charge, approve a credit and fix the account. Find out whether the software vendor, the site manager or the current owner handles each step."
+      },
+      {
+        "title": "Examine what happens when the tunnel closes",
+        "text": "Suppose a belt failure shuts the wash on a busy afternoon. Who calls the service crew, sends employees home, authorizes repairs and decides when to reopen? Ask about spending limits in the management contract. A manager with a low approval threshold may call the owner for nearly every repair."
+      },
+      {
+        "title": "Compare two purchase options",
+        "text": "One seller offers a staffed site with an experienced manager who wants to stay. Another offers a lower price but expects the buyer to work weekends. Compare both offers after pricing weekend coverage, staff training and a backup decision-maker. Get the proposed division of responsibilities in writing."
+      },
+      {
+        "title": "Bring the transition period into the review",
+        "text": "An H-1B for your current job does not automatically cover work at a newly acquired wash. Ask immigration counsel about any buyer training, vendor negotiations or management you would personally undertake during the handover. The first month may demand more of you than a normal operating month."
+      }
+    ],
+    "questions": [
+      {
+        "q": "Does a remote membership dashboard change the analysis?",
+        "a": "A dashboard can show monthly sales or serve as the control panel for refunds, promotions and customer support. Explain which functions you expect to use and how frequently."
+      },
+      {
+        "q": "Could a franchise operator cover these duties?",
+        "a": "Check the actual agreement for staffing obligations, management requirements and duties reserved for the franchisee. Compare those terms with the operator’s scope and identify any gap before signing."
+      }
+    ],
+    "sources": [
+      {
+        "name": "USCIS · Categories of employment authorization",
+        "url": "https://www.uscis.gov/policy-manual/volume-10-part-a-chapter-2"
+      },
+      {
+        "name": "USCIS · Employment pathways for entrepreneurs",
+        "url": "https://www.uscis.gov/working-in-the-united-states/entrepreneur-employment-pathways/nonimmigrant-or-parole-pathways-for-entrepreneur-employment-in-the-united-states"
+      },
+      {
+        "name": "DHS · H-1B modernization and specialty occupation rules",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2024-12-18/html/2024-29354.htm"
+      },
+      {
+        "name": "U.S. Small Business Administration · Planning and buying a business",
+        "url": "https://www.sba.gov/counseling/plan-your-business/"
+      }
+    ]
+  },
+  {
+    "slug": "trucking-fleet",
+    "title": "Starting a trucking company on an H-1B",
+    "category": "Local businesses",
+    "summary": "Owning trucks, leasing them to a carrier and running a dispatch operation involve different responsibilities. H-1B holders should establish who controls each trip before agreeing to manage a fleet.",
+    "sections": [
+      {
+        "title": "Follow the money and the freight",
+        "text": "Imagine a two-truck company. One arrangement pays the owner a monthly equipment lease while another company schedules drivers and accepts loads. Under a second arrangement, the owner negotiates freight rates, takes calls from brokers and assigns drivers. The same vehicles and purchase loan can support very different jobs."
+      },
+      {
+        "title": "Ask who answers a midnight call",
+        "text": "A driver is delayed and will miss a delivery window. Someone has to notify the customer, arrange a new appointment and decide whether to accept the next load. Look for these responsibilities in the dispatch agreement. A contract covering weekday bookings may leave nights and weekends to the owner."
+      },
+      {
+        "title": "Check the carrier’s role separately",
+        "text": "The Federal Motor Carrier Safety Administration distinguishes among types of operations, including motor carriers and brokers. Identify the entity responsible for moving the freight and have a transportation professional check which registrations and operating authority apply. A company’s registration does not authorize you personally to dispatch, drive or manage employees."
+      },
+      {
+        "title": "Test a proposed technical position",
+        "text": "If the business is proposing a concurrent H-1B for fleet analytics, show the actual demand for that work. What data exists, what decisions require specialized analysis and who handles ordinary routing? Compare the proposed hours against work available for a fleet of its present size. Ask immigration counsel to evaluate the duties and qualifications."
+      }
+    ],
+    "questions": [
+      {
+        "q": "What if I lease the trucks and pay someone to dispatch?",
+        "a": "Review who selects loads, resolves disputes, approves driver payments and deals with unavailable equipment. Some duties may remain with the owner even after hiring a dispatcher."
+      },
+      {
+        "q": "Should I include unpaid family help in the plan?",
+        "a": "Describe everyone’s expected services and schedule, including your own occasional coverage. Have the relevant employment and immigration questions reviewed before anyone relies on an informal arrangement."
+      }
+    ],
+    "sources": [
+      {
+        "name": "USCIS · Categories of employment authorization",
+        "url": "https://www.uscis.gov/policy-manual/volume-10-part-a-chapter-2"
+      },
+      {
+        "name": "USCIS · Employment pathways for entrepreneurs",
+        "url": "https://www.uscis.gov/working-in-the-united-states/entrepreneur-employment-pathways/nonimmigrant-or-parole-pathways-for-entrepreneur-employment-in-the-united-states"
+      },
+      {
+        "name": "DHS · H-1B modernization and specialty occupation rules",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2024-12-18/html/2024-29354.htm"
+      },
+      {
+        "name": "Federal Motor Carrier Safety Administration · Getting started with registration",
+        "url": "https://www.fmcsa.dot.gov/registration/getting-started"
+      }
+    ]
+  },
+  {
+    "slug": "vending-machines",
+    "title": "Buying a vending machine route on an H-1B",
+    "category": "Local businesses",
+    "summary": "A vending machine makes sales while you are away. Someone still has to run the route. Your current H-1B does not automatically cover stocking machines, securing locations or servicing accounts for a second business.",
+    "sections": [
+      {
+        "title": "Count visits before counting profit",
+        "text": "Consider eight machines spread across four offices. Two visits per office each week means eight stops. At 25 minutes per stop, the operator spends three hours and twenty minutes on site before driving, loading, shopping or reconciling inventory. Add the office access windows. Some buildings may only admit vendors during your regular working hours."
+      },
+      {
+        "title": "What comes with the route?",
+        "text": "Ask the seller to separate ownership of the equipment from the right to place it in each building. Review the length of each placement agreement, the location’s commission, any transfer conditions and the contact person responsible for service complaints. A machine with no confirmed location has different economics from one in an established account."
+      },
+      {
+        "title": "Check the restocking contract",
+        "text": "A route operator may agree to refill the shelves but leave selection, purchasing and pricing to the owner. For each job, identify who decides what to buy, who pays for unsold products and who responds when a reader stops accepting cards. Include the time spent maintaining the relationship with each building."
+      },
+      {
+        "title": "What if the route doubles?",
+        "text": "New locations introduce sales meetings, installations and negotiations. Discuss these tasks separately with immigration counsel before personally taking them on. An arrangement intended to limit your involvement in existing accounts may leave the entire expansion plan dependent on your labor."
+      }
+    ],
+    "questions": [
+      {
+        "q": "What if the machine sends automatic stock alerts?",
+        "a": "An alert only reports a shortage. Identify who receives it, chooses a replacement product, orders supplies and makes the visit. Those actions tell a clearer story than the number of connected machines."
+      },
+      {
+        "q": "Can I cover the route while the operator is away?",
+        "a": "Do not assume weekend or holiday coverage falls within your existing authorization. Ask about the proposed duties in advance and include backup staffing in the operating budget."
+      }
+    ],
+    "sources": [
+      {
+        "name": "USCIS · Categories of employment authorization",
+        "url": "https://www.uscis.gov/policy-manual/volume-10-part-a-chapter-2"
+      },
+      {
+        "name": "USCIS · Employment pathways for entrepreneurs",
+        "url": "https://www.uscis.gov/working-in-the-united-states/entrepreneur-employment-pathways/nonimmigrant-or-parole-pathways-for-entrepreneur-employment-in-the-united-states"
+      },
+      {
+        "name": "DHS · H-1B modernization and specialty occupation rules",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2024-12-18/html/2024-29354.htm"
+      },
+      {
+        "name": "U.S. Small Business Administration · Planning and buying a business",
+        "url": "https://www.sba.gov/counseling/plan-your-business/"
+      }
+    ]
+  },
+  {
+    "slug": "airbnb",
+    "title": "Hosting an Airbnb or short-term rental on an H-1B",
+    "category": "Local businesses",
+    "summary": "H-1B holders considering an Airbnb should look closely at the services a booking requires. A rental property can generate income while a separate team handles the guest experience. Personally hosting guests raises its own work authorization questions.",
+    "sections": [
+      {
+        "title": "The four hours between guests",
+        "text": "One guest leaves at 11 a.m. and the next arrives at 3 p.m. The cleaner finds a broken bed frame. Someone needs to arrange a repair, communicate with the next guest, document the damage and decide whether to offer a refund. Work through this scenario with the proposed manager before relying on a promise of full service."
+      },
+      {
+        "title": "What a co-host can actually do",
+        "text": "Airbnb lets owners invite co-hosts to assist with tasks such as messaging and listing management. Compare the permissions enabled in the account with the written agreement. If the co-host can answer messages but cannot make a necessary adjustment, who handles that request? Include weekends and periods when the co-host is traveling."
+      },
+      {
+        "title": "Look beyond the stay",
+        "text": "Deciding nightly rates, responding to reviews, arranging new photography and updating local event calendars can consume time even when there are no guests. Ask the manager to explain the work behind a typical month and what they expect you to do between bookings."
+      },
+      {
+        "title": "Keep three questions separate",
+        "text": "Check local rental rules with the relevant authority, discuss tax treatment with a tax professional and take your proposed responsibilities to immigration counsel. A city permit or a tax classification cannot resolve whether your existing employment authorization covers particular hosting activities."
+      }
+    ],
+    "questions": [
+      {
+        "q": "Is a cleaner enough to make the rental hands-off?",
+        "a": "Cleaning covers one part of a reservation. Assign inquiries, booking changes, check-in problems, complaints, damage claims and pricing decisions as well. Review any tasks you expect to keep."
+      },
+      {
+        "q": "What if my spouse is the primary host?",
+        "a": "Describe who actually handles guest communication and decisions, including peak-season backup. Each person’s work authorization depends on their own circumstances. A profile name alone cannot resolve that question."
+      }
+    ],
+    "sources": [
+      {
+        "name": "USCIS · Categories of employment authorization",
+        "url": "https://www.uscis.gov/policy-manual/volume-10-part-a-chapter-2"
+      },
+      {
+        "name": "USCIS · Employment pathways for entrepreneurs",
+        "url": "https://www.uscis.gov/working-in-the-united-states/entrepreneur-employment-pathways/nonimmigrant-or-parole-pathways-for-entrepreneur-employment-in-the-united-states"
+      },
+      {
+        "name": "DHS · H-1B modernization and specialty occupation rules",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2024-12-18/html/2024-29354.htm"
+      },
+      {
+        "name": "Airbnb · Co-host responsibilities",
+        "url": "https://www.airbnb.com/help/article/1243"
+      }
+    ]
+  },
+  {
+    "slug": "print-on-demand",
+    "title": "Starting a Shopify print-on-demand store on an H-1B",
+    "category": "Commerce",
+    "summary": "A print-on-demand supplier can print and ship every order while you still spend hours running a Shopify store. Your existing H-1B does not automatically cover the design, promotion or support you perform for that business.",
+    "sections": [
+      {
+        "title": "What happens before the first order?",
+        "text": "Suppose a store sells neighborhood maps on tote bags. A designer creates the artwork, someone selects the colors and a merchandiser orders samples to check how the street names print. The store also needs product photos, prices and descriptions. Identify who does this work before sales begin, including any work you intend to do without taking a salary."
+      },
+      {
+        "title": "Follow a single return",
+        "text": "A customer reports that a street name is missing. The printer fulfilled the order exactly as submitted. Someone has to check the source file, correct the listing, decide whether to replace the bag and handle similar complaints from earlier buyers. Ask which steps the supplier covers under its reprint policy and who handles the rest."
+      },
+      {
+        "title": "Compare a royalty arrangement",
+        "text": "An artist who licenses a finished catalog to an independent retailer may have a different role from an artist who runs the storefront and releases a new collection every Friday. Read the contract for future design commitments, marketing appearances, revisions and customer support. Explain the actual obligations to immigration counsel before agreeing to supply services."
+      },
+      {
+        "title": "Estimate the cost per release",
+        "text": "Budget for a designer, sample products, listing updates and support. Divide that cost by the expected margin per sale to estimate how many bags would cover a release. If the numbers depend on your unpaid labor, resolve the work authorization question before treating the store as viable."
+      }
+    ],
+    "questions": [
+      {
+        "q": "Does automatic fulfillment make my involvement passive?",
+        "a": "It automates a particular part of the order. It says little about who creates listings, buys ads, sets prices or deals with complaints."
+      },
+      {
+        "q": "What about selling artwork I created years ago?",
+        "a": "Separate the history and ownership of the artwork from any present obligations to adapt, advertise or sell it. Bring the proposed license or storefront arrangement to counsel for review."
+      }
+    ],
+    "sources": [
+      {
+        "name": "USCIS · Categories of employment authorization",
+        "url": "https://www.uscis.gov/policy-manual/volume-10-part-a-chapter-2"
+      },
+      {
+        "name": "USCIS · Employment pathways for entrepreneurs",
+        "url": "https://www.uscis.gov/working-in-the-united-states/entrepreneur-employment-pathways/nonimmigrant-or-parole-pathways-for-entrepreneur-employment-in-the-united-states"
+      },
+      {
+        "name": "DHS · H-1B modernization and specialty occupation rules",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2024-12-18/html/2024-29354.htm"
+      },
+      {
+        "name": "Shopify · How print on demand works",
+        "url": "https://help.shopify.com/en/manual/products/dropshipping/what-is-dropshipping/types-of-dropshipping"
+      }
+    ]
+  },
+  {
+    "slug": "biotech",
+    "title": "Starting a biotech company on an H-1B",
+    "category": "Healthcare",
+    "summary": "A university researcher on an H-1B may be named on a medical technology patent without having authorization to work for a startup commercializing it. The rights to the invention and the right to work for the company require separate reviews.",
+    "sections": [
+      {
+        "title": "Start with the technology transfer office",
+        "text": "Find out who controls commercial rights, whether the startup is discussing an option or a license, and what obligations would begin at signing. The National Institutes of Health publishes examples of licensing arrangements for its own technologies. Your institution’s terms may differ, so use the actual draft agreement when planning the company’s commitments."
+      },
+      {
+        "title": "Who is responsible for the milestones?",
+        "text": "An agreement could require a development plan, investor updates or periodic progress reports. Suppose the startup has a chief executive and an outside research organization. Who interprets results, prepares the scientific portion of each report and answers questions from prospective partners? Identify any commitments that rely on the inventor’s ongoing time."
+      },
+      {
+        "title": "The university appointment matters",
+        "text": "A university’s permission to pursue outside interests is a separate question from immigration authorization. If your existing H-1B is cap-exempt, ask counsel to assess the startup’s cap position, any proposed concurrent employment and what would happen if the university appointment ended. Include anticipated reductions in research hours or changes in funding."
+      },
+      {
+        "title": "Give a date to each responsibility",
+        "text": "Compare the proposed license date, the first investor presentation and the earliest planned date of company employment. A founder may be expected to contribute long before a formal scientific leadership role appears on the payroll. Call out any such gap for review before committing to deliverables."
+      }
+    ],
+    "questions": [
+      {
+        "q": "Can an inventor receive royalties from a license?",
+        "a": "Ask who receives the payments and what, if any, services the agreement requires in return. A royalty distribution and a consulting obligation can appear in the same transaction."
+      },
+      {
+        "q": "Does outsourcing research remove the founder’s role?",
+        "a": "An outside provider may handle the project while the founder remains responsible for oversight, interpretation, business development or reporting. Review the statement of work alongside the founder’s proposed schedule."
+      }
+    ],
+    "sources": [
+      {
+        "name": "USCIS · Categories of employment authorization",
+        "url": "https://www.uscis.gov/policy-manual/volume-10-part-a-chapter-2"
+      },
+      {
+        "name": "USCIS · Employment pathways for entrepreneurs",
+        "url": "https://www.uscis.gov/working-in-the-united-states/entrepreneur-employment-pathways/nonimmigrant-or-parole-pathways-for-entrepreneur-employment-in-the-united-states"
+      },
+      {
+        "name": "DHS · H-1B modernization and specialty occupation rules",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2024-12-18/html/2024-29354.htm"
+      },
+      {
+        "name": "National Institutes of Health · Technology licensing FAQs",
+        "url": "https://www.techtransfer.nih.gov/partnerships/licensing-faqs"
+      }
+    ]
+  },
+  {
+    "slug": "pharmacy",
+    "title": "Buying an independent pharmacy on an H-1B",
+    "category": "Healthcare",
+    "summary": "An H-1B pharmacist considering a store purchase needs to check professional licensing, ownership rules and authorization to work for the buyer’s business. A license to practice does not extend an existing employer’s H-1B to the new pharmacy.",
+    "sections": [
+      {
+        "title": "Find the seller’s shifts on the schedule",
+        "text": "Suppose the current owner works behind the counter from 9 a.m. to 3 p.m. four days a week. That is 24 hours of pharmacist coverage the buyer has to account for. Ask whether the financial statements include replacement pay for those shifts. Identify who takes responsibility for coverage during holidays and absences."
+      },
+      {
+        "title": "Which responsibilities transfer at closing?",
+        "text": "Separate the purchase of inventory and equipment from the transfer of operational responsibilities. Who handles supplier accounts, staffing, insurer communications and patient questions on the first morning? Check with the state pharmacy board and qualified local counsel about ownership, facility approvals and professional responsibilities for the proposed structure."
+      },
+      {
+        "title": "If the pharmacy would employ you",
+        "text": "Describe the actual pharmacist duties, proposed hours and work location. Compare the schedule with your existing job, including on-call expectations. If you will also run the retail business, account for purchasing, hiring and bookkeeping separately. Immigration counsel can evaluate the proposed position, ownership rights and timing of any concurrent petition."
+      },
+      {
+        "title": "Plan for a gap after purchase",
+        "text": "A transaction may close before you can take a shift. Model the cost of another qualified pharmacist and a manager for that interval. Ask transaction counsel how staffing contingencies and delays can be addressed before agreeing to a fixed handover date."
+      }
+    ],
+    "questions": [
+      {
+        "q": "What if I am an investor without a pharmacy license?",
+        "a": "Ask the state regulator and local counsel whether the proposed ownership and control arrangement is permitted. Identify the licensed professionals responsible for practice and separately review any business duties you would perform."
+      },
+      {
+        "q": "Can I work at the new store on my regular day off?",
+        "a": "A free day on your calendar does not expand the scope of existing employment authorization. Have the proposed employer, location, duties and start date reviewed before scheduling coverage."
+      }
+    ],
+    "sources": [
+      {
+        "name": "USCIS · Categories of employment authorization",
+        "url": "https://www.uscis.gov/policy-manual/volume-10-part-a-chapter-2"
+      },
+      {
+        "name": "USCIS · Employment pathways for entrepreneurs",
+        "url": "https://www.uscis.gov/working-in-the-united-states/entrepreneur-employment-pathways/nonimmigrant-or-parole-pathways-for-entrepreneur-employment-in-the-united-states"
+      },
+      {
+        "name": "DHS · H-1B modernization and specialty occupation rules",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2024-12-18/html/2024-29354.htm"
+      },
+      {
+        "name": "U.S. Bureau of Labor Statistics · Pharmacists",
+        "url": "https://www.bls.gov/ooh/healthcare/pharmacists.htm"
+      }
+    ]
+  },
+  {
+    "slug": "dental-practice",
+    "title": "Buying a dental practice on an H-1B",
+    "category": "Healthcare",
+    "summary": "A dentist’s H-1B with a group practice does not automatically cover patients at a newly purchased office. The purchase agreement, the clinical handover and the proposed employment each need a workable date.",
+    "sections": [
+      {
+        "title": "Whose appointments are on the books?",
+        "text": "A seller wants to leave on Friday. Thirty patients are booked for the following week, including several returning for ongoing treatment. Ask the practice manager which clinician is assigned to each appointment, who will cover urgent calls and whether a transition agreement provides coverage if the buyer cannot begin practicing on Monday."
+      },
+      {
+        "title": "Separate the chair schedule from ownership duties",
+        "text": "Imagine the buyer expects to see patients two days a week. Include time for records, treatment planning and clinical follow-up. Then identify who will recruit staff, negotiate lab contracts, approve billing changes and manage the office. These duties affect both staffing costs and the description of any proposed H-1B position."
+      },
+      {
+        "title": "Check the entity behind the practice",
+        "text": "The name on the office sign may stay the same after closing. Compare the current and proposed employing entities, the ownership structure and the location where treatment will occur. Ask immigration counsel what filings or other steps may be needed before work begins. Have state licensing and practice ownership questions reviewed separately."
+      },
+      {
+        "title": "Ask for a second financial projection",
+        "text": "Price a temporary clinician and a practice manager for an illustrative eight weeks. Compare that model with the seller’s projection, which may assume the buyer immediately takes over clinical and administrative work. The difference gives you a concrete contingency to discuss with the lender."
+      }
+    ],
+    "questions": [
+      {
+        "q": "What if I already work at the office I want to buy?",
+        "a": "Bring the current petition and the proposed purchase structure to counsel. The same address and patient list can remain in place while the employer, control rights or job terms change."
+      },
+      {
+        "q": "Will a dental license resolve the employment question?",
+        "a": "State licensure concerns your qualification to practice dentistry. The specific employer and work arrangement still require immigration analysis. Verify both before accepting patient appointments."
+      }
+    ],
+    "sources": [
+      {
+        "name": "USCIS · Categories of employment authorization",
+        "url": "https://www.uscis.gov/policy-manual/volume-10-part-a-chapter-2"
+      },
+      {
+        "name": "USCIS · Employment pathways for entrepreneurs",
+        "url": "https://www.uscis.gov/working-in-the-united-states/entrepreneur-employment-pathways/nonimmigrant-or-parole-pathways-for-entrepreneur-employment-in-the-united-states"
+      },
+      {
+        "name": "DHS · H-1B modernization and specialty occupation rules",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2024-12-18/html/2024-29354.htm"
+      },
+      {
+        "name": "U.S. Bureau of Labor Statistics · Dentists",
+        "url": "https://www.bls.gov/ooh/healthcare/dentists.htm"
+      }
+    ]
+  },
+  {
+    "slug": "medical-practice",
+    "title": "Opening a private medical practice on an H-1B",
+    "category": "Healthcare",
+    "summary": "A physician with a hospital H-1B who wants to open a weekend clinic needs to establish whether the new practice can employ them. The hospital’s approval of outside work alone cannot establish immigration authorization.",
+    "sections": [
+      {
+        "title": "What a Saturday clinic actually requires",
+        "text": "The clinic schedules patients from 8 a.m. to noon. Lab results appear on Tuesday, a patient requests a refill on Wednesday and a covering physician calls on Friday. In the proposed staffing plan, identify who handles follow-up, documentation and urgent questions throughout the week. Four hours of appointments may create a much larger commitment."
+      },
+      {
+        "title": "Look at how the hospital sponsored you",
+        "text": "If the hospital position is cap-exempt, ask immigration counsel whether a concurrent position with the clinic could qualify under the relevant rules and what happens if the hospital job changes. Bring any prior physician waiver documents, service commitments or location restrictions for individual review. These facts can affect the options available."
+      },
+      {
+        "title": "Put every site on the same page",
+        "text": "List the proposed employing entity, clinic location and any place where you expect to deliver remote care or complete charting. Discuss worksite coverage with immigration counsel. Separately confirm state professional licensing, practice ownership rules and any telehealth requirements with the appropriate regulators and health care counsel."
+      },
+      {
+        "title": "Budget for the first patient",
+        "text": "Rent and staff costs may begin before patient revenue arrives. Ask who will fund the practice’s payroll and who can provide clinical coverage during a delay. Compare the proposed start date with payer enrollment and operational readiness before opening the appointment calendar."
+      }
+    ],
+    "questions": [
+      {
+        "q": "What if the clinic will take cash payments only?",
+        "a": "The payment method changes the billing arrangement. It does not by itself authorize the physician to provide services. Review the employment, licensing and practice structure independently of how patients pay."
+      },
+      {
+        "q": "Can I employ another physician and handle administration?",
+        "a": "Describe the administrative work you would personally perform, including hiring, oversight, scheduling and vendor management. Having another doctor provide care leaves your own duties to assess."
+      }
+    ],
+    "sources": [
+      {
+        "name": "USCIS · Categories of employment authorization",
+        "url": "https://www.uscis.gov/policy-manual/volume-10-part-a-chapter-2"
+      },
+      {
+        "name": "USCIS · Employment pathways for entrepreneurs",
+        "url": "https://www.uscis.gov/working-in-the-united-states/entrepreneur-employment-pathways/nonimmigrant-or-parole-pathways-for-entrepreneur-employment-in-the-united-states"
+      },
+      {
+        "name": "DHS · H-1B modernization and specialty occupation rules",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2024-12-18/html/2024-29354.htm"
+      },
+      {
+        "name": "U.S. Bureau of Labor Statistics · Physicians and surgeons",
+        "url": "https://www.bls.gov/ooh/healthcare/physicians-and-surgeons.htm"
+      },
+      {
+        "name": "U.S. Department of Labor · Worksites",
+        "url": "https://www.dol.gov/sites/dolgov/files/WHD/legacy/files/whdfs62J.pdf"
+      }
+    ]
+  },
+  {
+    "slug": "security-saas",
+    "title": "Building a cybersecurity SaaS company on an H-1B",
+    "category": "Software",
+    "summary": "A cybersecurity startup’s first customer may expect a founder on call around the clock. Before an H-1B holder promises that coverage, resolve whether the startup can employ them and what hours the role would actually require.",
+    "sections": [
+      {
+        "title": "Find the shortest deadline in the contract",
+        "text": "Suppose your software tracks which vendors can access a customer’s systems. The customer requests acknowledgment of any urgent incident within an hour. A report arrives at 10 a.m. on a weekday, while you are in a meeting at your regular employer. Who receives the report, communicates with the customer and coordinates an investigation?"
+      },
+      {
+        "title": "Divide engineering and customer coverage",
+        "text": "A planned role may involve designing access controls, building audit reports and testing software releases. Contract questionnaires, sales demonstrations and customer escalations draw on the same founder’s calendar. Estimate hours for each activity. Where a founder controls the petitioning company, ask counsel how the beneficiary-owner rules apply to the mix of specialized and other duties."
+      },
+      {
+        "title": "Make coverage affordable",
+        "text": "Compare a business-hours support plan with one that includes a separate on-call provider. A provider may acknowledge alerts without accepting responsibility for resolving them. Check which duties would return to the founder, how quickly and at what cost. Include the proposed employee’s required wages when deciding what service level the company can afford."
+      },
+      {
+        "title": "Keep the two employers separate",
+        "text": "Review existing confidentiality, intellectual property and outside employment terms before using code, customer examples or equipment. The FTC’s business security guidance is a useful starting point for deciding which company accounts and records each person needs to access."
+      }
+    ],
+    "questions": [
+      {
+        "q": "Does a free pilot count as a commitment?",
+        "a": "Look at what the startup promises to deliver. Installation, support and incident response may begin before the first subscription payment. Review the proposed start of those duties in advance."
+      },
+      {
+        "q": "Could a part-time role cover unpredictable incidents?",
+        "a": "Give counsel the proposed hours, expected frequency of calls and backup arrangements. Ask how ongoing duties and pay would be handled when demand exceeds the planned schedule."
+      }
+    ],
+    "sources": [
+      {
+        "name": "USCIS · Categories of employment authorization",
+        "url": "https://www.uscis.gov/policy-manual/volume-10-part-a-chapter-2"
+      },
+      {
+        "name": "USCIS · Employment pathways for entrepreneurs",
+        "url": "https://www.uscis.gov/working-in-the-united-states/entrepreneur-employment-pathways/nonimmigrant-or-parole-pathways-for-entrepreneur-employment-in-the-united-states"
+      },
+      {
+        "name": "DHS · H-1B modernization and specialty occupation rules",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2024-12-18/html/2024-29354.htm"
+      },
+      {
+        "name": "U.S. Department of Labor · Required wages",
+        "url": "https://www.dol.gov/agencies/whd/fact-sheets/62g-h1b-required-wage"
+      },
+      {
+        "name": "Federal Trade Commission · Start with security",
+        "url": "https://www.ftc.gov/system/files/ftc_gov/pdf/920a_start_with_security_en_aug2023_508_final.pdf"
+      }
+    ]
+  },
+  {
+    "slug": "fintech",
+    "title": "Starting a fintech company on an H-1B",
+    "category": "Software",
+    "summary": "A fintech founder on an H-1B should identify who builds the product and who handles customers’ money. A banking partner can supply financial infrastructure while the startup retains substantial work that needs its own employment review.",
+    "sections": [
+      {
+        "title": "Start with a disputed payment",
+        "text": "A customer sees two debits for one order. Who receives the complaint, checks the transaction records, talks to the bank and communicates the outcome? Read the partner agreement for each handoff. A founder who planned to build reporting software may discover that their phone number is the main escalation contact."
+      },
+      {
+        "title": "Draw two versions of the product",
+        "text": "In the first version, a startup sells an accounting dashboard that reads historical data. In the second, customers can initiate transfers from the same screen. Identify what changes in customer support, data access and responsibility for payment instructions. Ask financial regulatory counsel which obligations follow from the actual product and jurisdiction before enabling new features."
+      },
+      {
+        "title": "Define the proposed technical job",
+        "text": "An engineering role might involve reconciling records across systems, designing controls for duplicate entries and testing how the ledger handles corrections. Explain the specialized knowledge each task requires and the work available at the proposed start date. Account separately for partner negotiations, complaint handling and sales. Immigration counsel can assess the role and any concurrent H-1B filing."
+      },
+      {
+        "title": "What if the partner delays launch?",
+        "text": "A bank’s review may take longer than the startup anticipates. Compare the engineering work the company can support during that interval with work dependent on live accounts. Include a payroll plan that can withstand a delayed first transaction."
+      }
+    ],
+    "questions": [
+      {
+        "q": "Does the bank employ me if I use its platform?",
+        "a": "A commercial agreement for banking services does not by itself establish employment. Identify who hires, pays and assigns work to you and bring the relevant contracts to counsel."
+      },
+      {
+        "q": "Should I include a prototype that uses sample data?",
+        "a": "A prototype can help explain the product. Distinguish the planned work from any work already performed and describe the timing honestly. Using sample data alone does not answer the employment authorization question."
+      }
+    ],
+    "sources": [
+      {
+        "name": "USCIS · Categories of employment authorization",
+        "url": "https://www.uscis.gov/policy-manual/volume-10-part-a-chapter-2"
+      },
+      {
+        "name": "USCIS · Employment pathways for entrepreneurs",
+        "url": "https://www.uscis.gov/working-in-the-united-states/entrepreneur-employment-pathways/nonimmigrant-or-parole-pathways-for-entrepreneur-employment-in-the-united-states"
+      },
+      {
+        "name": "DHS · H-1B modernization and specialty occupation rules",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2024-12-18/html/2024-29354.htm"
+      },
+      {
+        "name": "Federal banking agencies · Third-party banking arrangements",
+        "url": "https://www.fdic.gov/joint-statement-third-party-deposit-products.pdf"
+      }
+    ]
+  }
+]

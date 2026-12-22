@@ -1,0 +1,15 @@
+[build]
+  command = "node tools/build.mjs && node tools/check.mjs"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "22"
+
+# This Netlify site is the stakeholder review copy. Remove the robots
+# header only when publishing the approved site at the canonical domain.
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Robots-Tag = "noindex"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
