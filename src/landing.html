@@ -313,7 +313,7 @@ h2.s .ast{color:var(--coral);font-size:.5em;vertical-align:super;margin-left:6px
   .event{font-size:11.5px;gap:6px 8px;padding:8px 12px;margin-bottom:18px;flex-wrap:wrap;border-radius:16px;line-height:1.35}
   .event .ev-d,.event .ev-r{padding-left:0;border-left:none}
   .h1{font-size:clamp(36px,10.4vw,52px)}
-  .swash{height:9px;width:min(70%,260px)}
+  .swash{height:7px;bottom:-.09em;width:min(70%,260px)}
   .hero-sub{margin-top:18px;font-size:15.5px}
   .hero-cta{margin-top:24px;gap:12px;flex-wrap:wrap}
   .btn-lg{padding:13px 18px;font-size:14px}
@@ -414,6 +414,9 @@ h2.s .ast{color:var(--coral);font-size:.5em;vertical-align:super;margin-left:6px
     .event .ev-d{color:var(--m52);padding-left:11px;border-left:1px solid rgba(20,40,61,.14);white-space:nowrap}
     .event .ev-r{display:inline-flex;align-items:center;gap:5px;color:#B4543D;font-weight:600;padding-left:11px;border-left:1px solid rgba(20,40,61,.14);white-space:nowrap}
     .event .ev-r i{font-size:11px}
+    /* Keep the two longer headline lines clear of the star. */
+    .hero .hero-inner .h1{font-size:clamp(46px,5.1vw,76px)}
+    @media(max-width:56rem){.hero .hero-inner .h1{font-size:min(8.35vw,56px)}}
   </style>
 <div class="wrap hero-inner" data-kid="2-7">
 <div data-kid="2-7-1">
@@ -425,12 +428,12 @@ h2.s .ast{color:var(--coral);font-size:.5em;vertical-align:super;margin-left:6px
 <span class="ev-r" data-kid="2-7-1-1-5" data-name="webinar register call-to-action">Register <i class="ph ph-arrow-right" data-kid="2-7-1-1-5-1" data-name="register arrow icon"></i></span>
 </a>
 <h1 class="h1" data-kid="2-7-1-2" data-name="hero headline">
-<span class="h1-mask" data-kid="2-7-1-2-1" data-name="first headline line mask"><span class="h1-line" data-kid="2-7-1-2-1-1" data-name="first headline line text">Keep your job.</span></span>
-<span class="h1-mask" data-kid="2-7-1-2-2" data-name="second headline line mask"><span class="h1-line" data-kid="2-7-1-2-2-1" data-name="second headline line text">Build your company.
+<span class="h1-mask" data-kid="2-7-1-2-1" data-name="first headline line mask"><span class="h1-line" data-kid="2-7-1-2-1-1" data-name="first headline line text">Keep your H-1B job,</span></span>
+<span class="h1-mask" data-kid="2-7-1-2-2" data-name="second headline line mask"><span class="h1-line" data-kid="2-7-1-2-2-1" data-name="second headline line text">start your own company.
           <svg aria-hidden="true" class="swash" data-kid="2-7-1-2-2-1-1" data-name="coral swash underline" preserveaspectratio="none" viewbox="0 0 430 12"><path d="M3 9.2C104 3.4 250 2.2 427 5.6"></path></svg>
 </span></span>
 </h1>
-<p class="hero-sub" data-kid="2-7-1-3" data-name="hero subheading paragraph">A concurrent H-1B that your own company files for you. Five hours a week at your own company, your current job untouched, and the petition filed in about three weeks.</p>
+<p class="hero-sub" data-kid="2-7-1-3" data-name="hero subheading paragraph">Maybe you want to open a design studio, start a consulting firm or build an app. A second H-1B could let you work on it part-time while you keep your day job.</p>
 <div class="hero-cta" data-kid="2-7-1-4" data-name="hero call-to-action row">
 <a class="btn btn-primary btn-lg" data-kid="2-7-1-4-1" data-name="primary check-eligibility button" href="#eligibility">Check eligibility</a>
 <a class="btn btn-ghost btn-lg" data-kid="2-7-1-4-2" data-name="join community ghost button" href="#community">Join our community</a>
@@ -464,8 +467,8 @@ h2.s .ast{color:var(--coral);font-size:.5em;vertical-align:super;margin-left:6px
 <section class="sec" data-kid="4" id="how">
 <div class="wrap grid" data-kid="4-1">
 <div class="stick" data-kid="4-1-1">
-<h2 class="s" data-kid="4-1-1-1">A second H-1B, filed by your own company.</h2>
-<p class="lead" data-kid="4-1-1-2">Your current job stays exactly as it is. Your company becomes a second employer, with a petition of its own and you as its executive.</p>
+<h2 class="s" data-kid="4-1-1-1">What is a “Founder H-1B”?</h2>
+<p class="lead" data-kid="4-1-1-2">It’s a part-time, concurrent H-1B that your own company files for you. You keep your current H-1B job and put your skills to work at a company of your own.</p>
 <a class="sec-link" data-kid="4-1-1-3" href="#economics">See the three-week timeline <i class="ph ph-arrow-down" data-kid="4-1-1-3-1"></i></a>
 </div>
 <div data-kid="4-1-2">
@@ -475,28 +478,28 @@ h2.s .ast{color:var(--coral);font-size:.5em;vertical-align:super;margin-left:6px
 <span class="step-n" data-kid="4-1-2-1-2-1" style="--chip:#F9DCD1">01</span>
 <div data-kid="4-1-2-1-2-2">
 <h3 data-kid="4-1-2-1-2-2-1">Form the company</h3>
-<p data-kid="4-1-2-1-2-2-2">LLC, partnership agreement, board of directors, EIN. You can own a US company on an H-1B — ownership is not work. <b data-kid="4-1-2-1-2-2-2-1">Week 1.</b></p>
+<p data-kid="4-1-2-1-2-2-2">We help you register your company, put the ownership agreements in writing and get a federal tax ID (EIN). <b data-kid="4-1-2-1-2-2-2-1">Week 1.</b></p>
 </div>
 </li>
 <li class="step reveal" data-kid="4-1-2-1-3">
 <span class="step-n" data-kid="4-1-2-1-3-1" style="--chip:#D8E8F5">02</span>
 <div data-kid="4-1-2-1-3-2">
 <h3 data-kid="4-1-2-1-3-2-1">Set the job and the wage</h3>
-<p data-kid="4-1-2-1-3-2-2">A specialty-occupation role at your company, at the prevailing wage for the county and only for the hours in the petition. <b data-kid="4-1-2-1-3-2-2-1">Week 2.</b></p>
+<p data-kid="4-1-2-1-3-2-2">What will you do at your company? We help you describe the work, plan your hours and figure out the required wage. <b data-kid="4-1-2-1-3-2-2-1">Week 2.</b></p>
 </div>
 </li>
 <li class="step reveal" data-kid="4-1-2-1-4">
 <span class="step-n" data-kid="4-1-2-1-4-1" style="--chip:#CDE2D5">03</span>
 <div data-kid="4-1-2-1-4-2">
 <h3 data-kid="4-1-2-1-4-2-1">File the petition</h3>
-<p data-kid="4-1-2-1-4-2-2">Form I-129 with premium processing, signed by an independent immigration attorney on a G-28. USCIS decides in 15 business days. <b data-kid="4-1-2-1-4-2-2-1">Week 3.</b></p>
+<p data-kid="4-1-2-1-4-2-2">Your company files Form I-129 with USCIS and requests premium processing. An independent immigration attorney handles the filing. <b data-kid="4-1-2-1-4-2-2-1">Week 3.</b></p>
 </div>
 </li>
 <li class="step reveal" data-kid="4-1-2-1-5">
 <span class="step-n" data-kid="4-1-2-1-5-1" style="--chip:#F2DFAF">04</span>
 <div data-kid="4-1-2-1-5-2">
-<h3 data-kid="4-1-2-1-5-2-1">Start, and keep the day job</h3>
-<p data-kid="4-1-2-1-5-2-2">Portability lets you begin working for your company once the petition is filed. Your current employer's H-1B remains your main status. <b data-kid="4-1-2-1-5-2-2-1">About week 3.</b></p>
+<h3 data-kid="4-1-2-1-5-2-1">Start working at your company</h3>
+<p data-kid="4-1-2-1-5-2-2">Your attorney confirms when you can start. If you qualify for H-1B portability, that could be as soon as your company files. <b data-kid="4-1-2-1-5-2-2-1">About week 3.</b></p>
 </div>
 </li>
 </ol>
@@ -506,13 +509,13 @@ h2.s .ast{color:var(--coral);font-size:.5em;vertical-align:super;margin-left:6px
 <section class="sec band" data-kid="5" id="economics">
 <div class="wrap grid" data-kid="5-1">
 <div class="stick" data-kid="5-1-1">
-<h2 class="s" data-kid="5-1-1-1">The wage is smaller than you expect.</h2>
-<p class="lead" data-kid="5-1-1-2">The Department of Labor sets a rate per hour, and your company pays you only for the hours in the petition. That is what makes a second H-1B affordable.</p>
+<h2 class="s" data-kid="5-1-1-1">What does a five-hour week look like?</h2>
+<p class="lead" data-kid="5-1-1-2">Say you work 9 to 5 at your current job. You spend an hour each weekday on your startup, some mornings before work and some evenings after. Here’s how the pay works out in this example.</p>
 </div>
 <div data-kid="5-1-2">
 <div class="econ" data-kid="5-1-2-1">
 <div class="panel econ-panel" data-kid="5-1-2-1-1">
-<div class="panel-top" data-kid="5-1-2-1-1-1"><span data-kid="5-1-2-1-1-1-1">Cost of your own company</span><span class="tag" data-kid="5-1-2-1-1-1-2">Example</span></div>
+<div class="panel-top" data-kid="5-1-2-1-1-1"><span data-kid="5-1-2-1-1-1-1">What your company pays you</span><span class="tag" data-kid="5-1-2-1-1-1-2">Example</span></div>
 <div class="erow" data-kid="5-1-2-1-1-2"><span class="ek" data-kid="5-1-2-1-1-2-1">Hours</span><span class="ev" data-kid="5-1-2-1-1-2-2">5 a week, about 20 a month</span></div>
 <div class="erow" data-kid="5-1-2-1-1-3"><span class="ek" data-kid="5-1-2-1-1-3-1">Rate</span><span class="ev" data-kid="5-1-2-1-1-3-2">$150 an hour</span></div>
 <div class="erow" data-kid="5-1-2-1-1-4"><span class="ek" data-kid="5-1-2-1-1-4-1">Your company pays you</span><span class="ev big" data-kid="5-1-2-1-1-4-2">$3,000<small data-kid="5-1-2-1-1-4-2-1">a month</small></span></div>
@@ -533,7 +536,7 @@ h2.s .ast{color:var(--coral);font-size:.5em;vertical-align:super;margin-left:6px
 <span data-kid="5-1-2-1-2-3-1"><i class="sw" data-kid="5-1-2-1-2-3-1-1"></i>Your company, 5 hours</span>
 <span data-kid="5-1-2-1-2-3-2"><i class="sw grey" data-kid="5-1-2-1-2-3-2-1"></i>W-2 job, 40 hours</span>
 </div>
-<p class="econ-note" data-kid="5-1-2-1-2-4">No outside investors are needed to pay it. Your own income goes into the company and comes back as wages through payroll.</p>
+<p class="econ-note" data-kid="5-1-2-1-2-4">You can fund the company yourself. In this example, you invest some of your day-job income in the business, and the company pays you through payroll.</p>
 </div>
 </div>
 </div>
@@ -543,13 +546,13 @@ h2.s .ast{color:var(--coral);font-size:.5em;vertical-align:super;margin-left:6px
 <div class="wrap" data-kid="6-1">
 <div data-kid="6-1-1" style="max-width:660px">
 <h2 class="s" data-kid="6-1-1-1">What you can do, and when<span class="ast" data-kid="6-1-1-1-1">✳</span></h2>
-<p class="lead" data-kid="6-1-1-2" style="max-width:none;max-width:560px">Owning a company and working for it are different things. Your H-1B lets you own one at any time. Working for it starts when its petition is filed.</p>
+<p class="lead" data-kid="6-1-1-2" style="max-width:none;max-width:560px">Owning a company and working for it are different things. Before you build the product or take on a client, ask your attorney which activities your status allows and when you can start work.</p>
 </div>
 <div class="perm-grid" data-kid="6-1-2">
 <div class="perm" data-kid="6-1-2-1">
 <h3 data-kid="6-1-2-1-1">Before the petition is filed</h3>
-<p class="perm-when" data-kid="6-1-2-1-2">From day one, from anywhere</p>
-<span class="perm-k" data-kid="6-1-2-1-3">Anyone can</span>
+<p class="perm-when" data-kid="6-1-2-1-2">While you’re exploring the idea</p>
+<span class="perm-k" data-kid="6-1-2-1-3">Setup questions to review</span>
 <ul class="plist" data-kid="6-1-2-1-4">
 <li data-kid="6-1-2-1-4-1"><i class="ph ph-check" data-kid="6-1-2-1-4-1-1"></i>Register the business</li>
 <li data-kid="6-1-2-1-4-2"><i class="ph ph-check" data-kid="6-1-2-1-4-2-1"></i>Open a bank account</li>
@@ -558,7 +561,7 @@ h2.s .ast{color:var(--coral);font-size:.5em;vertical-align:super;margin-left:6px
 <li data-kid="6-1-2-1-4-5"><i class="ph ph-check" data-kid="6-1-2-1-4-5-1"></i>Raise money from investors</li>
 <li data-kid="6-1-2-1-4-6"><i class="ph ph-check" data-kid="6-1-2-1-4-6-1"></i>Put your own money into the company</li>
 </ul>
-<span class="perm-k" data-kid="6-1-2-1-5">Not until the petition is filed</span>
+<span class="perm-k" data-kid="6-1-2-1-5">Wait for work authorization</span>
 <ul class="plist no" data-kid="6-1-2-1-6">
 <li data-kid="6-1-2-1-6-1"><i class="ph ph-x" data-kid="6-1-2-1-6-1-1"></i>Build the product</li>
 <li data-kid="6-1-2-1-6-2"><i class="ph ph-x" data-kid="6-1-2-1-6-2-1"></i>Sell anything</li>
@@ -567,9 +570,9 @@ h2.s .ast{color:var(--coral);font-size:.5em;vertical-align:super;margin-left:6px
 </ul>
 </div>
 <div class="perm" data-kid="6-1-2-2">
-<h3 data-kid="6-1-2-2-1">Once the petition is filed</h3>
-<p class="perm-when" data-kid="6-1-2-2-2">About week three</p>
-<span class="perm-k" data-kid="6-1-2-2-3">Then you can</span>
+<h3 data-kid="6-1-2-2-1">Once you’re authorized to work</h3>
+<p class="perm-when" data-kid="6-1-2-2-2">Within the role in your petition</p>
+<span class="perm-k" data-kid="6-1-2-2-3">Your work might include</span>
 <ul class="plist" data-kid="6-1-2-2-4">
 <li data-kid="6-1-2-2-4-1"><i class="ph ph-check" data-kid="6-1-2-2-4-1-1"></i>Do the specialty work: engineering, design, product</li>
 <li data-kid="6-1-2-2-4-2"><i class="ph ph-check" data-kid="6-1-2-2-4-2-1"></i>Run the company: payroll, hiring, management</li>
@@ -586,8 +589,8 @@ h2.s .ast{color:var(--coral);font-size:.5em;vertical-align:super;margin-left:6px
 <div class="wrap" data-kid="7-1">
 <div class="path-head" data-kid="7-1-1">
 <div data-kid="7-1-1-1">
-<h2 class="s" data-kid="7-1-1-1-1">Where it leads<span class="ast" data-kid="7-1-1-1-1-1">✳</span></h2>
-<p class="lead" data-kid="7-1-1-1-2" style="max-width:420px">Approval is a starting point. Four routes follow from the same company, and none of them requires abandoning an application already in progress.</p>
+<h2 class="s" data-kid="7-1-1-1-1">After approval<span class="ast" data-kid="7-1-1-1-1-1">✳</span></h2>
+<p class="lead" data-kid="7-1-1-1-2" style="max-width:420px">What if the business takes off and you want to work on it full-time? Here are four paths to discuss with your attorney.</p>
 </div>
 <div class="path-visual" data-kid="7-1-1-2">
 <img alt="Two parallel rails of brushed metal and glass receding into the distance" data-kid="7-1-1-2-1" decoding="async" loading="lazy" src="assets/pathways-rails.webp"/>
@@ -651,12 +654,12 @@ h2.s .ast{color:var(--coral);font-size:.5em;vertical-align:super;margin-left:6px
 <section class="sec" data-kid="9" id="pricing">
 <div class="wrap" data-kid="9-1">
 <div class="price-band" data-kid="9-1-1" data-name="pricing section header" style="border:none;padding:0 0 26px">
-<h2 class="s" data-kid="9-1-1-1" data-name="pricing section headline" class="s price-title">Everything it covers<span class="ast" data-kid="9-1-1-1-1" data-name="headline coral asterisk">✳</span></h2>
+<h2 class="s" data-kid="9-1-1-1" data-name="pricing section headline" class="s price-title">What’s included<span class="ast" data-kid="9-1-1-1-1" data-name="headline coral asterisk">✳</span></h2>
 </div>
 <div class="price-cols" data-kid="9-1-2">
 <div data-kid="9-1-2-1">
 <h3 data-kid="9-1-2-1-1">The company, the petition and the attorney.</h3>
-<p data-kid="9-1-2-1-2">We form the company, set the wage, and file with the Department of Labor and USCIS. The five government fees are paid for you, so nothing arrives as a second invoice.</p>
+<p data-kid="9-1-2-1-2">We help you set up your company and work out your pay. Your independent attorney handles the petition. All five government fees are included in the price.</p>
 <p data-kid="9-1-2-1-3" style="color:var(--m42)">Your wages and payroll costs sit with your company, not with us.</p>
 <a class="btn btn-ghost btn-lg" data-kid="9-1-2-1-4" href="#pricing-detail" style="margin-top:28px">See what it covers</a>
 </div>
@@ -676,7 +679,7 @@ h2.s .ast{color:var(--coral);font-size:.5em;vertical-align:super;margin-left:6px
 <div class="wrap grid" data-kid="10-1">
 <div class="stick" data-kid="10-1-1">
 <h2 class="s" data-kid="10-1-1-1">Questions founders ask first.</h2>
-<p class="lead" data-kid="10-1-1-2">The ones that decide whether this works for your situation. Answers are the same whether or not you hire us.</p>
+<p class="lead" data-kid="10-1-1-2">How much money do you need? Will your employer find out? Here’s what founders ask us before they start.</p><a class="sec-link" href="/answers/">Browse all questions ↗</a>
 </div>
 <div class="faq-cols" data-kid="10-1-2">
 <div data-kid="10-1-2-1">
@@ -747,9 +750,9 @@ h2.s .ast{color:var(--coral);font-size:.5em;vertical-align:super;margin-left:6px
 </div>
 <div class="wrap close-in" data-kid="11-2">
 <h2 data-kid="11-2-1">Check your eligibility</h2>
-<p data-kid="11-2-2">Four questions about your status, your location and what you are building. We reply with whether a founder H-1B fits your situation and what happens next.</p>
-<a class="btn btn-light btn-lg" data-kid="11-2-3" href="#eligibility">Start the check <i class="ph ph-arrow-right" data-kid="11-2-3-1"></i></a>
-<p class="micro" data-kid="11-2-4">Most consultations happen within 48 hours.</p>
+<p data-kid="11-2-2">What will you start? Answer five questions about your current job, where you are and the company you have in mind. You’ll get a list of questions to take to an immigration attorney.</p>
+<a class="btn btn-light btn-lg" data-kid="11-2-3" href="#eligibility">Check my eligibility <i class="ph ph-arrow-right" data-kid="11-2-3-1"></i></a>
+<p class="micro" data-kid="11-2-4">Your answers stay in this tab.</p>
 </div>
 </section>
 <footer class="foot" data-kid="12">
